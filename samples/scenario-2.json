@@ -1,0 +1,598 @@
+{
+ "id": "a32dfd55-617d-42d5-9005-6f67e95c0245",
+ "company_id": "b7c896ba-05ab-454b-9452-ffd926c6f80f",
+ "question": "Does CSR apply to us, and do we need internal audit?",
+ "profile_snapshot": {
+  "name": "Large Unlisted Ltd",
+  "workers": 700,
+  "industry": "manufacturing",
+  "employees": 900,
+  "is_listed": false,
+  "is_holding": false,
+  "uses_power": true,
+  "deposits_cr": 0,
+  "turnover_cr": 1200,
+  "company_type": "public",
+  "net_worth_cr": 600,
+  "borrowings_cr": 150,
+  "is_subsidiary": false,
+  "net_profit_cr": 45,
+  "parent_is_public": null,
+  "paid_up_capital_cr": 60,
+  "has_foreign_investment": null,
+  "has_msme_dues_over_45_days": null
+ },
+ "status": "completed",
+ "answer_status": "answered",
+ "mode": "demo",
+ "result": {
+  "mode": "demo",
+  "stats": {
+   "calls": 0,
+   "model": "offline-recorded",
+   "search": "recorded",
+   "cost_usd": null,
+   "proposed": 5,
+   "malformed": 0,
+   "latency_ms": 80,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "dropped_sentences": 0
+  },
+  "trace": [
+   {
+    "ms": 14,
+    "agent": "Query Understanding",
+    "summary": "Find which requirements apply. Planned 2 searches."
+   },
+   {
+    "ms": 58,
+    "agent": "Legal Research",
+    "summary": "Read 10 sources (2 official) and noted 5 possible requirements."
+   },
+   {
+    "ms": 4,
+    "agent": "Source Verification",
+    "summary": "5 passed the quote, section and threshold checks. 0 were rejected."
+   },
+   {
+    "ms": 1,
+    "agent": "Applicability Analysis",
+    "summary": "2 applicable, 0 conditional, 0 not established."
+   },
+   {
+    "ms": 0,
+    "agent": "Summary Generation",
+    "summary": "Wrote 3 summary lines."
+   }
+  ],
+  "run_id": "39844550-919e-4c5b-b27d-5a1cc6b6aa5c",
+  "summary": [
+   {
+    "kind": "statutory",
+    "text": "Corporate Social Responsibility: applicable. The profile meets the test: net worth is Rs 600 crore. Set up a CSR Committee of the Board and spend at least 2% of the average net profit of the last three financial years on CSR.",
+    "requirement_ids": [
+     "R1"
+    ]
+   },
+   {
+    "kind": "statutory",
+    "text": "Internal audit: applicable. The profile meets the test: it is treated as a public company, paid-up capital is Rs 60 crore. Appoint an internal auditor.",
+    "requirement_ids": [
+     "R2"
+    ]
+   },
+   {
+    "kind": "statutory",
+    "text": "Watch these proposals, which are not law yet: Proposed: higher CSR profit trigger, Draft: CSR Rules and Schedule VII changes.",
+    "requirement_ids": [
+     "R3",
+     "R4"
+    ]
+   }
+  ],
+  "question": "Does CSR apply to us, and do we need internal audit?",
+  "answered_on": "2026-12-23",
+  "assumptions": [],
+  "answer_status": "answered",
+  "rejected_claims": [],
+  "uncertainty_notes": [
+   "Findings that rest only on secondary sources: 1 of 4. Check them against the official text before you act."
+  ],
+  "missing_information": []
+ },
+ "error": null,
+ "created_at": "2026-12-23T06:18:43.247Z",
+ "requirements": [
+  {
+   "id": "R1",
+   "act": "Companies Act, 2013",
+   "rule": null,
+   "title": "Corporate Social Responsibility",
+   "reason": "The profile meets the test: net worth is Rs 600 crore.",
+   "status": "Applicable",
+   "missing": [],
+   "section": "135",
+   "category": "company_law",
+   "conflict": null,
+   "citations": [
+    {
+     "url": "https://www.incometaxindia.gov.in/w/section-135-80",
+     "quote": "net worth of rupees five hundred crore or more",
+     "title": "Companies Act, 2013: Section 135, Corporate Social Responsibility",
+     "authority": "official",
+     "publisher": "Income Tax Department, Government of India",
+     "source_id": "itd-135",
+     "retrieved_at": "2026-12-23"
+    },
+    {
+     "url": "https://www.incometaxindia.gov.in/w/section-135-80",
+     "quote": "turnover of 1,000 crore rupees or more; net profit of 5 crore rupees or more",
+     "title": "Companies Act, 2013: Section 135, Corporate Social Responsibility",
+     "authority": "official",
+     "publisher": "Income Tax Department, Government of India",
+     "source_id": "itd-135",
+     "retrieved_at": "2026-12-23"
+    },
+    {
+     "url": "https://ca2013.com/135-corporate-social-responsibility/",
+     "quote": "Every company having net worth of rupees five hundred crore or more",
+     "title": "Section 135: Corporate Social Responsibility",
+     "authority": "secondary",
+     "publisher": "ca2013.com",
+     "source_id": "ca2013-135",
+     "retrieved_at": "2026-12-23"
+    },
+    {
+     "url": "https://ca2013.com/135-corporate-social-responsibility/",
+     "quote": "turnover of rupees one thousand crore or more, or a net profit of rupees five crore or more",
+     "title": "Section 135: Corporate Social Responsibility",
+     "authority": "secondary",
+     "publisher": "ca2013.com",
+     "source_id": "ca2013-135",
+     "retrieved_at": "2026-12-23"
+    },
+    {
+     "url": "https://ca2013.com/135-corporate-social-responsibility/",
+     "quote": "at least two per cent",
+     "title": "Section 135: Corporate Social Responsibility",
+     "authority": "secondary",
+     "publisher": "ca2013.com",
+     "source_id": "ca2013-135",
+     "retrieved_at": "2026-12-23"
+    }
+   ],
+   "threshold": "Net worth at least Rs 500 crore; or turnover at least Rs 1000 crore; or net profit at least Rs 5 crore",
+   "conditions": [
+    [
+     {
+      "op": ">=",
+      "field": "net_worth_cr",
+      "value": 500
+     }
+    ],
+    [
+     {
+      "op": ">=",
+      "field": "turnover_cr",
+      "value": 1000
+     }
+    ],
+    [
+     {
+      "op": ">=",
+      "field": "net_profit_cr",
+      "value": 5
+     }
+    ]
+   ],
+   "obligation": "Set up a CSR Committee of the Board and spend at least 2% of the average net profit of the last three financial years on CSR.",
+   "reason_code": "test_met",
+   "effective_date": "2014-04-01",
+   "secondary_only": false,
+   "company_factors": [
+    {
+     "field": "net_worth_cr",
+     "label": "Net worth",
+     "value": "Rs 600 crore"
+    },
+    {
+     "field": "turnover_cr",
+     "label": "Turnover",
+     "value": "Rs 1200 crore"
+    },
+    {
+     "field": "net_profit_cr",
+     "label": "Net profit",
+     "value": "Rs 45 crore"
+    }
+   ],
+   "instrument_status": "in_force",
+   "external_condition": null,
+   "interpretation_note": null
+  },
+  {
+   "id": "R2",
+   "act": "Companies Act, 2013",
+   "rule": "Rule 13",
+   "title": "Internal audit",
+   "reason": "The profile meets the test: it is treated as a public company, paid-up capital is Rs 60 crore.",
+   "status": "Applicable",
+   "missing": [],
+   "section": "138",
+   "category": "company_law",
+   "conflict": null,
+   "citations": [
+    {
+     "url": "https://ca2013.com/138-internal-audit/",
+     "quote": "shall be required to appoint an internal auditor.",
+     "title": "Section 138: Internal audit",
+     "authority": "secondary",
+     "publisher": "ca2013.com",
+     "source_id": "ca2013-138",
+     "retrieved_at": "2026-12-23"
+    },
+    {
+     "url": "https://ca2013.com/138-internal-audit/",
+     "quote": "turnover of ₹200 crore or more; outstanding bank or public financial institution loans or borrowings above ₹100 crore at any point",
+     "title": "Section 138: Internal audit",
+     "authority": "secondary",
+     "publisher": "ca2013.com",
+     "source_id": "ca2013-138",
+     "retrieved_at": "2026-12-23"
+    },
+    {
+     "url": "https://ca2013.com/138-internal-audit/",
+     "quote": "paid-up share capital of ₹50 crore or more",
+     "title": "Section 138: Internal audit",
+     "authority": "secondary",
+     "publisher": "ca2013.com",
+     "source_id": "ca2013-138",
+     "retrieved_at": "2026-12-23"
+    },
+    {
+     "url": "https://ca2013.com/138-internal-audit/",
+     "quote": "outstanding deposits of ₹25 crore or more at any point",
+     "title": "Section 138: Internal audit",
+     "authority": "secondary",
+     "publisher": "ca2013.com",
+     "source_id": "ca2013-138",
+     "retrieved_at": "2026-12-23"
+    }
+   ],
+   "threshold": "A listed company; or a public company, paid-up capital at least Rs 50 crore; or a public company, turnover at least Rs 200 crore; or a public company, borrowings more than Rs 100 crore; or a public company, public deposits at least Rs 25 crore; or a private company, turnover at least Rs 200 crore; or a private company, borrowings more than Rs 100 crore",
+   "conditions": [
+    [
+     {
+      "op": "==",
+      "field": "is_listed",
+      "value": true
+     }
+    ],
+    [
+     {
+      "op": "==",
+      "field": "effective_type",
+      "value": "public"
+     },
+     {
+      "op": ">=",
+      "field": "paid_up_capital_cr",
+      "value": 50
+     }
+    ],
+    [
+     {
+      "op": "==",
+      "field": "effective_type",
+      "value": "public"
+     },
+     {
+      "op": ">=",
+      "field": "turnover_cr",
+      "value": 200
+     }
+    ],
+    [
+     {
+      "op": "==",
+      "field": "effective_type",
+      "value": "public"
+     },
+     {
+      "op": ">",
+      "field": "borrowings_cr",
+      "value": 100
+     }
+    ],
+    [
+     {
+      "op": "==",
+      "field": "effective_type",
+      "value": "public"
+     },
+     {
+      "op": ">=",
+      "field": "deposits_cr",
+      "value": 25
+     }
+    ],
+    [
+     {
+      "op": "==",
+      "field": "effective_type",
+      "value": "private"
+     },
+     {
+      "op": ">=",
+      "field": "turnover_cr",
+      "value": 200
+     }
+    ],
+    [
+     {
+      "op": "==",
+      "field": "effective_type",
+      "value": "private"
+     },
+     {
+      "op": ">",
+      "field": "borrowings_cr",
+      "value": 100
+     }
+    ]
+   ],
+   "obligation": "Appoint an internal auditor.",
+   "reason_code": "test_met",
+   "effective_date": null,
+   "secondary_only": true,
+   "company_factors": [
+    {
+     "field": "is_listed",
+     "label": "Listed on a stock exchange",
+     "value": "No"
+    },
+    {
+     "field": "effective_type",
+     "label": "Treated in law as",
+     "value": "Public"
+    },
+    {
+     "field": "paid_up_capital_cr",
+     "label": "Paid-up capital",
+     "value": "Rs 60 crore"
+    },
+    {
+     "field": "turnover_cr",
+     "label": "Turnover",
+     "value": "Rs 1200 crore"
+    },
+    {
+     "field": "borrowings_cr",
+     "label": "Borrowings",
+     "value": "Rs 150 crore"
+    },
+    {
+     "field": "deposits_cr",
+     "label": "Public deposits",
+     "value": "Rs 0 crore"
+    }
+   ],
+   "instrument_status": "in_force",
+   "external_condition": null,
+   "interpretation_note": null
+  },
+  {
+   "id": "R3",
+   "act": "Companies Act, 2013",
+   "rule": null,
+   "title": "Proposed: higher CSR profit trigger",
+   "reason": "This is a bill, not law in force.",
+   "status": "Not established",
+   "missing": [],
+   "section": "135",
+   "category": "company_law",
+   "conflict": null,
+   "citations": [
+    {
+     "url": "https://prsindia.org/billtrack/the-corporate-laws-amendment-bill-2026",
+     "quote": "The CSR net profit trigger in section 135 rises from Rs 5 crore to Rs 10 crore",
+     "title": "The Corporate Laws (Amendment) Bill, 2026",
+     "authority": "secondary",
+     "publisher": "PRS Legislative Research",
+     "source_id": "prs-bill2026",
+     "retrieved_at": "2026-12-23"
+    }
+   ],
+   "threshold": "Net profit at least Rs 10 crore",
+   "conditions": [
+    [
+     {
+      "op": ">=",
+      "field": "net_profit_cr",
+      "value": 10
+     }
+    ]
+   ],
+   "obligation": "Proposal only. The net profit trigger for CSR would rise from Rs 5 crore to Rs 10 crore.",
+   "reason_code": "not_in_force",
+   "effective_date": null,
+   "secondary_only": false,
+   "company_factors": [
+    {
+     "field": "net_profit_cr",
+     "label": "Net profit",
+     "value": "Rs 45 crore"
+    }
+   ],
+   "instrument_status": "bill",
+   "external_condition": null,
+   "interpretation_note": null
+  },
+  {
+   "id": "R4",
+   "act": "Companies Act, 2013",
+   "rule": "Draft CSR Second Amendment Rules, 2026",
+   "title": "Draft: CSR Rules and Schedule VII changes",
+   "reason": "The sources found do not give a test that can be checked against the profile.",
+   "status": "Not established",
+   "missing": [],
+   "section": "135",
+   "category": "company_law",
+   "conflict": null,
+   "citations": [
+    {
+     "url": "https://www.corplawupdates.in/updates/mca-csr-rules-draft-amendments-2026-schedule-vii",
+     "quote": "These are drafts only and take effect only on Gazette publication.",
+     "title": "MCA CSR Rules draft amendments 2026",
+     "authority": "secondary",
+     "publisher": "Corp Law Updates",
+     "source_id": "corplaw-csr",
+     "retrieved_at": "2026-12-23"
+    }
+   ],
+   "threshold": "Not stated in the sources found",
+   "conditions": [],
+   "obligation": "Draft only. MCA has consulted on new CSR Rules and a revised Schedule VII. The section 135 thresholds do not change.",
+   "reason_code": "no_test",
+   "effective_date": null,
+   "secondary_only": false,
+   "company_factors": [],
+   "instrument_status": "draft",
+   "external_condition": null,
+   "interpretation_note": null
+  }
+ ],
+ "sources": [
+  {
+   "id": "8d4be09d-2837-4384-8ec9-24f7103c1b76",
+   "run_id": "a32dfd55-617d-42d5-9005-6f67e95c0245",
+   "ref": "itd-135",
+   "url": "https://www.incometaxindia.gov.in/w/section-135-80",
+   "title": "Companies Act, 2013: Section 135, Corporate Social Responsibility",
+   "publisher": "Income Tax Department, Government of India",
+   "authority": "official",
+   "published_date": null,
+   "retrieved_at": "2026-12-23",
+   "recorded": true,
+   "cited": true
+  },
+  {
+   "id": "1a19f30f-a577-428f-8ee0-fc44aa857c2c",
+   "run_id": "a32dfd55-617d-42d5-9005-6f67e95c0245",
+   "ref": "corplaw-csr",
+   "url": "https://www.corplawupdates.in/updates/mca-csr-rules-draft-amendments-2026-schedule-vii",
+   "title": "MCA CSR Rules draft amendments 2026",
+   "publisher": "Corp Law Updates",
+   "authority": "secondary",
+   "published_date": "2026-11-19",
+   "retrieved_at": "2026-12-23",
+   "recorded": true,
+   "cited": true
+  },
+  {
+   "id": "1c88a1ae-f109-4fa1-a947-c52771e2791f",
+   "run_id": "a32dfd55-617d-42d5-9005-6f67e95c0245",
+   "ref": "ca2013-135",
+   "url": "https://ca2013.com/135-corporate-social-responsibility/",
+   "title": "Section 135: Corporate Social Responsibility",
+   "publisher": "ca2013.com",
+   "authority": "secondary",
+   "published_date": null,
+   "retrieved_at": "2026-12-23",
+   "recorded": true,
+   "cited": true
+  },
+  {
+   "id": "b2354899-1643-48fe-a52f-26361859df75",
+   "run_id": "a32dfd55-617d-42d5-9005-6f67e95c0245",
+   "ref": "ca2013-138",
+   "url": "https://ca2013.com/138-internal-audit/",
+   "title": "Section 138: Internal audit",
+   "publisher": "ca2013.com",
+   "authority": "secondary",
+   "published_date": "2026-12-10",
+   "retrieved_at": "2026-12-23",
+   "recorded": true,
+   "cited": true
+  },
+  {
+   "id": "2b85a0c0-5d6e-49ad-8d40-65ce77b836ab",
+   "run_id": "a32dfd55-617d-42d5-9005-6f67e95c0245",
+   "ref": "prs-bill2026",
+   "url": "https://prsindia.org/billtrack/the-corporate-laws-amendment-bill-2026",
+   "title": "The Corporate Laws (Amendment) Bill, 2026",
+   "publisher": "PRS Legislative Research",
+   "authority": "secondary",
+   "published_date": "2026-03-23",
+   "retrieved_at": "2026-12-23",
+   "recorded": true,
+   "cited": true
+  },
+  {
+   "id": "30c3b516-e170-408e-a904-2f59f282e9bf",
+   "run_id": "a32dfd55-617d-42d5-9005-6f67e95c0245",
+   "ref": "pib-smallco",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2204766&reg=3&lang=1",
+   "title": "MCA taking timely steps to ease compliance burden on corporates",
+   "publisher": "Press Information Bureau",
+   "authority": "official",
+   "published_date": null,
+   "retrieved_at": "2026-12-23",
+   "recorded": true,
+   "cited": false
+  },
+  {
+   "id": "3db79436-47ae-40f5-b3d2-4b6168a5a608",
+   "run_id": "a32dfd55-617d-42d5-9005-6f67e95c0245",
+   "ref": "caro-calc",
+   "url": "https://calcguru.in/?p=5884",
+   "title": "CARO 2020 applicability",
+   "publisher": "CalcGuru",
+   "authority": "secondary",
+   "published_date": null,
+   "retrieved_at": "2026-12-23",
+   "recorded": true,
+   "cited": false
+  },
+  {
+   "id": "ba8bdf74-6418-42d4-9049-6ba38d2ae1aa",
+   "run_id": "a32dfd55-617d-42d5-9005-6f67e95c0245",
+   "ref": "icsi-2016",
+   "url": "https://icsi.edu/media/portals/86/Geeta_Saar_65__Compliance_based_upon_pecuniary_limits.pdf",
+   "title": "Compliance based upon pecuniary limits (Geeta Saar 65)",
+   "publisher": "Institute of Company Secretaries of India",
+   "authority": "secondary",
+   "published_date": "2016-09-30",
+   "retrieved_at": "2026-12-23",
+   "recorded": true,
+   "cited": false
+  },
+  {
+   "id": "65fc8ae0-77c0-4246-93bb-956cbbc72e49",
+   "run_id": "a32dfd55-617d-42d5-9005-6f67e95c0245",
+   "ref": "ca2013-139",
+   "url": "https://ca2013.com/appointment-of-auditors/",
+   "title": "Section 139: Appointment of auditors",
+   "publisher": "ca2013.com",
+   "authority": "secondary",
+   "published_date": null,
+   "retrieved_at": "2026-12-23",
+   "recorded": true,
+   "cited": false
+  },
+  {
+   "id": "fc5c9d14-d935-41bd-9761-aedfa44747ee",
+   "run_id": "a32dfd55-617d-42d5-9005-6f67e95c0245",
+   "ref": "ca2013-204",
+   "url": "https://ca2013.com/204-secretarial-audit-for-bigger-companies",
+   "title": "Section 204: Secretarial audit for bigger companies",
+   "publisher": "ca2013.com",
+   "authority": "secondary",
+   "published_date": "2026-08-14",
+   "retrieved_at": "2026-12-23",
+   "recorded": true,
+   "cited": false
+  }
+ ]
+}

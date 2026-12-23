@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+__pycache__/
+.venv/
+.pytest_cache/
+*.tsbuildinfo
+evaluation-report.json
+.localdata/

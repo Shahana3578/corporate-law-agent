@@ -1,0 +1,1696 @@
+{
+ "id": "616dd387-4bac-413b-802c-1acf3979d9bd",
+ "company_id": "7edc7c06-85a6-40ef-b1a2-86e41d5432c4",
+ "question": "Which rules changed recently?",
+ "profile_snapshot": {
+  "name": "Full Details Pvt Ltd",
+  "workers": 120,
+  "industry": "manufacturing",
+  "employees": 150,
+  "is_listed": false,
+  "is_holding": false,
+  "uses_power": true,
+  "deposits_cr": 0,
+  "turnover_cr": 25,
+  "company_type": "private",
+  "net_worth_cr": 12,
+  "borrowings_cr": 8,
+  "is_subsidiary": true,
+  "net_profit_cr": 1.5,
+  "parent_is_public": false,
+  "paid_up_capital_cr": 5,
+  "has_foreign_investment": false,
+  "has_msme_dues_over_45_days": false
+ },
+ "status": "completed",
+ "answer_status": "answered",
+ "mode": "demo",
+ "result": {
+  "mode": "demo",
+  "stats": {
+   "calls": 0,
+   "model": "offline-recorded",
+   "search": "recorded",
+   "cost_usd": null,
+   "proposed": 31,
+   "malformed": 0,
+   "latency_ms": 148,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "dropped_sentences": 0
+  },
+  "trace": [
+   {
+    "ms": 13,
+    "agent": "Query Understanding",
+    "summary": "Find which requirements apply. Planned 8 searches."
+   },
+   {
+    "ms": 126,
+    "agent": "Legal Research",
+    "summary": "Read 22 sources (8 official) and noted 31 possible requirements."
+   },
+   {
+    "ms": 5,
+    "agent": "Source Verification",
+    "summary": "30 passed the quote, section and threshold checks. 1 were rejected."
+   },
+   {
+    "ms": 2,
+    "agent": "Applicability Analysis",
+    "summary": "11 applicable, 2 conditional, 4 not established."
+   },
+   {
+    "ms": 0,
+    "agent": "Summary Generation",
+    "summary": "Wrote 4 summary lines."
+   }
+  ],
+  "run_id": "03bbc2e3-58ee-4c14-8df5-6ae185e06a86",
+  "summary": [
+   {
+    "kind": "statutory",
+    "text": "11 requirements apply to this company: Dematerialisation of securities, Board's report: sexual harassment complaint data, Grievance Redressal Committee, Factory status, Registration of establishment, Appointment letters and health check-ups and 5 more.",
+    "requirement_ids": [
+     "R1",
+     "R2",
+     "R3",
+     "R4",
+     "R5",
+     "R6",
+     "R7",
+     "R8",
+     "R9",
+     "R10",
+     "R11"
+    ]
+   },
+   {
+    "kind": "statutory",
+    "text": "2 may apply, depending on facts that are not settled: Works Committee, Safety Committee.",
+    "requirement_ids": [
+     "R12",
+     "R13"
+    ]
+   },
+   {
+    "kind": "statutory",
+    "text": "4 are not established on the figures given: Small company status, Corporate Social Responsibility, MSME-1 half-yearly return, Standing orders.",
+    "requirement_ids": [
+     "R14",
+     "R15",
+     "R16",
+     "R17"
+    ]
+   },
+   {
+    "kind": "statutory",
+    "text": "Watch these proposals, which are not law yet: Proposed: higher CSR profit trigger, Proposed: higher small company limits, Draft: CSR Rules and Schedule VII changes.",
+    "requirement_ids": [
+     "R18",
+     "R19",
+     "R20"
+    ]
+   }
+  ],
+  "question": "Which rules changed recently?",
+  "answered_on": "2026-12-23",
+  "assumptions": [],
+  "answer_status": "answered",
+  "rejected_claims": [
+   {
+    "act": "Companies Act, 2013",
+    "title": "Dematerialisation of securities",
+    "section": "29",
+    "problems": [
+     "Section 29 is not mentioned in the source"
+    ],
+    "source_url": "https://www.jsalaw.com/wp-content/uploads/2026/01/JSA-Prism-Corporate-January-2026-Small-CompanyJan-2.pdf"
+   }
+  ],
+  "uncertainty_notes": [
+   "Small company status: 1 other source gave different limits and may be out of date. The result uses “G.S.R. 880(E): Companies (Specification of definition details) Amendment Rules, 2025” because it is official.",
+   "Safety Committee: Sources disagree and the point is not settled. A person should check the official text.",
+   "Findings that rest only on secondary sources: 4 of 20. Check them against the official text before you act.",
+   "Claims left out because the source did not support them: 1.",
+   "Labour rules can differ by state. The state was not checked."
+  ],
+  "missing_information": []
+ },
+ "error": null,
+ "created_at": "2026-12-23T06:18:43.429Z",
+ "requirements": [
+  {
+   "id": "R1",
+   "act": "Companies Act, 2013",
+   "rule": "Rule 9B",
+   "title": "Dematerialisation of securities",
+   "reason": "The profile meets the test: it is treated as a private company, it is not a small company.",
+   "status": "Applicable",
+   "missing": [],
+   "section": "29",
+   "category": "company_law",
+   "conflict": null,
+   "citations": [
+    {
+     "url": "https://www.roedl.com/wp-content/uploads/2026/03/Roedl-India-Dematerialisation-Securities.pdf",
+     "quote": "every Private Company, other than a small company, issued securities only in dematerialised form.",
+     "title": "India: Dematerialisation of securities",
+     "authority": "secondary",
+     "publisher": "Roedl & Partner",
+     "source_id": "roedl-9b",
+     "retrieved_at": "2026-12-23"
+    },
+    {
+     "url": "https://www.roedl.com/wp-content/uploads/2026/03/Roedl-India-Dematerialisation-Securities.pdf",
+     "quote": "extended to 30th June 2025",
+     "title": "India: Dematerialisation of securities",
+     "authority": "secondary",
+     "publisher": "Roedl & Partner",
+     "source_id": "roedl-9b",
+     "retrieved_at": "2026-12-23"
+    }
+   ],
+   "threshold": "A private company, not a small company",
+   "conditions": [
+    [
+     {
+      "op": "==",
+      "field": "effective_type",
+      "value": "private"
+     },
+     {
+      "op": "==",
+      "field": "is_small_company",
+      "value": false
+     }
+    ]
+   ],
+   "obligation": "Issue securities only in dematerialised form, help existing holders dematerialise their securities, obtain an ISIN and file Form PAS-6 every six months.",
+   "reason_code": "test_met",
+   "effective_date": "2025-06-30",
+   "secondary_only": true,
+   "company_factors": [
+    {
+     "field": "effective_type",
+     "label": "Treated in law as",
+     "value": "Private"
+    },
+    {
+     "field": "is_small_company",
+     "label": "Small company status",
+     "value": "No"
+    }
+   ],
+   "instrument_status": "in_force",
+   "external_condition": null,
+   "interpretation_note": null
+  },
+  {
+   "id": "R2",
+   "act": "Companies Act, 2013",
+   "rule": "Companies (Accounts) Second Amendment Rules, 2025",
+   "title": "Board's report: sexual harassment complaint data",
+   "reason": "It applies to every company.",
+   "status": "Applicable",
+   "missing": [],
+   "section": "134",
+   "category": "company_law",
+   "conflict": null,
+   "citations": [
+    {
+     "url": "https://www.jsalaw.com/wp-content/uploads/2025/06/JSA-Prism-June-2025-POSH-Compliance-.Final_.pdf",
+     "quote": "are now additionally required to disclose the following",
+     "title": "JSA Prism, June 2025: POSH compliance",
+     "authority": "secondary",
+     "publisher": "JSA Advocates & Solicitors",
+     "source_id": "jsa-posh",
+     "retrieved_at": "2026-12-23"
+    },
+    {
+     "url": "https://www.jsalaw.com/wp-content/uploads/2025/06/JSA-Prism-June-2025-POSH-Compliance-.Final_.pdf",
+     "quote": "These Amendment Rules will be effective from July 14, 2025.",
+     "title": "JSA Prism, June 2025: POSH compliance",
+     "authority": "secondary",
+     "publisher": "JSA Advocates & Solicitors",
+     "source_id": "jsa-posh",
+     "retrieved_at": "2026-12-23"
+    },
+    {
+     "url": "https://www.scconline.com/blog/post/2025/07/01/companies-to-report-data-on-sexual-harassment-complaints-mca-companies-accounts-second-amendment-rules/",
+     "quote": "mandates all Companies to report data on sexual harassment complaints.",
+     "title": "Companies to report data on sexual harassment complaints",
+     "authority": "secondary",
+     "publisher": "SCC Online",
+     "source_id": "scc-posh",
+     "retrieved_at": "2026-12-23"
+    }
+   ],
+   "threshold": "Applies to every company",
+   "conditions": [
+    []
+   ],
+   "obligation": "State in the Board's report how many complaints were received, disposed of and pending for more than 90 days.",
+   "reason_code": "test_met",
+   "effective_date": "2025-07-14",
+   "secondary_only": true,
+   "company_factors": [],
+   "instrument_status": "in_force",
+   "external_condition": null,
+   "interpretation_note": null
+  },
+  {
+   "id": "R3",
+   "act": "Industrial Relations Code, 2020",
+   "rule": null,
+   "title": "Grievance Redressal Committee",
+   "reason": "The profile meets the test: workers is 120.",
+   "status": "Applicable",
+   "missing": [],
+   "section": "4",
+   "category": "labour_law",
+   "conflict": null,
+   "citations": [
+    {
+     "url": "https://www.labour.gov.in/static/uploads/2026/02/83978455025732b99b0165def80ab171.pdf",
+     "quote": "Grievance Redressal Committee: 20 or more workers",
+     "title": "Compliance Handbook for Employers Under the Four Labour Codes (Central)",
+     "authority": "official",
+     "publisher": "Ministry of Labour & Employment",
+     "source_id": "labour-handbook",
+     "retrieved_at": "2026-12-23"
+    },
+    {
+     "url": "https://prsindia.org/files/bills_acts/bills_parliament/2020/Industrial%20Relations%20Code,%202020.pdf",
+     "quote": "Every industrial establishment employing twenty or more workers shall have one or more Grievance Redressal Committees.",
+     "title": "The Industrial Relations Code, 2020",
+     "authority": "secondary",
+     "publisher": "PRS Legislative Research",
+     "source_id": "prs-ir",
+     "retrieved_at": "2026-12-23"
+    }
+   ],
+   "threshold": "Workers at least 20",
+   "conditions": [
+    [
+     {
+      "op": ">=",
+      "field": "workers",
+      "value": 20
+     }
+    ]
+   ],
+   "obligation": "Set up one or more Grievance Redressal Committees.",
+   "reason_code": "test_met",
+   "effective_date": null,
+   "secondary_only": false,
+   "company_factors": [
+    {
+     "field": "workers",
+     "label": "Workers",
+     "value": "120"
+    }
+   ],
+   "instrument_status": "in_force",
+   "external_condition": null,
+   "interpretation_note": "State rules may add forms or details. Most private employers follow state rules, not the Central Rules."
+  },
+  {
+   "id": "R4",
+   "act": "Occupational Safety, Health and Working Conditions Code, 2020",
+   "rule": null,
+   "title": "Factory status",
+   "reason": "The profile meets the test: industry is Manufacturing, manufacturing uses power, workers is 120.",
+   "status": "Applicable",
+   "missing": [],
+   "section": "2(w)",
+   "category": "labour_law",
+   "conflict": null,
+   "citations": [
+    {
+     "url": "https://prsindia.org/files/bills_acts/bills_parliament/2020/Occupational%20Safety,%20Health%20And%20Working%20Conditions%20Code,%202020.pdf",
+     "quote": "whereon twenty or more workers are working",
+     "title": "The Occupational Safety, Health and Working Conditions Code, 2020",
+     "authority": "secondary",
+     "publisher": "PRS Legislative Research",
+     "source_id": "prs-osh",
+     "retrieved_at": "2026-12-23"
+    },
+    {
+     "url": "https://prsindia.org/files/bills_acts/bills_parliament/2020/Occupational%20Safety,%20Health%20And%20Working%20Conditions%20Code,%202020.pdf",
+     "quote": "with the aid of power",
+     "title": "The Occupational Safety, Health and Working Conditions Code, 2020",
+     "authority": "secondary",
+     "publisher": "PRS Legislative Research",
+     "source_id": "prs-osh",
+     "retrieved_at": "2026-12-23"
+    },
+    {
+     "url": "https://prsindia.org/files/bills_acts/bills_parliament/2020/Occupational%20Safety,%20Health%20And%20Working%20Conditions%20Code,%202020.pdf",
+     "quote": "forty or more workers",
+     "title": "The Occupational Safety, Health and Working Conditions Code, 2020",
+     "authority": "secondary",
+     "publisher": "PRS Legislative Research",
+     "source_id": "prs-osh",
+     "retrieved_at": "2026-12-23"
+    }
+   ],
+   "threshold": "Industry Manufacturing, manufacturing uses power, workers at least 20; or industry Manufacturing, manufacturing does not use power, workers at least 40",
+   "conditions": [
+    [
+     {
+      "op": "==",
+      "field": "industry",
+      "value": "manufacturing"
+     },
+     {
+      "op": "==",
+      "field": "uses_power",
+      "value": true
+     },
+     {
+      "op": ">=",
+      "field": "workers",
+      "value": 20
+     }
+    ],
+    [
+     {
+      "op": "==",
+      "field": "industry",
+      "value": "manufacturing"
+     },
+     {
+      "op": "==",
+      "field": "uses_power",
+      "value": false
+     },
+     {
+      "op": ">=",
+      "field": "workers",
+      "value": 40
+     }
+    ]
+   ],
+   "obligation": "Follow the factory provisions of the Code, including licensing.",
+   "reason_code": "test_met",
+   "effective_date": null,
+   "secondary_only": true,
+   "company_factors": [
+    {
+     "field": "industry",
+     "label": "Industry",
+     "value": "Manufacturing"
+    },
+    {
+     "field": "uses_power",
+     "label": "Manufacturing uses power",
+     "value": "Yes"
+    },
+    {
+     "field": "workers",
+     "label": "Workers",
+     "value": "120"
+    }
+   ],
+   "instrument_status": "in_force",
+   "external_condition": null,
+   "interpretation_note": "State rules may add forms or details. Most private employers follow state rules, not the Central Rules."
+  },
+  {
+   "id": "R5",
+   "act": "Occupational Safety, Health and Working Conditions Code, 2020",
+   "rule": null,
+   "title": "Registration of establishment",
+   "reason": "The profile meets the test: employees is 150.",
+   "status": "Applicable",
+   "missing": [],
+   "section": "3",
+   "category": "labour_law",
+   "conflict": null,
+   "citations": [
+    {
+     "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251122702801.pdf",
+     "quote": "Uniform threshold of 10 employees; one registration for an establishment",
+     "title": "Occupational Safety, Health and Working Conditions Code: explainer",
+     "authority": "official",
+     "publisher": "Press Information Bureau",
+     "source_id": "pib-osh",
+     "retrieved_at": "2026-12-23"
+    }
+   ],
+   "threshold": "Employees at least 10",
+   "conditions": [
+    [
+     {
+      "op": ">=",
+      "field": "employees",
+      "value": 10
+     }
+    ]
+   ],
+   "obligation": "Register the establishment electronically.",
+   "reason_code": "test_met",
+   "effective_date": "2025-11-21",
+   "secondary_only": false,
+   "company_factors": [
+    {
+     "field": "employees",
+     "label": "Employees",
+     "value": "150"
+    }
+   ],
+   "instrument_status": "in_force",
+   "external_condition": null,
+   "interpretation_note": "State rules may add forms or details. Most private employers follow state rules, not the Central Rules."
+  },
+  {
+   "id": "R6",
+   "act": "Occupational Safety, Health and Working Conditions Code, 2020",
+   "rule": null,
+   "title": "Appointment letters and health check-ups",
+   "reason": "The profile meets the test: employees is 150.",
+   "status": "Applicable",
+   "missing": [],
+   "section": "6",
+   "category": "labour_law",
+   "conflict": null,
+   "citations": [
+    {
+     "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251122702801.pdf",
+     "quote": "Every employee will be eligible for free annual health check-ups.",
+     "title": "Occupational Safety, Health and Working Conditions Code: explainer",
+     "authority": "official",
+     "publisher": "Press Information Bureau",
+     "source_id": "pib-osh",
+     "retrieved_at": "2026-12-23"
+    },
+    {
+     "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251122702801.pdf",
+     "quote": "Every employee will be given appointment letters in the prescribed format",
+     "title": "Occupational Safety, Health and Working Conditions Code: explainer",
+     "authority": "official",
+     "publisher": "Press Information Bureau",
+     "source_id": "pib-osh",
+     "retrieved_at": "2026-12-23"
+    }
+   ],
+   "threshold": "Employees at least 1",
+   "conditions": [
+    [
+     {
+      "op": ">=",
+      "field": "employees",
+      "value": 1
+     }
+    ]
+   ],
+   "obligation": "Give every employee an appointment letter in the prescribed format and a free annual health check-up.",
+   "reason_code": "test_met",
+   "effective_date": "2025-11-21",
+   "secondary_only": false,
+   "company_factors": [
+    {
+     "field": "employees",
+     "label": "Employees",
+     "value": "150"
+    }
+   ],
+   "instrument_status": "in_force",
+   "external_condition": null,
+   "interpretation_note": "State rules may add forms or details. Most private employers follow state rules, not the Central Rules."
+  },
+  {
+   "id": "R7",
+   "act": "Occupational Safety, Health and Working Conditions Code, 2020",
+   "rule": null,
+   "title": "Canteen",
+   "reason": "The profile meets the test: workers is 120.",
+   "status": "Applicable",
+   "missing": [],
+   "section": "24",
+   "category": "labour_law",
+   "conflict": null,
+   "citations": [
+    {
+     "url": "https://www.labour.gov.in/static/uploads/2026/02/83978455025732b99b0165def80ab171.pdf",
+     "quote": "Canteen: 100 or more workers",
+     "title": "Compliance Handbook for Employers Under the Four Labour Codes (Central)",
+     "authority": "official",
+     "publisher": "Ministry of Labour & Employment",
+     "source_id": "labour-handbook",
+     "retrieved_at": "2026-12-23"
+    },
+    {
+     "url": "https://prsindia.org/files/bills_acts/bills_parliament/2020/Occupational%20Safety,%20Health%20And%20Working%20Conditions%20Code,%202020.pdf",
+     "quote": "facilities of canteen in an establishment for employees thereof, wherein one hundred or more workers",
+     "title": "The Occupational Safety, Health and Working Conditions Code, 2020",
+     "authority": "secondary",
+     "publisher": "PRS Legislative Research",
+     "source_id": "prs-osh",
+     "retrieved_at": "2026-12-23"
+    }
+   ],
+   "threshold": "Workers at least 100",
+   "conditions": [
+    [
+     {
+      "op": ">=",
+      "field": "workers",
+      "value": 100
+     }
+    ]
+   ],
+   "obligation": "Provide canteen facilities for employees.",
+   "reason_code": "test_met",
+   "effective_date": null,
+   "secondary_only": false,
+   "company_factors": [
+    {
+     "field": "workers",
+     "label": "Workers",
+     "value": "120"
+    }
+   ],
+   "instrument_status": "in_force",
+   "external_condition": null,
+   "interpretation_note": "State rules may add forms or details. Most private employers follow state rules, not the Central Rules."
+  },
+  {
+   "id": "R8",
+   "act": "Code on Social Security, 2020",
+   "rule": null,
+   "title": "Employees' Provident Fund",
+   "reason": "The profile meets the test: employees is 150.",
+   "status": "Applicable",
+   "missing": [],
+   "section": "15",
+   "category": "labour_law",
+   "conflict": null,
+   "citations": [
+    {
+     "url": "https://www.labour.gov.in/static/uploads/2026/02/83978455025732b99b0165def80ab171.pdf",
+     "quote": "EPF: 20 or more employees",
+     "title": "Compliance Handbook for Employers Under the Four Labour Codes (Central)",
+     "authority": "official",
+     "publisher": "Ministry of Labour & Employment",
+     "source_id": "labour-handbook",
+     "retrieved_at": "2026-12-23"
+    }
+   ],
+   "threshold": "Employees at least 20",
+   "conditions": [
+    [
+     {
+      "op": ">=",
+      "field": "employees",
+      "value": 20
+     }
+    ]
+   ],
+   "obligation": "Register for EPF and pay monthly contributions.",
+   "reason_code": "test_met",
+   "effective_date": null,
+   "secondary_only": false,
+   "company_factors": [
+    {
+     "field": "employees",
+     "label": "Employees",
+     "value": "150"
+    }
+   ],
+   "instrument_status": "in_force",
+   "external_condition": null,
+   "interpretation_note": null
+  },
+  {
+   "id": "R9",
+   "act": "Code on Social Security, 2020",
+   "rule": null,
+   "title": "Employees' State Insurance",
+   "reason": "The profile meets the test: employees is 150.",
+   "status": "Applicable",
+   "missing": [],
+   "section": "First Schedule, Chapter IV",
+   "category": "labour_law",
+   "conflict": null,
+   "citations": [
+    {
+     "url": "https://www.labour.gov.in/static/uploads/2026/02/83978455025732b99b0165def80ab171.pdf",
+     "quote": "ESI: 10 or more persons, any number for hazardous activities",
+     "title": "Compliance Handbook for Employers Under the Four Labour Codes (Central)",
+     "authority": "official",
+     "publisher": "Ministry of Labour & Employment",
+     "source_id": "labour-handbook",
+     "retrieved_at": "2026-12-23"
+    }
+   ],
+   "threshold": "Employees at least 10",
+   "conditions": [
+    [
+     {
+      "op": ">=",
+      "field": "employees",
+      "value": 10
+     }
+    ]
+   ],
+   "obligation": "Register with ESIC and pay contributions for covered employees.",
+   "reason_code": "test_met",
+   "effective_date": null,
+   "secondary_only": false,
+   "company_factors": [
+    {
+     "field": "employees",
+     "label": "Employees",
+     "value": "150"
+    }
+   ],
+   "instrument_status": "in_force",
+   "external_condition": null,
+   "interpretation_note": "Only employees within the notified wage ceiling are covered. The ceiling is not in the evidence found."
+  },
+  {
+   "id": "R10",
+   "act": "Code on Social Security, 2020",
+   "rule": null,
+   "title": "Gratuity",
+   "reason": "The profile meets the test: employees is 150.",
+   "status": "Applicable",
+   "missing": [],
+   "section": "53",
+   "category": "labour_law",
+   "conflict": null,
+   "citations": [
+    {
+     "url": "https://www.labour.gov.in/static/uploads/2026/02/83978455025732b99b0165def80ab171.pdf",
+     "quote": "Gratuity: 10 or more employees",
+     "title": "Compliance Handbook for Employers Under the Four Labour Codes (Central)",
+     "authority": "official",
+     "publisher": "Ministry of Labour & Employment",
+     "source_id": "labour-handbook",
+     "retrieved_at": "2026-12-23"
+    }
+   ],
+   "threshold": "Employees at least 10",
+   "conditions": [
+    [
+     {
+      "op": ">=",
+      "field": "employees",
+      "value": 10
+     }
+    ]
+   ],
+   "obligation": "Pay gratuity to eligible employees when they leave.",
+   "reason_code": "test_met",
+   "effective_date": null,
+   "secondary_only": false,
+   "company_factors": [
+    {
+     "field": "employees",
+     "label": "Employees",
+     "value": "150"
+    }
+   ],
+   "instrument_status": "in_force",
+   "external_condition": null,
+   "interpretation_note": null
+  },
+  {
+   "id": "R11",
+   "act": "Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013",
+   "rule": null,
+   "title": "Internal Committee",
+   "reason": "The profile meets the test: employees is 150.",
+   "status": "Applicable",
+   "missing": [],
+   "section": "4",
+   "category": "labour_law",
+   "conflict": null,
+   "citations": [
+    {
+     "url": "https://ncte.gov.in/Website/PDF/A2013-14.pdf",
+     "quote": "Every employer of a workplace shall, by an order in writing, constitute a Committee",
+     "title": "Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013",
+     "authority": "official",
+     "publisher": "National Council for Teacher Education (hosted copy of the Act)",
+     "source_id": "ncte-posh",
+     "retrieved_at": "2026-12-23"
+    },
+    {
+     "url": "https://ncte.gov.in/Website/PDF/A2013-14.pdf",
+     "quote": "due to having less than ten workers.",
+     "title": "Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013",
+     "authority": "official",
+     "publisher": "National Council for Teacher Education (hosted copy of the Act)",
+     "source_id": "ncte-posh",
+     "retrieved_at": "2026-12-23"
+    }
+   ],
+   "threshold": "Employees at least 10",
+   "conditions": [
+    [
+     {
+      "op": ">=",
+      "field": "employees",
+      "value": 10
+     }
+    ]
+   ],
+   "obligation": "Set up an Internal Committee by written order at each workplace, and prepare a yearly report.",
+   "reason_code": "test_met",
+   "effective_date": null,
+   "secondary_only": false,
+   "company_factors": [
+    {
+     "field": "employees",
+     "label": "Employees",
+     "value": "150"
+    }
+   ],
+   "instrument_status": "in_force",
+   "external_condition": null,
+   "interpretation_note": "The ten-worker level is read from section 6(1) together with section 4(1)."
+  },
+  {
+   "id": "R12",
+   "act": "Industrial Relations Code, 2020",
+   "rule": null,
+   "title": "Works Committee",
+   "reason": "The profile meets the test: workers is 120. One point is still open. Applies only if the appropriate Government requires it by general or special order.",
+   "status": "Conditional",
+   "missing": [],
+   "section": "3",
+   "category": "labour_law",
+   "conflict": null,
+   "citations": [
+    {
+     "url": "https://www.labour.gov.in/static/uploads/2026/02/83978455025732b99b0165def80ab171.pdf",
+     "quote": "Works Committee: 100 or more workers",
+     "title": "Compliance Handbook for Employers Under the Four Labour Codes (Central)",
+     "authority": "official",
+     "publisher": "Ministry of Labour & Employment",
+     "source_id": "labour-handbook",
+     "retrieved_at": "2026-12-23"
+    },
+    {
+     "url": "https://prsindia.org/files/bills_acts/bills_parliament/2020/Industrial%20Relations%20Code,%202020.pdf",
+     "quote": "one hundred or more workers are employed or have been employed on any day in the preceding twelve months.",
+     "title": "The Industrial Relations Code, 2020",
+     "authority": "secondary",
+     "publisher": "PRS Legislative Research",
+     "source_id": "prs-ir",
+     "retrieved_at": "2026-12-23"
+    }
+   ],
+   "threshold": "Workers at least 100",
+   "conditions": [
+    [
+     {
+      "op": ">=",
+      "field": "workers",
+      "value": 100
+     }
+    ]
+   ],
+   "obligation": "Set up a Works Committee if the government orders it.",
+   "reason_code": "external_condition",
+   "effective_date": null,
+   "secondary_only": false,
+   "company_factors": [
+    {
+     "field": "workers",
+     "label": "Workers",
+     "value": "120"
+    }
+   ],
+   "instrument_status": "in_force",
+   "external_condition": "Applies only if the appropriate Government requires it by general or special order.",
+   "interpretation_note": null
+  },
+  {
+   "id": "R13",
+   "act": "Occupational Safety, Health and Working Conditions Code, 2020",
+   "rule": null,
+   "title": "Safety Committee",
+   "reason": "Sources disagree on the test and neither is clearly newer or stronger. The profile does not meet the test: workers is 120.",
+   "status": "Conditional",
+   "missing": [],
+   "section": "22",
+   "category": "labour_law",
+   "conflict": {
+    "summary": "Sources disagree and the point is not settled. A person should check the official text.",
+    "resolved": false,
+    "alternatives": [
+     {
+      "url": "https://www.labour.gov.in/static/uploads/2026/02/83978455025732b99b0165def80ab171.pdf",
+      "quote": "Safety Committee: every establishment, no numeric threshold given",
+      "authority": "official",
+      "source_id": "labour-handbook",
+      "threshold": "Applies to every company",
+      "source_title": "Compliance Handbook for Employers Under the Four Labour Codes (Central)"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251122702801.pdf",
+     "quote": "Every factory employing 500 or more workers",
+     "title": "Occupational Safety, Health and Working Conditions Code: explainer",
+     "authority": "official",
+     "publisher": "Press Information Bureau",
+     "source_id": "pib-osh",
+     "retrieved_at": "2026-12-23"
+    }
+   ],
+   "threshold": "Industry Manufacturing, workers at least 500",
+   "conditions": [
+    [
+     {
+      "op": "==",
+      "field": "industry",
+      "value": "manufacturing"
+     },
+     {
+      "op": ">=",
+      "field": "workers",
+      "value": 500
+     }
+    ]
+   ],
+   "obligation": "Set up a Safety Committee with worker representatives.",
+   "reason_code": "conflicting_sources",
+   "effective_date": "2025-11-21",
+   "secondary_only": false,
+   "company_factors": [
+    {
+     "field": "industry",
+     "label": "Industry",
+     "value": "Manufacturing"
+    },
+    {
+     "field": "workers",
+     "label": "Workers",
+     "value": "120"
+    }
+   ],
+   "instrument_status": "in_force",
+   "external_condition": "Applies where the appropriate Government requires it.",
+   "interpretation_note": "State rules may add forms or details. Most private employers follow state rules, not the Central Rules."
+  },
+  {
+   "id": "R14",
+   "act": "Companies Act, 2013",
+   "rule": "Rule 2(1)(t)",
+   "title": "Small company status",
+   "reason": "The profile does not meet the test: it is a subsidiary.",
+   "status": "Not established",
+   "missing": [],
+   "section": "2(85)",
+   "category": "company_law",
+   "conflict": {
+    "summary": "1 other source gave different limits and may be out of date. The result uses “G.S.R. 880(E): Companies (Specification of definition details) Amendment Rules, 2025” because it is official.",
+    "resolved": true,
+    "alternatives": [
+     {
+      "url": "https://www.mondaq.com/india/securities/1826004/dematerialisation-of-private-company-shares-under-rule-9b-is-your-company-truly-compliant",
+      "quote": "not exceeding ₹4 crore",
+      "authority": "secondary",
+      "source_id": "mondaq-9b",
+      "threshold": "A private company or One Person Company, not a public company, not a subsidiary, not a holding company, paid-up capital up to Rs 4 crore, turnover up to Rs 40 crore",
+      "source_title": "Dematerialisation of private company shares under Rule 9B: is your company truly compliant"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "url": "https://egazette.gov.in/WriteReadData/2025/268124.pdf",
+     "quote": "paid-up capital may not exceed ten crore rupees, and turnover may not exceed one hundred crore rupees",
+     "title": "G.S.R. 880(E): Companies (Specification of definition details) Amendment Rules, 2025",
+     "authority": "official",
+     "publisher": "Gazette of India",
+     "source_id": "gazette-880e",
+     "retrieved_at": "2026-12-23"
+    },
+    {
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2204766&reg=3&lang=1",
+     "quote": "With effect from 1st December 2025, the thresholds for small company have been enhanced.",
+     "title": "MCA taking timely steps to ease compliance burden on corporates",
+     "authority": "official",
+     "publisher": "Press Information Bureau",
+     "source_id": "pib-smallco",
+     "retrieved_at": "2026-12-23"
+    },
+    {
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2204766&reg=3&lang=1",
+     "quote": "up to Rs. 10 crores",
+     "title": "MCA taking timely steps to ease compliance burden on corporates",
+     "authority": "official",
+     "publisher": "Press Information Bureau",
+     "source_id": "pib-smallco",
+     "retrieved_at": "2026-12-23"
+    },
+    {
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2204766&reg=3&lang=1",
+     "quote": "up to Rs. 100 crores",
+     "title": "MCA taking timely steps to ease compliance burden on corporates",
+     "authority": "official",
+     "publisher": "Press Information Bureau",
+     "source_id": "pib-smallco",
+     "retrieved_at": "2026-12-23"
+    },
+    {
+     "url": "https://www.jsalaw.com/wp-content/uploads/2026/01/JSA-Prism-Corporate-January-2026-Small-CompanyJan-2.pdf",
+     "quote": "Paid-up share capital does not exceed INR 10 crore and turnover does not exceed INR 100 crore",
+     "title": "JSA Prism, Corporate, January 2026: Small company",
+     "authority": "secondary",
+     "publisher": "JSA Advocates & Solicitors",
+     "source_id": "jsa-smallco",
+     "retrieved_at": "2026-12-23"
+    },
+    {
+     "url": "https://www.jsalaw.com/wp-content/uploads/2026/01/JSA-Prism-Corporate-January-2026-Small-CompanyJan-2.pdf",
+     "quote": "cannot be considered to be a small company",
+     "title": "JSA Prism, Corporate, January 2026: Small company",
+     "authority": "secondary",
+     "publisher": "JSA Advocates & Solicitors",
+     "source_id": "jsa-smallco",
+     "retrieved_at": "2026-12-23"
+    }
+   ],
+   "threshold": "A private company or One Person Company, not a public company, not a subsidiary, not a holding company, paid-up capital up to Rs 10 crore, turnover up to Rs 100 crore",
+   "conditions": [
+    [
+     {
+      "op": "in",
+      "field": "company_type",
+      "value": [
+       "private",
+       "opc"
+      ]
+     },
+     {
+      "op": "!=",
+      "field": "effective_type",
+      "value": "public"
+     },
+     {
+      "op": "==",
+      "field": "is_subsidiary",
+      "value": false
+     },
+     {
+      "op": "==",
+      "field": "is_holding",
+      "value": false
+     },
+     {
+      "op": "<=",
+      "field": "paid_up_capital_cr",
+      "value": 10
+     },
+     {
+      "op": "<=",
+      "field": "turnover_cr",
+      "value": 100
+     }
+    ]
+   ],
+   "obligation": "If the company is a small company it gets lighter compliance, such as an abridged annual return, two Board meetings a year and reduced penalties. A holding or subsidiary company cannot use this status.",
+   "reason_code": "test_not_met",
+   "effective_date": "2025-12-01",
+   "secondary_only": false,
+   "company_factors": [
+    {
+     "field": "company_type",
+     "label": "Company type",
+     "value": "Private"
+    },
+    {
+     "field": "effective_type",
+     "label": "Treated in law as",
+     "value": "Private"
+    },
+    {
+     "field": "is_subsidiary",
+     "label": "Subsidiary company",
+     "value": "Yes"
+    },
+    {
+     "field": "is_holding",
+     "label": "Holding company",
+     "value": "No"
+    },
+    {
+     "field": "paid_up_capital_cr",
+     "label": "Paid-up capital",
+     "value": "Rs 5 crore"
+    },
+    {
+     "field": "turnover_cr",
+     "label": "Turnover",
+     "value": "Rs 25 crore"
+    }
+   ],
+   "instrument_status": "in_force",
+   "external_condition": null,
+   "interpretation_note": null
+  },
+  {
+   "id": "R15",
+   "act": "Companies Act, 2013",
+   "rule": null,
+   "title": "Corporate Social Responsibility",
+   "reason": "The profile does not meet the test: net worth is Rs 12 crore, turnover is Rs 25 crore, net profit is Rs 1.5 crore.",
+   "status": "Not established",
+   "missing": [],
+   "section": "135",
+   "category": "company_law",
+   "conflict": null,
+   "citations": [
+    {
+     "url": "https://www.incometaxindia.gov.in/w/section-135-80",
+     "quote": "net worth of rupees five hundred crore or more",
+     "title": "Companies Act, 2013: Section 135, Corporate Social Responsibility",
+     "authority": "official",
+     "publisher": "Income Tax Department, Government of India",
+     "source_id": "itd-135",
+     "retrieved_at": "2026-12-23"
+    },
+    {
+     "url": "https://www.incometaxindia.gov.in/w/section-135-80",
+     "quote": "turnover of 1,000 crore rupees or more; net profit of 5 crore rupees or more",
+     "title": "Companies Act, 2013: Section 135, Corporate Social Responsibility",
+     "authority": "official",
+     "publisher": "Income Tax Department, Government of India",
+     "source_id": "itd-135",
+     "retrieved_at": "2026-12-23"
+    },
+    {
+     "url": "https://ca2013.com/135-corporate-social-responsibility/",
+     "quote": "Every company having net worth of rupees five hundred crore or more",
+     "title": "Section 135: Corporate Social Responsibility",
+     "authority": "secondary",
+     "publisher": "ca2013.com",
+     "source_id": "ca2013-135",
+     "retrieved_at": "2026-12-23"
+    },
+    {
+     "url": "https://ca2013.com/135-corporate-social-responsibility/",
+     "quote": "turnover of rupees one thousand crore or more, or a net profit of rupees five crore or more",
+     "title": "Section 135: Corporate Social Responsibility",
+     "authority": "secondary",
+     "publisher": "ca2013.com",
+     "source_id": "ca2013-135",
+     "retrieved_at": "2026-12-23"
+    },
+    {
+     "url": "https://ca2013.com/135-corporate-social-responsibility/",
+     "quote": "at least two per cent",
+     "title": "Section 135: Corporate Social Responsibility",
+     "authority": "secondary",
+     "publisher": "ca2013.com",
+     "source_id": "ca2013-135",
+     "retrieved_at": "2026-12-23"
+    }
+   ],
+   "threshold": "Net worth at least Rs 500 crore; or turnover at least Rs 1000 crore; or net profit at least Rs 5 crore",
+   "conditions": [
+    [
+     {
+      "op": ">=",
+      "field": "net_worth_cr",
+      "value": 500
+     }
+    ],
+    [
+     {
+      "op": ">=",
+      "field": "turnover_cr",
+      "value": 1000
+     }
+    ],
+    [
+     {
+      "op": ">=",
+      "field": "net_profit_cr",
+      "value": 5
+     }
+    ]
+   ],
+   "obligation": "Set up a CSR Committee of the Board and spend at least 2% of the average net profit of the last three financial years on CSR.",
+   "reason_code": "test_not_met",
+   "effective_date": "2014-04-01",
+   "secondary_only": false,
+   "company_factors": [
+    {
+     "field": "net_worth_cr",
+     "label": "Net worth",
+     "value": "Rs 12 crore"
+    },
+    {
+     "field": "turnover_cr",
+     "label": "Turnover",
+     "value": "Rs 25 crore"
+    },
+    {
+     "field": "net_profit_cr",
+     "label": "Net profit",
+     "value": "Rs 1.5 crore"
+    }
+   ],
+   "instrument_status": "in_force",
+   "external_condition": null,
+   "interpretation_note": null
+  },
+  {
+   "id": "R16",
+   "act": "Companies Act, 2013",
+   "rule": "Form MSME-1",
+   "title": "MSME-1 half-yearly return",
+   "reason": "The profile does not meet the test: it has no such overdue payments.",
+   "status": "Not established",
+   "missing": [],
+   "section": "405",
+   "category": "company_law",
+   "conflict": null,
+   "citations": [
+    {
+     "url": "https://taxguru.in/company-law/msme-form-1-due-31-october-2026-report-overdue-supplier-payments.html",
+     "quote": "payments pending to a micro or small enterprise supplier for more than 45 days",
+     "title": "MSME Form 1 due 31 October 2026: report overdue supplier payments",
+     "authority": "secondary",
+     "publisher": "TaxGuru",
+     "source_id": "taxguru-msme",
+     "retrieved_at": "2026-12-23"
+    }
+   ],
+   "threshold": "Has dues to micro or small suppliers over 45 days",
+   "conditions": [
+    [
+     {
+      "op": "==",
+      "field": "has_msme_dues_over_45_days",
+      "value": true
+     }
+    ]
+   ],
+   "obligation": "File Form MSME-1 for each half-year in which dues to micro or small suppliers are more than 45 days old.",
+   "reason_code": "test_not_met",
+   "effective_date": "2024-07-15",
+   "secondary_only": true,
+   "company_factors": [
+    {
+     "field": "has_msme_dues_over_45_days",
+     "label": "Dues to micro or small suppliers over 45 days",
+     "value": "No"
+    }
+   ],
+   "instrument_status": "in_force",
+   "external_condition": null,
+   "interpretation_note": null
+  },
+  {
+   "id": "R17",
+   "act": "Industrial Relations Code, 2020",
+   "rule": null,
+   "title": "Standing orders",
+   "reason": "The profile does not meet the test: workers is 120.",
+   "status": "Not established",
+   "missing": [],
+   "section": "28",
+   "category": "labour_law",
+   "conflict": null,
+   "citations": [
+    {
+     "url": "https://www.labour.gov.in/static/uploads/2026/02/83978455025732b99b0165def80ab171.pdf",
+     "quote": "Standing Orders: 300 or more workers",
+     "title": "Compliance Handbook for Employers Under the Four Labour Codes (Central)",
+     "authority": "official",
+     "publisher": "Ministry of Labour & Employment",
+     "source_id": "labour-handbook",
+     "retrieved_at": "2026-12-23"
+    },
+    {
+     "url": "https://prsindia.org/files/bills_acts/bills_parliament/2020/Industrial%20Relations%20Code,%202020.pdf",
+     "quote": "three hundred or more than three hundred workers",
+     "title": "The Industrial Relations Code, 2020",
+     "authority": "secondary",
+     "publisher": "PRS Legislative Research",
+     "source_id": "prs-ir",
+     "retrieved_at": "2026-12-23"
+    }
+   ],
+   "threshold": "Workers at least 300",
+   "conditions": [
+    [
+     {
+      "op": ">=",
+      "field": "workers",
+      "value": 300
+     }
+    ]
+   ],
+   "obligation": "Prepare and certify standing orders for workers.",
+   "reason_code": "test_not_met",
+   "effective_date": null,
+   "secondary_only": false,
+   "company_factors": [
+    {
+     "field": "workers",
+     "label": "Workers",
+     "value": "120"
+    }
+   ],
+   "instrument_status": "in_force",
+   "external_condition": null,
+   "interpretation_note": "State rules may add forms or details. Most private employers follow state rules, not the Central Rules."
+  },
+  {
+   "id": "R18",
+   "act": "Companies Act, 2013",
+   "rule": null,
+   "title": "Proposed: higher CSR profit trigger",
+   "reason": "This is a bill, not law in force.",
+   "status": "Not established",
+   "missing": [],
+   "section": "135",
+   "category": "company_law",
+   "conflict": null,
+   "citations": [
+    {
+     "url": "https://prsindia.org/billtrack/the-corporate-laws-amendment-bill-2026",
+     "quote": "The CSR net profit trigger in section 135 rises from Rs 5 crore to Rs 10 crore",
+     "title": "The Corporate Laws (Amendment) Bill, 2026",
+     "authority": "secondary",
+     "publisher": "PRS Legislative Research",
+     "source_id": "prs-bill2026",
+     "retrieved_at": "2026-12-23"
+    }
+   ],
+   "threshold": "Net profit at least Rs 10 crore",
+   "conditions": [
+    [
+     {
+      "op": ">=",
+      "field": "net_profit_cr",
+      "value": 10
+     }
+    ]
+   ],
+   "obligation": "Proposal only. The net profit trigger for CSR would rise from Rs 5 crore to Rs 10 crore.",
+   "reason_code": "not_in_force",
+   "effective_date": null,
+   "secondary_only": false,
+   "company_factors": [
+    {
+     "field": "net_profit_cr",
+     "label": "Net profit",
+     "value": "Rs 1.5 crore"
+    }
+   ],
+   "instrument_status": "bill",
+   "external_condition": null,
+   "interpretation_note": null
+  },
+  {
+   "id": "R19",
+   "act": "Companies Act, 2013",
+   "rule": null,
+   "title": "Proposed: higher small company limits",
+   "reason": "This is a bill, not law in force.",
+   "status": "Not established",
+   "missing": [],
+   "section": "2(85)",
+   "category": "company_law",
+   "conflict": null,
+   "citations": [
+    {
+     "url": "https://prsindia.org/billtrack/the-corporate-laws-amendment-bill-2026",
+     "quote": "paid-up share capital from Rs 10 crore to Rs 20 crore, and for turnover from Rs 100 crore to Rs 200 crore",
+     "title": "The Corporate Laws (Amendment) Bill, 2026",
+     "authority": "secondary",
+     "publisher": "PRS Legislative Research",
+     "source_id": "prs-bill2026",
+     "retrieved_at": "2026-12-23"
+    }
+   ],
+   "threshold": "Paid-up capital up to Rs 20 crore, turnover up to Rs 200 crore",
+   "conditions": [
+    [
+     {
+      "op": "<=",
+      "field": "paid_up_capital_cr",
+      "value": 20
+     },
+     {
+      "op": "<=",
+      "field": "turnover_cr",
+      "value": 200
+     }
+    ]
+   ],
+   "obligation": "Proposal only. The small company limits could rise to paid-up capital of Rs 20 crore and turnover of Rs 200 crore.",
+   "reason_code": "not_in_force",
+   "effective_date": null,
+   "secondary_only": false,
+   "company_factors": [
+    {
+     "field": "paid_up_capital_cr",
+     "label": "Paid-up capital",
+     "value": "Rs 5 crore"
+    },
+    {
+     "field": "turnover_cr",
+     "label": "Turnover",
+     "value": "Rs 25 crore"
+    }
+   ],
+   "instrument_status": "bill",
+   "external_condition": null,
+   "interpretation_note": null
+  },
+  {
+   "id": "R20",
+   "act": "Companies Act, 2013",
+   "rule": "Draft CSR Second Amendment Rules, 2026",
+   "title": "Draft: CSR Rules and Schedule VII changes",
+   "reason": "The sources found do not give a test that can be checked against the profile.",
+   "status": "Not established",
+   "missing": [],
+   "section": "135",
+   "category": "company_law",
+   "conflict": null,
+   "citations": [
+    {
+     "url": "https://www.corplawupdates.in/updates/mca-csr-rules-draft-amendments-2026-schedule-vii",
+     "quote": "These are drafts only and take effect only on Gazette publication.",
+     "title": "MCA CSR Rules draft amendments 2026",
+     "authority": "secondary",
+     "publisher": "Corp Law Updates",
+     "source_id": "corplaw-csr",
+     "retrieved_at": "2026-12-23"
+    }
+   ],
+   "threshold": "Not stated in the sources found",
+   "conditions": [],
+   "obligation": "Draft only. MCA has consulted on new CSR Rules and a revised Schedule VII. The section 135 thresholds do not change.",
+   "reason_code": "no_test",
+   "effective_date": null,
+   "secondary_only": false,
+   "company_factors": [],
+   "instrument_status": "draft",
+   "external_condition": null,
+   "interpretation_note": null
+  }
+ ],
+ "sources": [
+  {
+   "id": "9902b025-db9c-4d34-9712-22a2eb10bb49",
+   "run_id": "616dd387-4bac-413b-802c-1acf3979d9bd",
+   "ref": "itd-135",
+   "url": "https://www.incometaxindia.gov.in/w/section-135-80",
+   "title": "Companies Act, 2013: Section 135, Corporate Social Responsibility",
+   "publisher": "Income Tax Department, Government of India",
+   "authority": "official",
+   "published_date": null,
+   "retrieved_at": "2026-12-23",
+   "recorded": true,
+   "cited": true
+  },
+  {
+   "id": "a10dea3c-adf8-4cd1-82e6-439d8335185b",
+   "run_id": "616dd387-4bac-413b-802c-1acf3979d9bd",
+   "ref": "labour-handbook",
+   "url": "https://www.labour.gov.in/static/uploads/2026/02/83978455025732b99b0165def80ab171.pdf",
+   "title": "Compliance Handbook for Employers Under the Four Labour Codes (Central)",
+   "publisher": "Ministry of Labour & Employment",
+   "authority": "official",
+   "published_date": "2026-02-01",
+   "retrieved_at": "2026-12-23",
+   "recorded": true,
+   "cited": true
+  },
+  {
+   "id": "54e437aa-e70a-45ef-ab8f-76c507a07bed",
+   "run_id": "616dd387-4bac-413b-802c-1acf3979d9bd",
+   "ref": "gazette-880e",
+   "url": "https://egazette.gov.in/WriteReadData/2025/268124.pdf",
+   "title": "G.S.R. 880(E): Companies (Specification of definition details) Amendment Rules, 2025",
+   "publisher": "Gazette of India",
+   "authority": "official",
+   "published_date": "2025-12-01",
+   "retrieved_at": "2026-12-23",
+   "recorded": true,
+   "cited": true
+  },
+  {
+   "id": "2b551798-298e-4049-92a0-160b0fec4899",
+   "run_id": "616dd387-4bac-413b-802c-1acf3979d9bd",
+   "ref": "pib-smallco",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2204766&reg=3&lang=1",
+   "title": "MCA taking timely steps to ease compliance burden on corporates",
+   "publisher": "Press Information Bureau",
+   "authority": "official",
+   "published_date": null,
+   "retrieved_at": "2026-12-23",
+   "recorded": true,
+   "cited": true
+  },
+  {
+   "id": "f1539241-78f1-4000-b354-f3d72d606170",
+   "run_id": "616dd387-4bac-413b-802c-1acf3979d9bd",
+   "ref": "pib-osh",
+   "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251122702801.pdf",
+   "title": "Occupational Safety, Health and Working Conditions Code: explainer",
+   "publisher": "Press Information Bureau",
+   "authority": "official",
+   "published_date": "2025-11-22",
+   "retrieved_at": "2026-12-23",
+   "recorded": true,
+   "cited": true
+  },
+  {
+   "id": "518d5882-9566-485e-8057-7ebaeb925fc1",
+   "run_id": "616dd387-4bac-413b-802c-1acf3979d9bd",
+   "ref": "ncte-posh",
+   "url": "https://ncte.gov.in/Website/PDF/A2013-14.pdf",
+   "title": "Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013",
+   "publisher": "National Council for Teacher Education (hosted copy of the Act)",
+   "authority": "official",
+   "published_date": null,
+   "retrieved_at": "2026-12-23",
+   "recorded": true,
+   "cited": true
+  },
+  {
+   "id": "e12f5090-8298-4425-b2f7-3d184ab3888f",
+   "run_id": "616dd387-4bac-413b-802c-1acf3979d9bd",
+   "ref": "scc-posh",
+   "url": "https://www.scconline.com/blog/post/2025/07/01/companies-to-report-data-on-sexual-harassment-complaints-mca-companies-accounts-second-amendment-rules/",
+   "title": "Companies to report data on sexual harassment complaints",
+   "publisher": "SCC Online",
+   "authority": "secondary",
+   "published_date": "2025-07-01",
+   "retrieved_at": "2026-12-23",
+   "recorded": true,
+   "cited": true
+  },
+  {
+   "id": "bd5c76f4-9264-42b8-89b0-e307f4d75f17",
+   "run_id": "616dd387-4bac-413b-802c-1acf3979d9bd",
+   "ref": "mondaq-9b",
+   "url": "https://www.mondaq.com/india/securities/1826004/dematerialisation-of-private-company-shares-under-rule-9b-is-your-company-truly-compliant",
+   "title": "Dematerialisation of private company shares under Rule 9B: is your company truly compliant",
+   "publisher": "Mondaq (law firm article)",
+   "authority": "secondary",
+   "published_date": null,
+   "retrieved_at": "2026-12-23",
+   "recorded": true,
+   "cited": true
+  },
+  {
+   "id": "5e3bddd4-150c-4787-b935-fd538f6ce6c9",
+   "run_id": "616dd387-4bac-413b-802c-1acf3979d9bd",
+   "ref": "roedl-9b",
+   "url": "https://www.roedl.com/wp-content/uploads/2026/03/Roedl-India-Dematerialisation-Securities.pdf",
+   "title": "India: Dematerialisation of securities",
+   "publisher": "Roedl & Partner",
+   "authority": "secondary",
+   "published_date": "2026-03-01",
+   "retrieved_at": "2026-12-23",
+   "recorded": true,
+   "cited": true
+  },
+  {
+   "id": "d9d6e3da-8d7b-4b37-b874-3dad85c4e17a",
+   "run_id": "616dd387-4bac-413b-802c-1acf3979d9bd",
+   "ref": "jsa-smallco",
+   "url": "https://www.jsalaw.com/wp-content/uploads/2026/01/JSA-Prism-Corporate-January-2026-Small-CompanyJan-2.pdf",
+   "title": "JSA Prism, Corporate, January 2026: Small company",
+   "publisher": "JSA Advocates & Solicitors",
+   "authority": "secondary",
+   "published_date": "2026-01-02",
+   "retrieved_at": "2026-12-23",
+   "recorded": true,
+   "cited": true
+  },
+  {
+   "id": "ea40b20e-40f3-4805-897b-6a68b4ce9c6d",
+   "run_id": "616dd387-4bac-413b-802c-1acf3979d9bd",
+   "ref": "jsa-posh",
+   "url": "https://www.jsalaw.com/wp-content/uploads/2025/06/JSA-Prism-June-2025-POSH-Compliance-.Final_.pdf",
+   "title": "JSA Prism, June 2025: POSH compliance",
+   "publisher": "JSA Advocates & Solicitors",
+   "authority": "secondary",
+   "published_date": "2025-06-30",
+   "retrieved_at": "2026-12-23",
+   "recorded": true,
+   "cited": true
+  },
+  {
+   "id": "9241618c-1f86-44b5-b151-8e41017d4dcc",
+   "run_id": "616dd387-4bac-413b-802c-1acf3979d9bd",
+   "ref": "corplaw-csr",
+   "url": "https://www.corplawupdates.in/updates/mca-csr-rules-draft-amendments-2026-schedule-vii",
+   "title": "MCA CSR Rules draft amendments 2026",
+   "publisher": "Corp Law Updates",
+   "authority": "secondary",
+   "published_date": "2026-11-19",
+   "retrieved_at": "2026-12-23",
+   "recorded": true,
+   "cited": true
+  },
+  {
+   "id": "4461300f-bb6a-4812-b056-e8add2f19d24",
+   "run_id": "616dd387-4bac-413b-802c-1acf3979d9bd",
+   "ref": "taxguru-msme",
+   "url": "https://taxguru.in/company-law/msme-form-1-due-31-october-2026-report-overdue-supplier-payments.html",
+   "title": "MSME Form 1 due 31 October 2026: report overdue supplier payments",
+   "publisher": "TaxGuru",
+   "authority": "secondary",
+   "published_date": "2026-10-01",
+   "retrieved_at": "2026-12-23",
+   "recorded": true,
+   "cited": true
+  },
+  {
+   "id": "46208626-81d1-4769-a0a0-4b2d33c39552",
+   "run_id": "616dd387-4bac-413b-802c-1acf3979d9bd",
+   "ref": "ca2013-135",
+   "url": "https://ca2013.com/135-corporate-social-responsibility/",
+   "title": "Section 135: Corporate Social Responsibility",
+   "publisher": "ca2013.com",
+   "authority": "secondary",
+   "published_date": null,
+   "retrieved_at": "2026-12-23",
+   "recorded": true,
+   "cited": true
+  },
+  {
+   "id": "528aba62-e053-4d67-9d2a-68b1b000adba",
+   "run_id": "616dd387-4bac-413b-802c-1acf3979d9bd",
+   "ref": "prs-bill2026",
+   "url": "https://prsindia.org/billtrack/the-corporate-laws-amendment-bill-2026",
+   "title": "The Corporate Laws (Amendment) Bill, 2026",
+   "publisher": "PRS Legislative Research",
+   "authority": "secondary",
+   "published_date": "2026-03-23",
+   "retrieved_at": "2026-12-23",
+   "recorded": true,
+   "cited": true
+  },
+  {
+   "id": "0068d694-183b-4d2f-abe7-02a7d0e62cb5",
+   "run_id": "616dd387-4bac-413b-802c-1acf3979d9bd",
+   "ref": "prs-ir",
+   "url": "https://prsindia.org/files/bills_acts/bills_parliament/2020/Industrial%20Relations%20Code,%202020.pdf",
+   "title": "The Industrial Relations Code, 2020",
+   "publisher": "PRS Legislative Research",
+   "authority": "secondary",
+   "published_date": null,
+   "retrieved_at": "2026-12-23",
+   "recorded": true,
+   "cited": true
+  },
+  {
+   "id": "6921eb35-b588-4c34-8c40-cb6059056b84",
+   "run_id": "616dd387-4bac-413b-802c-1acf3979d9bd",
+   "ref": "prs-osh",
+   "url": "https://prsindia.org/files/bills_acts/bills_parliament/2020/Occupational%20Safety,%20Health%20And%20Working%20Conditions%20Code,%202020.pdf",
+   "title": "The Occupational Safety, Health and Working Conditions Code, 2020",
+   "publisher": "PRS Legislative Research",
+   "authority": "secondary",
+   "published_date": null,
+   "retrieved_at": "2026-12-23",
+   "recorded": true,
+   "cited": true
+  },
+  {
+   "id": "156ef28d-e373-4f3b-9c04-43c2955c31c1",
+   "run_id": "616dd387-4bac-413b-802c-1acf3979d9bd",
+   "ref": "pib-ss",
+   "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251122702601.pdf",
+   "title": "Code on Social Security, 2020: explainer",
+   "publisher": "Press Information Bureau",
+   "authority": "official",
+   "published_date": "2025-11-22",
+   "retrieved_at": "2026-12-23",
+   "recorded": true,
+   "cited": false
+  },
+  {
+   "id": "98eba651-fd15-4084-96bb-6c7c070556d7",
+   "run_id": "616dd387-4bac-413b-802c-1acf3979d9bd",
+   "ref": "pib-codes",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2192463",
+   "title": "Government announces implementation of four Labour Codes",
+   "publisher": "Press Information Bureau",
+   "authority": "official",
+   "published_date": "2025-11-21",
+   "retrieved_at": "2026-12-23",
+   "recorded": true,
+   "cited": false
+  },
+  {
+   "id": "9b666088-7499-49de-b84d-6c6f4fd288b3",
+   "run_id": "616dd387-4bac-413b-802c-1acf3979d9bd",
+   "ref": "caro-calc",
+   "url": "https://calcguru.in/?p=5884",
+   "title": "CARO 2020 applicability",
+   "publisher": "CalcGuru",
+   "authority": "secondary",
+   "published_date": null,
+   "retrieved_at": "2026-12-23",
+   "recorded": true,
+   "cited": false
+  },
+  {
+   "id": "f149b737-e3b0-40bc-8f6a-41abc154875f",
+   "run_id": "616dd387-4bac-413b-802c-1acf3979d9bd",
+   "ref": "ca2013-173",
+   "url": "https://ca2013.com/173-meetings-of-board/",
+   "title": "Section 173: Meetings of Board",
+   "publisher": "ca2013.com",
+   "authority": "secondary",
+   "published_date": null,
+   "retrieved_at": "2026-12-23",
+   "recorded": true,
+   "cited": false
+  },
+  {
+   "id": "d1596690-31e8-4f5b-b03e-45cebb333a4c",
+   "run_id": "616dd387-4bac-413b-802c-1acf3979d9bd",
+   "ref": "ca2013-204",
+   "url": "https://ca2013.com/204-secretarial-audit-for-bigger-companies",
+   "title": "Section 204: Secretarial audit for bigger companies",
+   "publisher": "ca2013.com",
+   "authority": "secondary",
+   "published_date": "2026-08-14",
+   "retrieved_at": "2026-12-23",
+   "recorded": true,
+   "cited": false
+  }
+ ]
+}

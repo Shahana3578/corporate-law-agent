@@ -1,0 +1,490 @@
+{
+ "id": "9226c557-d124-44dc-a036-24881a77b721",
+ "company_id": "7edc7c06-85a6-40ef-b1a2-86e41d5432c4",
+ "question": "Do we need a safety committee in our factory?",
+ "profile_snapshot": {
+  "name": "Full Details Pvt Ltd",
+  "workers": 120,
+  "industry": "manufacturing",
+  "employees": 150,
+  "is_listed": false,
+  "is_holding": false,
+  "uses_power": true,
+  "deposits_cr": 0,
+  "turnover_cr": 25,
+  "company_type": "private",
+  "net_worth_cr": 12,
+  "borrowings_cr": 8,
+  "is_subsidiary": true,
+  "net_profit_cr": 1.5,
+  "parent_is_public": false,
+  "paid_up_capital_cr": 5,
+  "has_foreign_investment": false,
+  "has_msme_dues_over_45_days": false
+ },
+ "status": "completed",
+ "answer_status": "answered",
+ "mode": "demo",
+ "result": {
+  "mode": "demo",
+  "stats": {
+   "calls": 0,
+   "model": "offline-recorded",
+   "search": "recorded",
+   "cost_usd": null,
+   "proposed": 7,
+   "malformed": 0,
+   "latency_ms": 36,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "dropped_sentences": 0
+  },
+  "trace": [
+   {
+    "ms": 11,
+    "agent": "Query Understanding",
+    "summary": "Find which requirements apply. Planned 1 searches."
+   },
+   {
+    "ms": 20,
+    "agent": "Legal Research",
+    "summary": "Read 4 sources (3 official) and noted 7 possible requirements."
+   },
+   {
+    "ms": 2,
+    "agent": "Source Verification",
+    "summary": "7 passed the quote, section and threshold checks. 0 were rejected."
+   },
+   {
+    "ms": 1,
+    "agent": "Applicability Analysis",
+    "summary": "4 applicable, 1 conditional, 0 not established."
+   },
+   {
+    "ms": 0,
+    "agent": "Summary Generation",
+    "summary": "Wrote 2 summary lines."
+   }
+  ],
+  "run_id": "81c259a9-b72c-4d1b-8d08-b03ab7a5b999",
+  "summary": [
+   {
+    "kind": "statutory",
+    "text": "4 requirements apply to this company: Factory status, Registration of establishment, Appointment letters and health check-ups, Canteen.",
+    "requirement_ids": [
+     "R1",
+     "R2",
+     "R3",
+     "R4"
+    ]
+   },
+   {
+    "kind": "statutory",
+    "text": "1 may apply, depending on facts that are not settled: Safety Committee.",
+    "requirement_ids": [
+     "R5"
+    ]
+   }
+  ],
+  "question": "Do we need a safety committee in our factory?",
+  "answered_on": "2026-12-23",
+  "assumptions": [],
+  "answer_status": "answered",
+  "rejected_claims": [],
+  "uncertainty_notes": [
+   "Safety Committee: Sources disagree and the point is not settled. A person should check the official text.",
+   "Findings that rest only on secondary sources: 1 of 5. Check them against the official text before you act.",
+   "Labour rules can differ by state. The state was not checked."
+  ],
+  "missing_information": []
+ },
+ "error": null,
+ "created_at": "2026-12-23T06:18:43.626Z",
+ "requirements": [
+  {
+   "id": "R1",
+   "act": "Occupational Safety, Health and Working Conditions Code, 2020",
+   "rule": null,
+   "title": "Factory status",
+   "reason": "The profile meets the test: industry is Manufacturing, manufacturing uses power, workers is 120.",
+   "status": "Applicable",
+   "missing": [],
+   "section": "2(w)",
+   "category": "labour_law",
+   "conflict": null,
+   "citations": [
+    {
+     "url": "https://prsindia.org/files/bills_acts/bills_parliament/2020/Occupational%20Safety,%20Health%20And%20Working%20Conditions%20Code,%202020.pdf",
+     "quote": "whereon twenty or more workers are working",
+     "title": "The Occupational Safety, Health and Working Conditions Code, 2020",
+     "authority": "secondary",
+     "publisher": "PRS Legislative Research",
+     "source_id": "prs-osh",
+     "retrieved_at": "2026-12-23"
+    },
+    {
+     "url": "https://prsindia.org/files/bills_acts/bills_parliament/2020/Occupational%20Safety,%20Health%20And%20Working%20Conditions%20Code,%202020.pdf",
+     "quote": "with the aid of power",
+     "title": "The Occupational Safety, Health and Working Conditions Code, 2020",
+     "authority": "secondary",
+     "publisher": "PRS Legislative Research",
+     "source_id": "prs-osh",
+     "retrieved_at": "2026-12-23"
+    },
+    {
+     "url": "https://prsindia.org/files/bills_acts/bills_parliament/2020/Occupational%20Safety,%20Health%20And%20Working%20Conditions%20Code,%202020.pdf",
+     "quote": "forty or more workers",
+     "title": "The Occupational Safety, Health and Working Conditions Code, 2020",
+     "authority": "secondary",
+     "publisher": "PRS Legislative Research",
+     "source_id": "prs-osh",
+     "retrieved_at": "2026-12-23"
+    }
+   ],
+   "threshold": "Industry Manufacturing, manufacturing uses power, workers at least 20; or industry Manufacturing, manufacturing does not use power, workers at least 40",
+   "conditions": [
+    [
+     {
+      "op": "==",
+      "field": "industry",
+      "value": "manufacturing"
+     },
+     {
+      "op": "==",
+      "field": "uses_power",
+      "value": true
+     },
+     {
+      "op": ">=",
+      "field": "workers",
+      "value": 20
+     }
+    ],
+    [
+     {
+      "op": "==",
+      "field": "industry",
+      "value": "manufacturing"
+     },
+     {
+      "op": "==",
+      "field": "uses_power",
+      "value": false
+     },
+     {
+      "op": ">=",
+      "field": "workers",
+      "value": 40
+     }
+    ]
+   ],
+   "obligation": "Follow the factory provisions of the Code, including licensing.",
+   "reason_code": "test_met",
+   "effective_date": null,
+   "secondary_only": true,
+   "company_factors": [
+    {
+     "field": "industry",
+     "label": "Industry",
+     "value": "Manufacturing"
+    },
+    {
+     "field": "uses_power",
+     "label": "Manufacturing uses power",
+     "value": "Yes"
+    },
+    {
+     "field": "workers",
+     "label": "Workers",
+     "value": "120"
+    }
+   ],
+   "instrument_status": "in_force",
+   "external_condition": null,
+   "interpretation_note": "State rules may add forms or details. Most private employers follow state rules, not the Central Rules."
+  },
+  {
+   "id": "R2",
+   "act": "Occupational Safety, Health and Working Conditions Code, 2020",
+   "rule": null,
+   "title": "Registration of establishment",
+   "reason": "The profile meets the test: employees is 150.",
+   "status": "Applicable",
+   "missing": [],
+   "section": "3",
+   "category": "labour_law",
+   "conflict": null,
+   "citations": [
+    {
+     "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251122702801.pdf",
+     "quote": "Uniform threshold of 10 employees; one registration for an establishment",
+     "title": "Occupational Safety, Health and Working Conditions Code: explainer",
+     "authority": "official",
+     "publisher": "Press Information Bureau",
+     "source_id": "pib-osh",
+     "retrieved_at": "2026-12-23"
+    }
+   ],
+   "threshold": "Employees at least 10",
+   "conditions": [
+    [
+     {
+      "op": ">=",
+      "field": "employees",
+      "value": 10
+     }
+    ]
+   ],
+   "obligation": "Register the establishment electronically.",
+   "reason_code": "test_met",
+   "effective_date": "2025-11-21",
+   "secondary_only": false,
+   "company_factors": [
+    {
+     "field": "employees",
+     "label": "Employees",
+     "value": "150"
+    }
+   ],
+   "instrument_status": "in_force",
+   "external_condition": null,
+   "interpretation_note": "State rules may add forms or details. Most private employers follow state rules, not the Central Rules."
+  },
+  {
+   "id": "R3",
+   "act": "Occupational Safety, Health and Working Conditions Code, 2020",
+   "rule": null,
+   "title": "Appointment letters and health check-ups",
+   "reason": "The profile meets the test: employees is 150.",
+   "status": "Applicable",
+   "missing": [],
+   "section": "6",
+   "category": "labour_law",
+   "conflict": null,
+   "citations": [
+    {
+     "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251122702801.pdf",
+     "quote": "Every employee will be eligible for free annual health check-ups.",
+     "title": "Occupational Safety, Health and Working Conditions Code: explainer",
+     "authority": "official",
+     "publisher": "Press Information Bureau",
+     "source_id": "pib-osh",
+     "retrieved_at": "2026-12-23"
+    },
+    {
+     "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251122702801.pdf",
+     "quote": "Every employee will be given appointment letters in the prescribed format",
+     "title": "Occupational Safety, Health and Working Conditions Code: explainer",
+     "authority": "official",
+     "publisher": "Press Information Bureau",
+     "source_id": "pib-osh",
+     "retrieved_at": "2026-12-23"
+    }
+   ],
+   "threshold": "Employees at least 1",
+   "conditions": [
+    [
+     {
+      "op": ">=",
+      "field": "employees",
+      "value": 1
+     }
+    ]
+   ],
+   "obligation": "Give every employee an appointment letter in the prescribed format and a free annual health check-up.",
+   "reason_code": "test_met",
+   "effective_date": "2025-11-21",
+   "secondary_only": false,
+   "company_factors": [
+    {
+     "field": "employees",
+     "label": "Employees",
+     "value": "150"
+    }
+   ],
+   "instrument_status": "in_force",
+   "external_condition": null,
+   "interpretation_note": "State rules may add forms or details. Most private employers follow state rules, not the Central Rules."
+  },
+  {
+   "id": "R4",
+   "act": "Occupational Safety, Health and Working Conditions Code, 2020",
+   "rule": null,
+   "title": "Canteen",
+   "reason": "The profile meets the test: workers is 120.",
+   "status": "Applicable",
+   "missing": [],
+   "section": "24",
+   "category": "labour_law",
+   "conflict": null,
+   "citations": [
+    {
+     "url": "https://www.labour.gov.in/static/uploads/2026/02/83978455025732b99b0165def80ab171.pdf",
+     "quote": "Canteen: 100 or more workers",
+     "title": "Compliance Handbook for Employers Under the Four Labour Codes (Central)",
+     "authority": "official",
+     "publisher": "Ministry of Labour & Employment",
+     "source_id": "labour-handbook",
+     "retrieved_at": "2026-12-23"
+    },
+    {
+     "url": "https://prsindia.org/files/bills_acts/bills_parliament/2020/Occupational%20Safety,%20Health%20And%20Working%20Conditions%20Code,%202020.pdf",
+     "quote": "facilities of canteen in an establishment for employees thereof, wherein one hundred or more workers",
+     "title": "The Occupational Safety, Health and Working Conditions Code, 2020",
+     "authority": "secondary",
+     "publisher": "PRS Legislative Research",
+     "source_id": "prs-osh",
+     "retrieved_at": "2026-12-23"
+    }
+   ],
+   "threshold": "Workers at least 100",
+   "conditions": [
+    [
+     {
+      "op": ">=",
+      "field": "workers",
+      "value": 100
+     }
+    ]
+   ],
+   "obligation": "Provide canteen facilities for employees.",
+   "reason_code": "test_met",
+   "effective_date": null,
+   "secondary_only": false,
+   "company_factors": [
+    {
+     "field": "workers",
+     "label": "Workers",
+     "value": "120"
+    }
+   ],
+   "instrument_status": "in_force",
+   "external_condition": null,
+   "interpretation_note": "State rules may add forms or details. Most private employers follow state rules, not the Central Rules."
+  },
+  {
+   "id": "R5",
+   "act": "Occupational Safety, Health and Working Conditions Code, 2020",
+   "rule": null,
+   "title": "Safety Committee",
+   "reason": "Sources disagree on the test and neither is clearly newer or stronger. The profile does not meet the test: workers is 120.",
+   "status": "Conditional",
+   "missing": [],
+   "section": "22",
+   "category": "labour_law",
+   "conflict": {
+    "summary": "Sources disagree and the point is not settled. A person should check the official text.",
+    "resolved": false,
+    "alternatives": [
+     {
+      "url": "https://www.labour.gov.in/static/uploads/2026/02/83978455025732b99b0165def80ab171.pdf",
+      "quote": "Safety Committee: every establishment, no numeric threshold given",
+      "authority": "official",
+      "source_id": "labour-handbook",
+      "threshold": "Applies to every company",
+      "source_title": "Compliance Handbook for Employers Under the Four Labour Codes (Central)"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251122702801.pdf",
+     "quote": "Every factory employing 500 or more workers",
+     "title": "Occupational Safety, Health and Working Conditions Code: explainer",
+     "authority": "official",
+     "publisher": "Press Information Bureau",
+     "source_id": "pib-osh",
+     "retrieved_at": "2026-12-23"
+    }
+   ],
+   "threshold": "Industry Manufacturing, workers at least 500",
+   "conditions": [
+    [
+     {
+      "op": "==",
+      "field": "industry",
+      "value": "manufacturing"
+     },
+     {
+      "op": ">=",
+      "field": "workers",
+      "value": 500
+     }
+    ]
+   ],
+   "obligation": "Set up a Safety Committee with worker representatives.",
+   "reason_code": "conflicting_sources",
+   "effective_date": "2025-11-21",
+   "secondary_only": false,
+   "company_factors": [
+    {
+     "field": "industry",
+     "label": "Industry",
+     "value": "Manufacturing"
+    },
+    {
+     "field": "workers",
+     "label": "Workers",
+     "value": "120"
+    }
+   ],
+   "instrument_status": "in_force",
+   "external_condition": "Applies where the appropriate Government requires it.",
+   "interpretation_note": "State rules may add forms or details. Most private employers follow state rules, not the Central Rules."
+  }
+ ],
+ "sources": [
+  {
+   "id": "4e3c7cb1-de2c-4cf9-8947-2344190995fd",
+   "run_id": "9226c557-d124-44dc-a036-24881a77b721",
+   "ref": "labour-handbook",
+   "url": "https://www.labour.gov.in/static/uploads/2026/02/83978455025732b99b0165def80ab171.pdf",
+   "title": "Compliance Handbook for Employers Under the Four Labour Codes (Central)",
+   "publisher": "Ministry of Labour & Employment",
+   "authority": "official",
+   "published_date": "2026-02-01",
+   "retrieved_at": "2026-12-23",
+   "recorded": true,
+   "cited": true
+  },
+  {
+   "id": "e2ec1795-5345-4ef1-86a6-00875d31cbfd",
+   "run_id": "9226c557-d124-44dc-a036-24881a77b721",
+   "ref": "pib-osh",
+   "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251122702801.pdf",
+   "title": "Occupational Safety, Health and Working Conditions Code: explainer",
+   "publisher": "Press Information Bureau",
+   "authority": "official",
+   "published_date": "2025-11-22",
+   "retrieved_at": "2026-12-23",
+   "recorded": true,
+   "cited": true
+  },
+  {
+   "id": "92dcadad-a89d-4ed7-8cab-982e371ea2ce",
+   "run_id": "9226c557-d124-44dc-a036-24881a77b721",
+   "ref": "prs-osh",
+   "url": "https://prsindia.org/files/bills_acts/bills_parliament/2020/Occupational%20Safety,%20Health%20And%20Working%20Conditions%20Code,%202020.pdf",
+   "title": "The Occupational Safety, Health and Working Conditions Code, 2020",
+   "publisher": "PRS Legislative Research",
+   "authority": "secondary",
+   "published_date": null,
+   "retrieved_at": "2026-12-23",
+   "recorded": true,
+   "cited": true
+  },
+  {
+   "id": "2659ba85-8600-4d65-be64-d66f369cc2ed",
+   "run_id": "9226c557-d124-44dc-a036-24881a77b721",
+   "ref": "pib-codes",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2192463",
+   "title": "Government announces implementation of four Labour Codes",
+   "publisher": "Press Information Bureau",
+   "authority": "official",
+   "published_date": "2025-11-21",
+   "retrieved_at": "2026-12-23",
+   "recorded": true,
+   "cited": false
+  }
+ ]
+}

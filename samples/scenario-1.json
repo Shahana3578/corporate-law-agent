@@ -1,0 +1,3465 @@
+{
+ "id": "e7d68182-bc05-465e-8dbc-29a7648f70e5",
+ "company_id": "372283ab-5590-41d2-86ed-3eac1034e7b0",
+ "question": "Which corporate acts and compliance requirements apply to our company?",
+ "profile_snapshot": {
+  "name": "Example Manufacturing Pvt Ltd",
+  "workers": null,
+  "industry": "manufacturing",
+  "employees": 150,
+  "is_listed": null,
+  "is_holding": null,
+  "uses_power": null,
+  "deposits_cr": null,
+  "turnover_cr": 25,
+  "company_type": "private",
+  "net_worth_cr": null,
+  "borrowings_cr": null,
+  "is_subsidiary": true,
+  "net_profit_cr": null,
+  "parent_is_public": null,
+  "paid_up_capital_cr": 5,
+  "has_foreign_investment": null,
+  "has_msme_dues_over_45_days": null
+ },
+ "status": "completed",
+ "answer_status": "answered",
+ "mode": "demo",
+ "result": {
+  "mode": "demo",
+  "stats": {
+   "calls": 0,
+   "model": "offline-recorded",
+   "search": "recorded",
+   "cost_usd": null,
+   "proposed": 50,
+   "malformed": 0,
+   "latency_ms": 430,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "dropped_sentences": 0
+  },
+  "trace": [
+   {
+    "ms": 138,
+    "agent": "Query Understanding",
+    "summary": "Find which requirements apply. Planned 19 searches."
+   },
+   {
+    "ms": 269,
+    "agent": "Legal Research",
+    "summary": "Read 36 sources (10 official) and noted 50 possible requirements."
+   },
+   {
+    "ms": 14,
+    "agent": "Source Verification",
+    "summary": "49 passed the quote, section and threshold checks. 1 were rejected."
+   },
+   {
+    "ms": 3,
+    "agent": "Applicability Analysis",
+    "summary": "13 applicable, 15 conditional, 6 not established."
+   },
+   {
+    "ms": 1,
+    "agent": "Summary Generation",
+    "summary": "Wrote 4 summary lines."
+   }
+  ],
+  "run_id": "489f32a1-22aa-4984-ba2f-1e38e4609b67",
+  "summary": [
+   {
+    "kind": "statutory",
+    "text": "13 requirements apply to this company: Appointment of statutory auditor, Board meetings: four a year, Annual general meeting, Annual return, Filing of financial statements, CARO 2020 reporting by the auditor and 7 more.",
+    "requirement_ids": [
+     "R1",
+     "R2",
+     "R3",
+     "R4",
+     "R5",
+     "R6",
+     "R7",
+     "R8",
+     "R9",
+     "R10",
+     "R11",
+     "R12",
+     "R13"
+    ]
+   },
+   {
+    "kind": "statutory",
+    "text": "15 may apply, depending on facts that are not settled: Dematerialisation of securities, Corporate Social Responsibility, Internal audit, Secretarial audit, Independent directors, Auditor rotation and 9 more.",
+    "requirement_ids": [
+     "R14",
+     "R15",
+     "R16",
+     "R17",
+     "R18",
+     "R19",
+     "R20",
+     "R21",
+     "R22",
+     "R23",
+     "R24",
+     "R25",
+     "R26",
+     "R27",
+     "R28"
+    ]
+   },
+   {
+    "kind": "statutory",
+    "text": "6 are not established on the figures given: Small company status, Whole-time company secretary (private company), Woman director, Board meetings: lighter rule, Cost audit (non-regulated sectors), Standing orders.",
+    "requirement_ids": [
+     "R29",
+     "R30",
+     "R31",
+     "R32",
+     "R33",
+     "R34"
+    ]
+   },
+   {
+    "kind": "statutory",
+    "text": "Watch these proposals, which are not law yet: Proposed: higher CSR profit trigger, Proposed: higher small company limits, Draft: CSR Rules and Schedule VII changes.",
+    "requirement_ids": [
+     "R35",
+     "R36",
+     "R37"
+    ]
+   }
+  ],
+  "question": "Which corporate acts and compliance requirements apply to our company?",
+  "answered_on": "2026-12-23",
+  "assumptions": [
+   "It is not known whether the parent is a public company. If it is, section 2(71) treats this company as public and the public company tests apply.",
+   "Assumed not listed, because this is a private or one person company."
+  ],
+  "answer_status": "answered",
+  "rejected_claims": [
+   {
+    "act": "Companies Act, 2013",
+    "title": "Dematerialisation of securities",
+    "section": "29",
+    "problems": [
+     "Section 29 is not mentioned in the source"
+    ],
+    "source_url": "https://www.jsalaw.com/wp-content/uploads/2026/01/JSA-Prism-Corporate-January-2026-Small-CompanyJan-2.pdf"
+   }
+  ],
+  "uncertainty_notes": [
+   "Small company status: 1 other source gave different limits and may be out of date. The result uses “G.S.R. 880(E): Companies (Specification of definition details) Amendment Rules, 2025” because it is official.",
+   "Whole-time company secretary (private company): 1 other source gave different limits and may be out of date. The result uses “Notification on appointment of whole-time company secretary and secretarial audit” because it states the later date.",
+   "Safety Committee: Sources disagree and the point is not settled. A person should check the official text.",
+   "Findings that rest only on secondary sources: 20 of 37. Check them against the official text before you act.",
+   "Claims left out because the source did not support them: 1.",
+   "Labour rules can differ by state. The state was not checked."
+  ],
+  "missing_information": [
+   {
+    "field": "parent_is_public",
+    "label": "Parent is a public company",
+    "affects": [
+     "Dematerialisation of securities",
+     "Internal audit",
+     "Independent directors",
+     "Private subsidiary treated as a public company"
+    ]
+   },
+   {
+    "field": "net_worth_cr",
+    "label": "Net worth",
+    "affects": [
+     "Corporate Social Responsibility"
+    ]
+   },
+   {
+    "field": "net_profit_cr",
+    "label": "Net profit",
+    "affects": [
+     "Corporate Social Responsibility"
+    ]
+   },
+   {
+    "field": "borrowings_cr",
+    "label": "Borrowings",
+    "affects": [
+     "Internal audit",
+     "Secretarial audit",
+     "Independent directors",
+     "Auditor rotation",
+     "Vigil mechanism"
+    ]
+   },
+   {
+    "field": "deposits_cr",
+    "label": "Public deposits",
+    "affects": [
+     "Internal audit",
+     "Vigil mechanism"
+    ]
+   },
+   {
+    "field": "has_msme_dues_over_45_days",
+    "label": "Dues to micro or small suppliers over 45 days",
+    "affects": [
+     "MSME-1 half-yearly return"
+    ]
+   },
+   {
+    "field": "workers",
+    "label": "Workers",
+    "affects": [
+     "Grievance Redressal Committee",
+     "Works Committee",
+     "Factory status",
+     "Canteen"
+    ]
+   },
+   {
+    "field": "uses_power",
+    "label": "Manufacturing uses power",
+    "affects": [
+     "Factory status"
+    ]
+   },
+   {
+    "field": "has_foreign_investment",
+    "label": "Foreign investment received or made overseas",
+    "affects": [
+     "Foreign Liabilities and Assets return"
+    ]
+   }
+  ]
+ },
+ "error": null,
+ "created_at": "2026-12-23T06:18:43.112Z",
+ "requirements": [
+  {
+   "id": "R1",
+   "act": "Companies Act, 2013",
+   "rule": null,
+   "title": "Appointment of statutory auditor",
+   "reason": "It applies to every company.",
+   "status": "Applicable",
+   "missing": [],
+   "section": "139(1)",
+   "category": "company_law",
+   "conflict": null,
+   "citations": [
+    {
+     "url": "https://ca2013.com/appointment-of-auditors/",
+     "quote": "every company must appoint an auditor at its first annual general meeting",
+     "title": "Section 139: Appointment of auditors",
+     "authority": "secondary",
+     "publisher": "ca2013.com",
+     "source_id": "ca2013-139",
+     "retrieved_at": "2026-12-23"
+    }
+   ],
+   "threshold": "Applies to every company",
+   "conditions": [
+    []
+   ],
+   "obligation": "Appoint a statutory auditor at the first annual general meeting. The auditor holds office until the sixth annual general meeting.",
+   "reason_code": "test_met",
+   "effective_date": null,
+   "secondary_only": true,
+   "company_factors": [],
+   "instrument_status": "in_force",
+   "external_condition": null,
+   "interpretation_note": null
+  },
+  {
+   "id": "R2",
+   "act": "Companies Act, 2013",
+   "rule": null,
+   "title": "Board meetings: four a year",
+   "reason": "The profile meets the test: company type is Private, it is not a small company.",
+   "status": "Applicable",
+   "missing": [],
+   "section": "173(1)",
+   "category": "company_law",
+   "conflict": null,
+   "citations": [
+    {
+     "url": "https://ca2013.com/173-meetings-of-board/",
+     "quote": "the Board must meet at least four times a year",
+     "title": "Section 173: Meetings of Board",
+     "authority": "secondary",
+     "publisher": "ca2013.com",
+     "source_id": "ca2013-173",
+     "retrieved_at": "2026-12-23"
+    },
+    {
+     "url": "https://ca2013.com/173-meetings-of-board/",
+     "quote": "not more than one hundred and twenty days shall intervene between two consecutive meetings of the Board.",
+     "title": "Section 173: Meetings of Board",
+     "authority": "secondary",
+     "publisher": "ca2013.com",
+     "source_id": "ca2013-173",
+     "retrieved_at": "2026-12-23"
+    }
+   ],
+   "threshold": "Not a One Person Company, not a small company",
+   "conditions": [
+    [
+     {
+      "op": "!=",
+      "field": "company_type",
+      "value": "opc"
+     },
+     {
+      "op": "==",
+      "field": "is_small_company",
+      "value": false
+     }
+    ]
+   ],
+   "obligation": "Hold at least four Board meetings a year, with no more than 120 days between two meetings.",
+   "reason_code": "test_met",
+   "effective_date": null,
+   "secondary_only": true,
+   "company_factors": [
+    {
+     "field": "company_type",
+     "label": "Company type",
+     "value": "Private"
+    },
+    {
+     "field": "is_small_company",
+     "label": "Small company status",
+     "value": "No"
+    }
+   ],
+   "instrument_status": "in_force",
+   "external_condition": null,
+   "interpretation_note": "Dormant companies and start-up private companies can also use the lighter rule in section 173(5)."
+  },
+  {
+   "id": "R3",
+   "act": "Companies Act, 2013",
+   "rule": null,
+   "title": "Annual general meeting",
+   "reason": "The profile meets the test: company type is Private.",
+   "status": "Applicable",
+   "missing": [],
+   "section": "96",
+   "category": "company_law",
+   "conflict": null,
+   "citations": [
+    {
+     "url": "https://ca2013.com/annual-general-meeting/",
+     "quote": "other than a One Person Company",
+     "title": "Section 96: Annual general meeting",
+     "authority": "secondary",
+     "publisher": "ca2013.com",
+     "source_id": "ca2013-96",
+     "retrieved_at": "2026-12-23"
+    },
+    {
+     "url": "https://ca2013.com/annual-general-meeting/",
+     "quote": "not more than fifteen months shall elapse between the date of one annual general meeting of a company and that of the next.",
+     "title": "Section 96: Annual general meeting",
+     "authority": "secondary",
+     "publisher": "ca2013.com",
+     "source_id": "ca2013-96",
+     "retrieved_at": "2026-12-23"
+    },
+    {
+     "url": "https://ca2013.com/annual-general-meeting/",
+     "quote": "within a period of six months",
+     "title": "Section 96: Annual general meeting",
+     "authority": "secondary",
+     "publisher": "ca2013.com",
+     "source_id": "ca2013-96",
+     "retrieved_at": "2026-12-23"
+    }
+   ],
+   "threshold": "Not a One Person Company",
+   "conditions": [
+    [
+     {
+      "op": "!=",
+      "field": "company_type",
+      "value": "opc"
+     }
+    ]
+   ],
+   "obligation": "Hold an annual general meeting within six months of the financial year end, and within 15 months of the last one.",
+   "reason_code": "test_met",
+   "effective_date": null,
+   "secondary_only": true,
+   "company_factors": [
+    {
+     "field": "company_type",
+     "label": "Company type",
+     "value": "Private"
+    }
+   ],
+   "instrument_status": "in_force",
+   "external_condition": null,
+   "interpretation_note": null
+  },
+  {
+   "id": "R4",
+   "act": "Companies Act, 2013",
+   "rule": null,
+   "title": "Annual return",
+   "reason": "It applies to every company.",
+   "status": "Applicable",
+   "missing": [],
+   "section": "92",
+   "category": "company_law",
+   "conflict": null,
+   "citations": [
+    {
+     "url": "https://ca2013.com/annual-return/",
+     "quote": "every company must file \"a copy of the annual return, within sixty days from the date on which the annual general meeting is held.",
+     "title": "Section 92: Annual return",
+     "authority": "secondary",
+     "publisher": "ca2013.com",
+     "source_id": "ca2013-92",
+     "retrieved_at": "2026-12-23"
+    }
+   ],
+   "threshold": "Applies to every company",
+   "conditions": [
+    []
+   ],
+   "obligation": "File the annual return within 60 days of the annual general meeting.",
+   "reason_code": "test_met",
+   "effective_date": null,
+   "secondary_only": true,
+   "company_factors": [],
+   "instrument_status": "in_force",
+   "external_condition": null,
+   "interpretation_note": null
+  },
+  {
+   "id": "R5",
+   "act": "Companies Act, 2013",
+   "rule": "Rule 12",
+   "title": "Filing of financial statements",
+   "reason": "It applies to every company.",
+   "status": "Applicable",
+   "missing": [],
+   "section": "137",
+   "category": "company_law",
+   "conflict": null,
+   "citations": [
+    {
+     "url": "https://ca2013.com/137-copy-of-financial-statement-to-be-filed-with-registrar/",
+     "quote": "must be filed with the Registrar \"within thirty days\" of the date of the annual general meeting",
+     "title": "Section 137: Copy of financial statement to be filed with Registrar",
+     "authority": "secondary",
+     "publisher": "ca2013.com",
+     "source_id": "ca2013-137",
+     "retrieved_at": "2026-12-23"
+    },
+    {
+     "url": "https://ca2013.com/137-copy-of-financial-statement-to-be-filed-with-registrar/",
+     "quote": "Every company shall file the financial statement",
+     "title": "Section 137: Copy of financial statement to be filed with Registrar",
+     "authority": "secondary",
+     "publisher": "ca2013.com",
+     "source_id": "ca2013-137",
+     "retrieved_at": "2026-12-23"
+    }
+   ],
+   "threshold": "Applies to every company",
+   "conditions": [
+    []
+   ],
+   "obligation": "File the adopted financial statements with the Registrar within 30 days of the annual general meeting.",
+   "reason_code": "test_met",
+   "effective_date": null,
+   "secondary_only": true,
+   "company_factors": [],
+   "instrument_status": "in_force",
+   "external_condition": null,
+   "interpretation_note": null
+  },
+  {
+   "id": "R6",
+   "act": "Companies Act, 2013",
+   "rule": "CARO 2020",
+   "title": "CARO 2020 reporting by the auditor",
+   "reason": "The profile meets the test: company type is Private, it is not a small company, turnover is Rs 25 crore.",
+   "status": "Applicable",
+   "missing": [],
+   "section": "143(11)",
+   "category": "company_law",
+   "conflict": null,
+   "citations": [
+    {
+     "url": "https://calcguru.in/?p=5884",
+     "quote": "paid-up capital plus reserves and surplus not over Rs 1 crore at the balance sheet date,",
+     "title": "CARO 2020 applicability",
+     "authority": "secondary",
+     "publisher": "CalcGuru",
+     "source_id": "caro-calc",
+     "retrieved_at": "2026-12-23"
+    },
+    {
+     "url": "https://calcguru.in/?p=5884",
+     "quote": "borrowings from banks and financial institutions not over Rs 1 crore at any time in the year,",
+     "title": "CARO 2020 applicability",
+     "authority": "secondary",
+     "publisher": "CalcGuru",
+     "source_id": "caro-calc",
+     "retrieved_at": "2026-12-23"
+    },
+    {
+     "url": "https://calcguru.in/?p=5884",
+     "quote": "total revenue not over Rs 10 crore.",
+     "title": "CARO 2020 applicability",
+     "authority": "secondary",
+     "publisher": "CalcGuru",
+     "source_id": "caro-calc",
+     "retrieved_at": "2026-12-23"
+    }
+   ],
+   "threshold": "A public company; or a private company, not a small company, turnover more than Rs 10 crore; or a private company, not a small company, paid-up capital more than Rs 1 crore; or a private company, not a small company, borrowings more than Rs 1 crore; or a private company, not a small company, the parent is a public company",
+   "conditions": [
+    [
+     {
+      "op": "==",
+      "field": "company_type",
+      "value": "public"
+     }
+    ],
+    [
+     {
+      "op": "==",
+      "field": "company_type",
+      "value": "private"
+     },
+     {
+      "op": "==",
+      "field": "is_small_company",
+      "value": false
+     },
+     {
+      "op": ">",
+      "field": "turnover_cr",
+      "value": 10
+     }
+    ],
+    [
+     {
+      "op": "==",
+      "field": "company_type",
+      "value": "private"
+     },
+     {
+      "op": "==",
+      "field": "is_small_company",
+      "value": false
+     },
+     {
+      "op": ">",
+      "field": "paid_up_capital_cr",
+      "value": 1
+     }
+    ],
+    [
+     {
+      "op": "==",
+      "field": "company_type",
+      "value": "private"
+     },
+     {
+      "op": "==",
+      "field": "is_small_company",
+      "value": false
+     },
+     {
+      "op": ">",
+      "field": "borrowings_cr",
+      "value": 1
+     }
+    ],
+    [
+     {
+      "op": "==",
+      "field": "company_type",
+      "value": "private"
+     },
+     {
+      "op": "==",
+      "field": "is_small_company",
+      "value": false
+     },
+     {
+      "op": "==",
+      "field": "parent_is_public",
+      "value": true
+     }
+    ]
+   ],
+   "obligation": "The auditor must include the CARO 2020 statement in the audit report, so the company must keep the supporting records.",
+   "reason_code": "test_met",
+   "effective_date": null,
+   "secondary_only": true,
+   "company_factors": [
+    {
+     "field": "company_type",
+     "label": "Company type",
+     "value": "Private"
+    },
+    {
+     "field": "is_small_company",
+     "label": "Small company status",
+     "value": "No"
+    },
+    {
+     "field": "turnover_cr",
+     "label": "Turnover",
+     "value": "Rs 25 crore"
+    },
+    {
+     "field": "paid_up_capital_cr",
+     "label": "Paid-up capital",
+     "value": "Rs 5 crore"
+    },
+    {
+     "field": "borrowings_cr",
+     "label": "Borrowings",
+     "value": "not provided"
+    },
+    {
+     "field": "parent_is_public",
+     "label": "Parent is a public company",
+     "value": "not provided"
+    }
+   ],
+   "instrument_status": "in_force",
+   "external_condition": null,
+   "interpretation_note": "Revenue is compared using the turnover in the profile. The capital test also counts reserves, which the profile does not hold."
+  },
+  {
+   "id": "R7",
+   "act": "Companies Act, 2013",
+   "rule": "Companies (Accounts) Second Amendment Rules, 2025",
+   "title": "Board's report: sexual harassment complaint data",
+   "reason": "It applies to every company.",
+   "status": "Applicable",
+   "missing": [],
+   "section": "134",
+   "category": "company_law",
+   "conflict": null,
+   "citations": [
+    {
+     "url": "https://www.jsalaw.com/wp-content/uploads/2025/06/JSA-Prism-June-2025-POSH-Compliance-.Final_.pdf",
+     "quote": "are now additionally required to disclose the following",
+     "title": "JSA Prism, June 2025: POSH compliance",
+     "authority": "secondary",
+     "publisher": "JSA Advocates & Solicitors",
+     "source_id": "jsa-posh",
+     "retrieved_at": "2026-12-23"
+    },
+    {
+     "url": "https://www.jsalaw.com/wp-content/uploads/2025/06/JSA-Prism-June-2025-POSH-Compliance-.Final_.pdf",
+     "quote": "These Amendment Rules will be effective from July 14, 2025.",
+     "title": "JSA Prism, June 2025: POSH compliance",
+     "authority": "secondary",
+     "publisher": "JSA Advocates & Solicitors",
+     "source_id": "jsa-posh",
+     "retrieved_at": "2026-12-23"
+    },
+    {
+     "url": "https://www.scconline.com/blog/post/2025/07/01/companies-to-report-data-on-sexual-harassment-complaints-mca-companies-accounts-second-amendment-rules/",
+     "quote": "mandates all Companies to report data on sexual harassment complaints.",
+     "title": "Companies to report data on sexual harassment complaints",
+     "authority": "secondary",
+     "publisher": "SCC Online",
+     "source_id": "scc-posh",
+     "retrieved_at": "2026-12-23"
+    }
+   ],
+   "threshold": "Applies to every company",
+   "conditions": [
+    []
+   ],
+   "obligation": "State in the Board's report how many complaints were received, disposed of and pending for more than 90 days.",
+   "reason_code": "test_met",
+   "effective_date": "2025-07-14",
+   "secondary_only": true,
+   "company_factors": [],
+   "instrument_status": "in_force",
+   "external_condition": null,
+   "interpretation_note": null
+  },
+  {
+   "id": "R8",
+   "act": "Occupational Safety, Health and Working Conditions Code, 2020",
+   "rule": null,
+   "title": "Registration of establishment",
+   "reason": "The profile meets the test: employees is 150.",
+   "status": "Applicable",
+   "missing": [],
+   "section": "3",
+   "category": "labour_law",
+   "conflict": null,
+   "citations": [
+    {
+     "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251122702801.pdf",
+     "quote": "Uniform threshold of 10 employees; one registration for an establishment",
+     "title": "Occupational Safety, Health and Working Conditions Code: explainer",
+     "authority": "official",
+     "publisher": "Press Information Bureau",
+     "source_id": "pib-osh",
+     "retrieved_at": "2026-12-23"
+    }
+   ],
+   "threshold": "Employees at least 10",
+   "conditions": [
+    [
+     {
+      "op": ">=",
+      "field": "employees",
+      "value": 10
+     }
+    ]
+   ],
+   "obligation": "Register the establishment electronically.",
+   "reason_code": "test_met",
+   "effective_date": "2025-11-21",
+   "secondary_only": false,
+   "company_factors": [
+    {
+     "field": "employees",
+     "label": "Employees",
+     "value": "150"
+    }
+   ],
+   "instrument_status": "in_force",
+   "external_condition": null,
+   "interpretation_note": "State rules may add forms or details. Most private employers follow state rules, not the Central Rules."
+  },
+  {
+   "id": "R9",
+   "act": "Occupational Safety, Health and Working Conditions Code, 2020",
+   "rule": null,
+   "title": "Appointment letters and health check-ups",
+   "reason": "The profile meets the test: employees is 150.",
+   "status": "Applicable",
+   "missing": [],
+   "section": "6",
+   "category": "labour_law",
+   "conflict": null,
+   "citations": [
+    {
+     "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251122702801.pdf",
+     "quote": "Every employee will be eligible for free annual health check-ups.",
+     "title": "Occupational Safety, Health and Working Conditions Code: explainer",
+     "authority": "official",
+     "publisher": "Press Information Bureau",
+     "source_id": "pib-osh",
+     "retrieved_at": "2026-12-23"
+    },
+    {
+     "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251122702801.pdf",
+     "quote": "Every employee will be given appointment letters in the prescribed format",
+     "title": "Occupational Safety, Health and Working Conditions Code: explainer",
+     "authority": "official",
+     "publisher": "Press Information Bureau",
+     "source_id": "pib-osh",
+     "retrieved_at": "2026-12-23"
+    }
+   ],
+   "threshold": "Employees at least 1",
+   "conditions": [
+    [
+     {
+      "op": ">=",
+      "field": "employees",
+      "value": 1
+     }
+    ]
+   ],
+   "obligation": "Give every employee an appointment letter in the prescribed format and a free annual health check-up.",
+   "reason_code": "test_met",
+   "effective_date": "2025-11-21",
+   "secondary_only": false,
+   "company_factors": [
+    {
+     "field": "employees",
+     "label": "Employees",
+     "value": "150"
+    }
+   ],
+   "instrument_status": "in_force",
+   "external_condition": null,
+   "interpretation_note": "State rules may add forms or details. Most private employers follow state rules, not the Central Rules."
+  },
+  {
+   "id": "R10",
+   "act": "Code on Social Security, 2020",
+   "rule": null,
+   "title": "Employees' Provident Fund",
+   "reason": "The profile meets the test: employees is 150.",
+   "status": "Applicable",
+   "missing": [],
+   "section": "15",
+   "category": "labour_law",
+   "conflict": null,
+   "citations": [
+    {
+     "url": "https://www.labour.gov.in/static/uploads/2026/02/83978455025732b99b0165def80ab171.pdf",
+     "quote": "EPF: 20 or more employees",
+     "title": "Compliance Handbook for Employers Under the Four Labour Codes (Central)",
+     "authority": "official",
+     "publisher": "Ministry of Labour & Employment",
+     "source_id": "labour-handbook",
+     "retrieved_at": "2026-12-23"
+    }
+   ],
+   "threshold": "Employees at least 20",
+   "conditions": [
+    [
+     {
+      "op": ">=",
+      "field": "employees",
+      "value": 20
+     }
+    ]
+   ],
+   "obligation": "Register for EPF and pay monthly contributions.",
+   "reason_code": "test_met",
+   "effective_date": null,
+   "secondary_only": false,
+   "company_factors": [
+    {
+     "field": "employees",
+     "label": "Employees",
+     "value": "150"
+    }
+   ],
+   "instrument_status": "in_force",
+   "external_condition": null,
+   "interpretation_note": null
+  },
+  {
+   "id": "R11",
+   "act": "Code on Social Security, 2020",
+   "rule": null,
+   "title": "Employees' State Insurance",
+   "reason": "The profile meets the test: employees is 150.",
+   "status": "Applicable",
+   "missing": [],
+   "section": "First Schedule, Chapter IV",
+   "category": "labour_law",
+   "conflict": null,
+   "citations": [
+    {
+     "url": "https://www.labour.gov.in/static/uploads/2026/02/83978455025732b99b0165def80ab171.pdf",
+     "quote": "ESI: 10 or more persons, any number for hazardous activities",
+     "title": "Compliance Handbook for Employers Under the Four Labour Codes (Central)",
+     "authority": "official",
+     "publisher": "Ministry of Labour & Employment",
+     "source_id": "labour-handbook",
+     "retrieved_at": "2026-12-23"
+    }
+   ],
+   "threshold": "Employees at least 10",
+   "conditions": [
+    [
+     {
+      "op": ">=",
+      "field": "employees",
+      "value": 10
+     }
+    ]
+   ],
+   "obligation": "Register with ESIC and pay contributions for covered employees.",
+   "reason_code": "test_met",
+   "effective_date": null,
+   "secondary_only": false,
+   "company_factors": [
+    {
+     "field": "employees",
+     "label": "Employees",
+     "value": "150"
+    }
+   ],
+   "instrument_status": "in_force",
+   "external_condition": null,
+   "interpretation_note": "Only employees within the notified wage ceiling are covered. The ceiling is not in the evidence found."
+  },
+  {
+   "id": "R12",
+   "act": "Code on Social Security, 2020",
+   "rule": null,
+   "title": "Gratuity",
+   "reason": "The profile meets the test: employees is 150.",
+   "status": "Applicable",
+   "missing": [],
+   "section": "53",
+   "category": "labour_law",
+   "conflict": null,
+   "citations": [
+    {
+     "url": "https://www.labour.gov.in/static/uploads/2026/02/83978455025732b99b0165def80ab171.pdf",
+     "quote": "Gratuity: 10 or more employees",
+     "title": "Compliance Handbook for Employers Under the Four Labour Codes (Central)",
+     "authority": "official",
+     "publisher": "Ministry of Labour & Employment",
+     "source_id": "labour-handbook",
+     "retrieved_at": "2026-12-23"
+    }
+   ],
+   "threshold": "Employees at least 10",
+   "conditions": [
+    [
+     {
+      "op": ">=",
+      "field": "employees",
+      "value": 10
+     }
+    ]
+   ],
+   "obligation": "Pay gratuity to eligible employees when they leave.",
+   "reason_code": "test_met",
+   "effective_date": null,
+   "secondary_only": false,
+   "company_factors": [
+    {
+     "field": "employees",
+     "label": "Employees",
+     "value": "150"
+    }
+   ],
+   "instrument_status": "in_force",
+   "external_condition": null,
+   "interpretation_note": null
+  },
+  {
+   "id": "R13",
+   "act": "Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013",
+   "rule": null,
+   "title": "Internal Committee",
+   "reason": "The profile meets the test: employees is 150.",
+   "status": "Applicable",
+   "missing": [],
+   "section": "4",
+   "category": "labour_law",
+   "conflict": null,
+   "citations": [
+    {
+     "url": "https://ncte.gov.in/Website/PDF/A2013-14.pdf",
+     "quote": "Every employer of a workplace shall, by an order in writing, constitute a Committee",
+     "title": "Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013",
+     "authority": "official",
+     "publisher": "National Council for Teacher Education (hosted copy of the Act)",
+     "source_id": "ncte-posh",
+     "retrieved_at": "2026-12-23"
+    },
+    {
+     "url": "https://ncte.gov.in/Website/PDF/A2013-14.pdf",
+     "quote": "due to having less than ten workers.",
+     "title": "Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013",
+     "authority": "official",
+     "publisher": "National Council for Teacher Education (hosted copy of the Act)",
+     "source_id": "ncte-posh",
+     "retrieved_at": "2026-12-23"
+    }
+   ],
+   "threshold": "Employees at least 10",
+   "conditions": [
+    [
+     {
+      "op": ">=",
+      "field": "employees",
+      "value": 10
+     }
+    ]
+   ],
+   "obligation": "Set up an Internal Committee by written order at each workplace, and prepare a yearly report.",
+   "reason_code": "test_met",
+   "effective_date": null,
+   "secondary_only": false,
+   "company_factors": [
+    {
+     "field": "employees",
+     "label": "Employees",
+     "value": "150"
+    }
+   ],
+   "instrument_status": "in_force",
+   "external_condition": null,
+   "interpretation_note": "The ten-worker level is read from section 6(1) together with section 4(1)."
+  },
+  {
+   "id": "R14",
+   "act": "Companies Act, 2013",
+   "rule": "Rule 9B",
+   "title": "Dematerialisation of securities",
+   "reason": "This cannot be settled without: parent is a public company.",
+   "status": "Conditional",
+   "missing": [
+    "parent_is_public"
+   ],
+   "section": "29",
+   "category": "company_law",
+   "conflict": null,
+   "citations": [
+    {
+     "url": "https://www.roedl.com/wp-content/uploads/2026/03/Roedl-India-Dematerialisation-Securities.pdf",
+     "quote": "every Private Company, other than a small company, issued securities only in dematerialised form.",
+     "title": "India: Dematerialisation of securities",
+     "authority": "secondary",
+     "publisher": "Roedl & Partner",
+     "source_id": "roedl-9b",
+     "retrieved_at": "2026-12-23"
+    },
+    {
+     "url": "https://www.roedl.com/wp-content/uploads/2026/03/Roedl-India-Dematerialisation-Securities.pdf",
+     "quote": "extended to 30th June 2025",
+     "title": "India: Dematerialisation of securities",
+     "authority": "secondary",
+     "publisher": "Roedl & Partner",
+     "source_id": "roedl-9b",
+     "retrieved_at": "2026-12-23"
+    }
+   ],
+   "threshold": "A private company, not a small company",
+   "conditions": [
+    [
+     {
+      "op": "==",
+      "field": "effective_type",
+      "value": "private"
+     },
+     {
+      "op": "==",
+      "field": "is_small_company",
+      "value": false
+     }
+    ]
+   ],
+   "obligation": "Issue securities only in dematerialised form, help existing holders dematerialise their securities, obtain an ISIN and file Form PAS-6 every six months.",
+   "reason_code": "missing_information",
+   "effective_date": "2025-06-30",
+   "secondary_only": true,
+   "company_factors": [
+    {
+     "field": "effective_type",
+     "label": "Treated in law as",
+     "value": "not provided"
+    },
+    {
+     "field": "is_small_company",
+     "label": "Small company status",
+     "value": "No"
+    }
+   ],
+   "instrument_status": "in_force",
+   "external_condition": null,
+   "interpretation_note": null
+  },
+  {
+   "id": "R15",
+   "act": "Companies Act, 2013",
+   "rule": null,
+   "title": "Corporate Social Responsibility",
+   "reason": "This cannot be settled without: net worth, net profit.",
+   "status": "Conditional",
+   "missing": [
+    "net_worth_cr",
+    "net_profit_cr"
+   ],
+   "section": "135",
+   "category": "company_law",
+   "conflict": null,
+   "citations": [
+    {
+     "url": "https://www.incometaxindia.gov.in/w/section-135-80",
+     "quote": "net worth of rupees five hundred crore or more",
+     "title": "Companies Act, 2013: Section 135, Corporate Social Responsibility",
+     "authority": "official",
+     "publisher": "Income Tax Department, Government of India",
+     "source_id": "itd-135",
+     "retrieved_at": "2026-12-23"
+    },
+    {
+     "url": "https://www.incometaxindia.gov.in/w/section-135-80",
+     "quote": "turnover of 1,000 crore rupees or more; net profit of 5 crore rupees or more",
+     "title": "Companies Act, 2013: Section 135, Corporate Social Responsibility",
+     "authority": "official",
+     "publisher": "Income Tax Department, Government of India",
+     "source_id": "itd-135",
+     "retrieved_at": "2026-12-23"
+    },
+    {
+     "url": "https://ca2013.com/135-corporate-social-responsibility/",
+     "quote": "Every company having net worth of rupees five hundred crore or more",
+     "title": "Section 135: Corporate Social Responsibility",
+     "authority": "secondary",
+     "publisher": "ca2013.com",
+     "source_id": "ca2013-135",
+     "retrieved_at": "2026-12-23"
+    },
+    {
+     "url": "https://ca2013.com/135-corporate-social-responsibility/",
+     "quote": "turnover of rupees one thousand crore or more, or a net profit of rupees five crore or more",
+     "title": "Section 135: Corporate Social Responsibility",
+     "authority": "secondary",
+     "publisher": "ca2013.com",
+     "source_id": "ca2013-135",
+     "retrieved_at": "2026-12-23"
+    },
+    {
+     "url": "https://ca2013.com/135-corporate-social-responsibility/",
+     "quote": "at least two per cent",
+     "title": "Section 135: Corporate Social Responsibility",
+     "authority": "secondary",
+     "publisher": "ca2013.com",
+     "source_id": "ca2013-135",
+     "retrieved_at": "2026-12-23"
+    }
+   ],
+   "threshold": "Net worth at least Rs 500 crore; or turnover at least Rs 1000 crore; or net profit at least Rs 5 crore",
+   "conditions": [
+    [
+     {
+      "op": ">=",
+      "field": "net_worth_cr",
+      "value": 500
+     }
+    ],
+    [
+     {
+      "op": ">=",
+      "field": "turnover_cr",
+      "value": 1000
+     }
+    ],
+    [
+     {
+      "op": ">=",
+      "field": "net_profit_cr",
+      "value": 5
+     }
+    ]
+   ],
+   "obligation": "Set up a CSR Committee of the Board and spend at least 2% of the average net profit of the last three financial years on CSR.",
+   "reason_code": "missing_information",
+   "effective_date": "2014-04-01",
+   "secondary_only": false,
+   "company_factors": [
+    {
+     "field": "net_worth_cr",
+     "label": "Net worth",
+     "value": "not provided"
+    },
+    {
+     "field": "turnover_cr",
+     "label": "Turnover",
+     "value": "Rs 25 crore"
+    },
+    {
+     "field": "net_profit_cr",
+     "label": "Net profit",
+     "value": "not provided"
+    }
+   ],
+   "instrument_status": "in_force",
+   "external_condition": null,
+   "interpretation_note": null
+  },
+  {
+   "id": "R16",
+   "act": "Companies Act, 2013",
+   "rule": "Rule 13",
+   "title": "Internal audit",
+   "reason": "This cannot be settled without: parent is a public company, borrowings, public deposits.",
+   "status": "Conditional",
+   "missing": [
+    "parent_is_public",
+    "borrowings_cr",
+    "deposits_cr"
+   ],
+   "section": "138",
+   "category": "company_law",
+   "conflict": null,
+   "citations": [
+    {
+     "url": "https://ca2013.com/138-internal-audit/",
+     "quote": "shall be required to appoint an internal auditor.",
+     "title": "Section 138: Internal audit",
+     "authority": "secondary",
+     "publisher": "ca2013.com",
+     "source_id": "ca2013-138",
+     "retrieved_at": "2026-12-23"
+    },
+    {
+     "url": "https://ca2013.com/138-internal-audit/",
+     "quote": "turnover of ₹200 crore or more; outstanding bank or public financial institution loans or borrowings above ₹100 crore at any point",
+     "title": "Section 138: Internal audit",
+     "authority": "secondary",
+     "publisher": "ca2013.com",
+     "source_id": "ca2013-138",
+     "retrieved_at": "2026-12-23"
+    },
+    {
+     "url": "https://ca2013.com/138-internal-audit/",
+     "quote": "paid-up share capital of ₹50 crore or more",
+     "title": "Section 138: Internal audit",
+     "authority": "secondary",
+     "publisher": "ca2013.com",
+     "source_id": "ca2013-138",
+     "retrieved_at": "2026-12-23"
+    },
+    {
+     "url": "https://ca2013.com/138-internal-audit/",
+     "quote": "outstanding deposits of ₹25 crore or more at any point",
+     "title": "Section 138: Internal audit",
+     "authority": "secondary",
+     "publisher": "ca2013.com",
+     "source_id": "ca2013-138",
+     "retrieved_at": "2026-12-23"
+    }
+   ],
+   "threshold": "A listed company; or a public company, paid-up capital at least Rs 50 crore; or a public company, turnover at least Rs 200 crore; or a public company, borrowings more than Rs 100 crore; or a public company, public deposits at least Rs 25 crore; or a private company, turnover at least Rs 200 crore; or a private company, borrowings more than Rs 100 crore",
+   "conditions": [
+    [
+     {
+      "op": "==",
+      "field": "is_listed",
+      "value": true
+     }
+    ],
+    [
+     {
+      "op": "==",
+      "field": "effective_type",
+      "value": "public"
+     },
+     {
+      "op": ">=",
+      "field": "paid_up_capital_cr",
+      "value": 50
+     }
+    ],
+    [
+     {
+      "op": "==",
+      "field": "effective_type",
+      "value": "public"
+     },
+     {
+      "op": ">=",
+      "field": "turnover_cr",
+      "value": 200
+     }
+    ],
+    [
+     {
+      "op": "==",
+      "field": "effective_type",
+      "value": "public"
+     },
+     {
+      "op": ">",
+      "field": "borrowings_cr",
+      "value": 100
+     }
+    ],
+    [
+     {
+      "op": "==",
+      "field": "effective_type",
+      "value": "public"
+     },
+     {
+      "op": ">=",
+      "field": "deposits_cr",
+      "value": 25
+     }
+    ],
+    [
+     {
+      "op": "==",
+      "field": "effective_type",
+      "value": "private"
+     },
+     {
+      "op": ">=",
+      "field": "turnover_cr",
+      "value": 200
+     }
+    ],
+    [
+     {
+      "op": "==",
+      "field": "effective_type",
+      "value": "private"
+     },
+     {
+      "op": ">",
+      "field": "borrowings_cr",
+      "value": 100
+     }
+    ]
+   ],
+   "obligation": "Appoint an internal auditor.",
+   "reason_code": "missing_information",
+   "effective_date": null,
+   "secondary_only": true,
+   "company_factors": [
+    {
+     "field": "is_listed",
+     "label": "Listed on a stock exchange",
+     "value": "No"
+    },
+    {
+     "field": "effective_type",
+     "label": "Treated in law as",
+     "value": "not provided"
+    },
+    {
+     "field": "paid_up_capital_cr",
+     "label": "Paid-up capital",
+     "value": "Rs 5 crore"
+    },
+    {
+     "field": "turnover_cr",
+     "label": "Turnover",
+     "value": "Rs 25 crore"
+    },
+    {
+     "field": "borrowings_cr",
+     "label": "Borrowings",
+     "value": "not provided"
+    },
+    {
+     "field": "deposits_cr",
+     "label": "Public deposits",
+     "value": "not provided"
+    }
+   ],
+   "instrument_status": "in_force",
+   "external_condition": null,
+   "interpretation_note": null
+  },
+  {
+   "id": "R17",
+   "act": "Companies Act, 2013",
+   "rule": "Rule 9",
+   "title": "Secretarial audit",
+   "reason": "This cannot be settled without: borrowings.",
+   "status": "Conditional",
+   "missing": [
+    "borrowings_cr"
+   ],
+   "section": "204",
+   "category": "company_law",
+   "conflict": null,
+   "citations": [
+    {
+     "url": "https://ca2013.com/204-secretarial-audit-for-bigger-companies",
+     "quote": "every public company having a paid-up share capital of fifty crore rupees or more",
+     "title": "Section 204: Secretarial audit for bigger companies",
+     "authority": "secondary",
+     "publisher": "ca2013.com",
+     "source_id": "ca2013-204",
+     "retrieved_at": "2026-12-23"
+    },
+    {
+     "url": "https://ca2013.com/204-secretarial-audit-for-bigger-companies",
+     "quote": "every public company having a turnover of two hundred fifty crore rupees or more.",
+     "title": "Section 204: Secretarial audit for bigger companies",
+     "authority": "secondary",
+     "publisher": "ca2013.com",
+     "source_id": "ca2013-204",
+     "retrieved_at": "2026-12-23"
+    },
+    {
+     "url": "https://ca2013.com/204-secretarial-audit-for-bigger-companies",
+     "quote": "of one hundred crore rupees or more",
+     "title": "Section 204: Secretarial audit for bigger companies",
+     "authority": "secondary",
+     "publisher": "ca2013.com",
+     "source_id": "ca2013-204",
+     "retrieved_at": "2026-12-23"
+    }
+   ],
+   "threshold": "A listed company; or a public company, paid-up capital at least Rs 50 crore; or a public company, turnover at least Rs 250 crore; or borrowings at least Rs 100 crore",
+   "conditions": [
+    [
+     {
+      "op": "==",
+      "field": "is_listed",
+      "value": true
+     }
+    ],
+    [
+     {
+      "op": "==",
+      "field": "effective_type",
+      "value": "public"
+     },
+     {
+      "op": ">=",
+      "field": "paid_up_capital_cr",
+      "value": 50
+     }
+    ],
+    [
+     {
+      "op": "==",
+      "field": "effective_type",
+      "value": "public"
+     },
+     {
+      "op": ">=",
+      "field": "turnover_cr",
+      "value": 250
+     }
+    ],
+    [
+     {
+      "op": ">=",
+      "field": "borrowings_cr",
+      "value": 100
+     }
+    ]
+   ],
+   "obligation": "Attach a secretarial audit report from a practising company secretary to the Board's report.",
+   "reason_code": "missing_information",
+   "effective_date": "2020-04-01",
+   "secondary_only": true,
+   "company_factors": [
+    {
+     "field": "is_listed",
+     "label": "Listed on a stock exchange",
+     "value": "No"
+    },
+    {
+     "field": "effective_type",
+     "label": "Treated in law as",
+     "value": "not provided"
+    },
+    {
+     "field": "paid_up_capital_cr",
+     "label": "Paid-up capital",
+     "value": "Rs 5 crore"
+    },
+    {
+     "field": "turnover_cr",
+     "label": "Turnover",
+     "value": "Rs 25 crore"
+    },
+    {
+     "field": "borrowings_cr",
+     "label": "Borrowings",
+     "value": "not provided"
+    }
+   ],
+   "instrument_status": "in_force",
+   "external_condition": null,
+   "interpretation_note": null
+  },
+  {
+   "id": "R18",
+   "act": "Companies Act, 2013",
+   "rule": "Rule 4",
+   "title": "Independent directors",
+   "reason": "This cannot be settled without: parent is a public company, borrowings.",
+   "status": "Conditional",
+   "missing": [
+    "parent_is_public",
+    "borrowings_cr"
+   ],
+   "section": "149(4)",
+   "category": "company_law",
+   "conflict": null,
+   "citations": [
+    {
+     "url": "https://www.casemine.com/act/in/5f5f11a09fca195c05cce4e9",
+     "quote": "paid-up share capital of ten crore rupees or more",
+     "title": "Companies (Appointment and Qualification of Directors) Rules, 2014",
+     "authority": "secondary",
+     "publisher": "Casemine",
+     "source_id": "casemine-dir",
+     "retrieved_at": "2026-12-23"
+    },
+    {
+     "url": "https://www.casemine.com/act/in/5f5f11a09fca195c05cce4e9",
+     "quote": "turnover of one hundred crore rupees or more",
+     "title": "Companies (Appointment and Qualification of Directors) Rules, 2014",
+     "authority": "secondary",
+     "publisher": "Casemine",
+     "source_id": "casemine-dir",
+     "retrieved_at": "2026-12-23"
+    },
+    {
+     "url": "https://www.casemine.com/act/in/5f5f11a09fca195c05cce4e9",
+     "quote": "exceeding fifty crore rupees",
+     "title": "Companies (Appointment and Qualification of Directors) Rules, 2014",
+     "authority": "secondary",
+     "publisher": "Casemine",
+     "source_id": "casemine-dir",
+     "retrieved_at": "2026-12-23"
+    }
+   ],
+   "threshold": "A listed company; or a public company, paid-up capital at least Rs 10 crore; or a public company, turnover at least Rs 100 crore; or a public company, borrowings more than Rs 50 crore",
+   "conditions": [
+    [
+     {
+      "op": "==",
+      "field": "is_listed",
+      "value": true
+     }
+    ],
+    [
+     {
+      "op": "==",
+      "field": "effective_type",
+      "value": "public"
+     },
+     {
+      "op": ">=",
+      "field": "paid_up_capital_cr",
+      "value": 10
+     }
+    ],
+    [
+     {
+      "op": "==",
+      "field": "effective_type",
+      "value": "public"
+     },
+     {
+      "op": ">=",
+      "field": "turnover_cr",
+      "value": 100
+     }
+    ],
+    [
+     {
+      "op": "==",
+      "field": "effective_type",
+      "value": "public"
+     },
+     {
+      "op": ">",
+      "field": "borrowings_cr",
+      "value": 50
+     }
+    ]
+   ],
+   "obligation": "Appoint at least two independent directors. Joint ventures, wholly owned subsidiaries and dormant companies are excluded.",
+   "reason_code": "missing_information",
+   "effective_date": null,
+   "secondary_only": true,
+   "company_factors": [
+    {
+     "field": "is_listed",
+     "label": "Listed on a stock exchange",
+     "value": "No"
+    },
+    {
+     "field": "effective_type",
+     "label": "Treated in law as",
+     "value": "not provided"
+    },
+    {
+     "field": "paid_up_capital_cr",
+     "label": "Paid-up capital",
+     "value": "Rs 5 crore"
+    },
+    {
+     "field": "turnover_cr",
+     "label": "Turnover",
+     "value": "Rs 25 crore"
+    },
+    {
+     "field": "borrowings_cr",
+     "label": "Borrowings",
+     "value": "not provided"
+    }
+   ],
+   "instrument_status": "in_force",
+   "external_condition": "The exclusion for joint ventures, wholly owned subsidiaries and dormant companies must be checked.",
+   "interpretation_note": null
+  },
+  {
+   "id": "R19",
+   "act": "Companies Act, 2013",
+   "rule": "Rule 5",
+   "title": "Auditor rotation",
+   "reason": "This cannot be settled without: borrowings.",
+   "status": "Conditional",
+   "missing": [
+    "borrowings_cr"
+   ],
+   "section": "139(2)",
+   "category": "company_law",
+   "conflict": null,
+   "citations": [
+    {
+     "url": "https://ca2013.com/appointment-of-auditors/",
+     "quote": "unlisted public companies with paid-up share capital of ₹10 crore or more; private limited companies with paid-up share capital of ₹50 crore or more",
+     "title": "Section 139: Appointment of auditors",
+     "authority": "secondary",
+     "publisher": "ca2013.com",
+     "source_id": "ca2013-139",
+     "retrieved_at": "2026-12-23"
+    },
+    {
+     "url": "https://ca2013.com/appointment-of-auditors/",
+     "quote": "public borrowings from financial institutions, banks or public deposits of ₹50 crore or more",
+     "title": "Section 139: Appointment of auditors",
+     "authority": "secondary",
+     "publisher": "ca2013.com",
+     "source_id": "ca2013-139",
+     "retrieved_at": "2026-12-23"
+    }
+   ],
+   "threshold": "A listed company; or a public company, paid-up capital at least Rs 10 crore; or a private company, not a small company, paid-up capital at least Rs 50 crore; or not a One Person Company, not a small company, borrowings at least Rs 50 crore",
+   "conditions": [
+    [
+     {
+      "op": "==",
+      "field": "is_listed",
+      "value": true
+     }
+    ],
+    [
+     {
+      "op": "==",
+      "field": "effective_type",
+      "value": "public"
+     },
+     {
+      "op": ">=",
+      "field": "paid_up_capital_cr",
+      "value": 10
+     }
+    ],
+    [
+     {
+      "op": "==",
+      "field": "effective_type",
+      "value": "private"
+     },
+     {
+      "op": "==",
+      "field": "is_small_company",
+      "value": false
+     },
+     {
+      "op": ">=",
+      "field": "paid_up_capital_cr",
+      "value": 50
+     }
+    ],
+    [
+     {
+      "op": "!=",
+      "field": "company_type",
+      "value": "opc"
+     },
+     {
+      "op": "==",
+      "field": "is_small_company",
+      "value": false
+     },
+     {
+      "op": ">=",
+      "field": "borrowings_cr",
+      "value": 50
+     }
+    ]
+   ],
+   "obligation": "Rotate the auditor: one five-year term for an individual and two for a firm.",
+   "reason_code": "missing_information",
+   "effective_date": null,
+   "secondary_only": true,
+   "company_factors": [
+    {
+     "field": "is_listed",
+     "label": "Listed on a stock exchange",
+     "value": "No"
+    },
+    {
+     "field": "effective_type",
+     "label": "Treated in law as",
+     "value": "not provided"
+    },
+    {
+     "field": "paid_up_capital_cr",
+     "label": "Paid-up capital",
+     "value": "Rs 5 crore"
+    },
+    {
+     "field": "is_small_company",
+     "label": "Small company status",
+     "value": "No"
+    },
+    {
+     "field": "company_type",
+     "label": "Company type",
+     "value": "Private"
+    },
+    {
+     "field": "borrowings_cr",
+     "label": "Borrowings",
+     "value": "not provided"
+    }
+   ],
+   "instrument_status": "in_force",
+   "external_condition": null,
+   "interpretation_note": null
+  },
+  {
+   "id": "R20",
+   "act": "Companies Act, 2013",
+   "rule": "Rule 7",
+   "title": "Vigil mechanism",
+   "reason": "This cannot be settled without: public deposits, borrowings.",
+   "status": "Conditional",
+   "missing": [
+    "deposits_cr",
+    "borrowings_cr"
+   ],
+   "section": "177(9)",
+   "category": "company_law",
+   "conflict": null,
+   "citations": [
+    {
+     "url": "https://ca2013.com/rule-7-companies-meetings-of-board-and-its-powers-rules2014/",
+     "quote": "the Companies which accept deposits from the public;",
+     "title": "Rule 7: Establishment of vigil mechanism",
+     "authority": "secondary",
+     "publisher": "ca2013.com",
+     "source_id": "ca2013-177",
+     "retrieved_at": "2026-12-23"
+    },
+    {
+     "url": "https://ca2013.com/rule-7-companies-meetings-of-board-and-its-powers-rules2014/",
+     "quote": "in excess of fifty crore rupees.",
+     "title": "Rule 7: Establishment of vigil mechanism",
+     "authority": "secondary",
+     "publisher": "ca2013.com",
+     "source_id": "ca2013-177",
+     "retrieved_at": "2026-12-23"
+    }
+   ],
+   "threshold": "A listed company; or public deposits more than Rs 0 crore; or borrowings more than Rs 50 crore",
+   "conditions": [
+    [
+     {
+      "op": "==",
+      "field": "is_listed",
+      "value": true
+     }
+    ],
+    [
+     {
+      "op": ">",
+      "field": "deposits_cr",
+      "value": 0
+     }
+    ],
+    [
+     {
+      "op": ">",
+      "field": "borrowings_cr",
+      "value": 50
+     }
+    ]
+   ],
+   "obligation": "Set up a vigil (whistle-blower) mechanism for directors and employees.",
+   "reason_code": "missing_information",
+   "effective_date": null,
+   "secondary_only": true,
+   "company_factors": [
+    {
+     "field": "is_listed",
+     "label": "Listed on a stock exchange",
+     "value": "No"
+    },
+    {
+     "field": "deposits_cr",
+     "label": "Public deposits",
+     "value": "not provided"
+    },
+    {
+     "field": "borrowings_cr",
+     "label": "Borrowings",
+     "value": "not provided"
+    }
+   ],
+   "instrument_status": "in_force",
+   "external_condition": null,
+   "interpretation_note": null
+  },
+  {
+   "id": "R21",
+   "act": "Companies Act, 2013",
+   "rule": null,
+   "title": "Private subsidiary treated as a public company",
+   "reason": "This cannot be settled without: parent is a public company.",
+   "status": "Conditional",
+   "missing": [
+    "parent_is_public"
+   ],
+   "section": "2(71)",
+   "category": "company_law",
+   "conflict": null,
+   "citations": [
+    {
+     "url": "https://ca2013.com/?p=5431",
+     "quote": "Provided that a company which is a subsidiary of a company, not being a private company, shall be deemed to be public",
+     "title": "Section 2(71): Public company",
+     "authority": "secondary",
+     "publisher": "ca2013.com",
+     "source_id": "ca2013-271",
+     "retrieved_at": "2026-12-23"
+    }
+   ],
+   "threshold": "A private company, a subsidiary, the parent is a public company",
+   "conditions": [
+    [
+     {
+      "op": "==",
+      "field": "company_type",
+      "value": "private"
+     },
+     {
+      "op": "==",
+      "field": "is_subsidiary",
+      "value": true
+     },
+     {
+      "op": "==",
+      "field": "parent_is_public",
+      "value": true
+     }
+    ]
+   ],
+   "obligation": "Follow the rules for public companies, because a private company that is a subsidiary of a public company is deemed to be public.",
+   "reason_code": "missing_information",
+   "effective_date": null,
+   "secondary_only": true,
+   "company_factors": [
+    {
+     "field": "company_type",
+     "label": "Company type",
+     "value": "Private"
+    },
+    {
+     "field": "is_subsidiary",
+     "label": "Subsidiary company",
+     "value": "Yes"
+    },
+    {
+     "field": "parent_is_public",
+     "label": "Parent is a public company",
+     "value": "not provided"
+    }
+   ],
+   "instrument_status": "in_force",
+   "external_condition": null,
+   "interpretation_note": null
+  },
+  {
+   "id": "R22",
+   "act": "Companies Act, 2013",
+   "rule": "Form MSME-1",
+   "title": "MSME-1 half-yearly return",
+   "reason": "This cannot be settled without: dues to micro or small suppliers over 45 days.",
+   "status": "Conditional",
+   "missing": [
+    "has_msme_dues_over_45_days"
+   ],
+   "section": "405",
+   "category": "company_law",
+   "conflict": null,
+   "citations": [
+    {
+     "url": "https://taxguru.in/company-law/msme-form-1-due-31-october-2026-report-overdue-supplier-payments.html",
+     "quote": "payments pending to a micro or small enterprise supplier for more than 45 days",
+     "title": "MSME Form 1 due 31 October 2026: report overdue supplier payments",
+     "authority": "secondary",
+     "publisher": "TaxGuru",
+     "source_id": "taxguru-msme",
+     "retrieved_at": "2026-12-23"
+    }
+   ],
+   "threshold": "Has dues to micro or small suppliers over 45 days",
+   "conditions": [
+    [
+     {
+      "op": "==",
+      "field": "has_msme_dues_over_45_days",
+      "value": true
+     }
+    ]
+   ],
+   "obligation": "File Form MSME-1 for each half-year in which dues to micro or small suppliers are more than 45 days old.",
+   "reason_code": "missing_information",
+   "effective_date": "2024-07-15",
+   "secondary_only": true,
+   "company_factors": [
+    {
+     "field": "has_msme_dues_over_45_days",
+     "label": "Dues to micro or small suppliers over 45 days",
+     "value": "not provided"
+    }
+   ],
+   "instrument_status": "in_force",
+   "external_condition": null,
+   "interpretation_note": null
+  },
+  {
+   "id": "R23",
+   "act": "Industrial Relations Code, 2020",
+   "rule": null,
+   "title": "Grievance Redressal Committee",
+   "reason": "This cannot be settled without: workers.",
+   "status": "Conditional",
+   "missing": [
+    "workers"
+   ],
+   "section": "4",
+   "category": "labour_law",
+   "conflict": null,
+   "citations": [
+    {
+     "url": "https://www.labour.gov.in/static/uploads/2026/02/83978455025732b99b0165def80ab171.pdf",
+     "quote": "Grievance Redressal Committee: 20 or more workers",
+     "title": "Compliance Handbook for Employers Under the Four Labour Codes (Central)",
+     "authority": "official",
+     "publisher": "Ministry of Labour & Employment",
+     "source_id": "labour-handbook",
+     "retrieved_at": "2026-12-23"
+    },
+    {
+     "url": "https://prsindia.org/files/bills_acts/bills_parliament/2020/Industrial%20Relations%20Code,%202020.pdf",
+     "quote": "Every industrial establishment employing twenty or more workers shall have one or more Grievance Redressal Committees.",
+     "title": "The Industrial Relations Code, 2020",
+     "authority": "secondary",
+     "publisher": "PRS Legislative Research",
+     "source_id": "prs-ir",
+     "retrieved_at": "2026-12-23"
+    }
+   ],
+   "threshold": "Workers at least 20",
+   "conditions": [
+    [
+     {
+      "op": ">=",
+      "field": "workers",
+      "value": 20
+     }
+    ]
+   ],
+   "obligation": "Set up one or more Grievance Redressal Committees.",
+   "reason_code": "missing_information",
+   "effective_date": null,
+   "secondary_only": false,
+   "company_factors": [
+    {
+     "field": "workers",
+     "label": "Workers",
+     "value": "not provided"
+    }
+   ],
+   "instrument_status": "in_force",
+   "external_condition": null,
+   "interpretation_note": "State rules may add forms or details. Most private employers follow state rules, not the Central Rules."
+  },
+  {
+   "id": "R24",
+   "act": "Industrial Relations Code, 2020",
+   "rule": null,
+   "title": "Works Committee",
+   "reason": "This cannot be settled without: workers.",
+   "status": "Conditional",
+   "missing": [
+    "workers"
+   ],
+   "section": "3",
+   "category": "labour_law",
+   "conflict": null,
+   "citations": [
+    {
+     "url": "https://www.labour.gov.in/static/uploads/2026/02/83978455025732b99b0165def80ab171.pdf",
+     "quote": "Works Committee: 100 or more workers",
+     "title": "Compliance Handbook for Employers Under the Four Labour Codes (Central)",
+     "authority": "official",
+     "publisher": "Ministry of Labour & Employment",
+     "source_id": "labour-handbook",
+     "retrieved_at": "2026-12-23"
+    },
+    {
+     "url": "https://prsindia.org/files/bills_acts/bills_parliament/2020/Industrial%20Relations%20Code,%202020.pdf",
+     "quote": "one hundred or more workers are employed or have been employed on any day in the preceding twelve months.",
+     "title": "The Industrial Relations Code, 2020",
+     "authority": "secondary",
+     "publisher": "PRS Legislative Research",
+     "source_id": "prs-ir",
+     "retrieved_at": "2026-12-23"
+    }
+   ],
+   "threshold": "Workers at least 100",
+   "conditions": [
+    [
+     {
+      "op": ">=",
+      "field": "workers",
+      "value": 100
+     }
+    ]
+   ],
+   "obligation": "Set up a Works Committee if the government orders it.",
+   "reason_code": "missing_information",
+   "effective_date": null,
+   "secondary_only": false,
+   "company_factors": [
+    {
+     "field": "workers",
+     "label": "Workers",
+     "value": "not provided"
+    }
+   ],
+   "instrument_status": "in_force",
+   "external_condition": "Applies only if the appropriate Government requires it by general or special order.",
+   "interpretation_note": null
+  },
+  {
+   "id": "R25",
+   "act": "Occupational Safety, Health and Working Conditions Code, 2020",
+   "rule": null,
+   "title": "Factory status",
+   "reason": "This cannot be settled without: manufacturing uses power, workers.",
+   "status": "Conditional",
+   "missing": [
+    "uses_power",
+    "workers"
+   ],
+   "section": "2(w)",
+   "category": "labour_law",
+   "conflict": null,
+   "citations": [
+    {
+     "url": "https://prsindia.org/files/bills_acts/bills_parliament/2020/Occupational%20Safety,%20Health%20And%20Working%20Conditions%20Code,%202020.pdf",
+     "quote": "whereon twenty or more workers are working",
+     "title": "The Occupational Safety, Health and Working Conditions Code, 2020",
+     "authority": "secondary",
+     "publisher": "PRS Legislative Research",
+     "source_id": "prs-osh",
+     "retrieved_at": "2026-12-23"
+    },
+    {
+     "url": "https://prsindia.org/files/bills_acts/bills_parliament/2020/Occupational%20Safety,%20Health%20And%20Working%20Conditions%20Code,%202020.pdf",
+     "quote": "with the aid of power",
+     "title": "The Occupational Safety, Health and Working Conditions Code, 2020",
+     "authority": "secondary",
+     "publisher": "PRS Legislative Research",
+     "source_id": "prs-osh",
+     "retrieved_at": "2026-12-23"
+    },
+    {
+     "url": "https://prsindia.org/files/bills_acts/bills_parliament/2020/Occupational%20Safety,%20Health%20And%20Working%20Conditions%20Code,%202020.pdf",
+     "quote": "forty or more workers",
+     "title": "The Occupational Safety, Health and Working Conditions Code, 2020",
+     "authority": "secondary",
+     "publisher": "PRS Legislative Research",
+     "source_id": "prs-osh",
+     "retrieved_at": "2026-12-23"
+    }
+   ],
+   "threshold": "Industry Manufacturing, manufacturing uses power, workers at least 20; or industry Manufacturing, manufacturing does not use power, workers at least 40",
+   "conditions": [
+    [
+     {
+      "op": "==",
+      "field": "industry",
+      "value": "manufacturing"
+     },
+     {
+      "op": "==",
+      "field": "uses_power",
+      "value": true
+     },
+     {
+      "op": ">=",
+      "field": "workers",
+      "value": 20
+     }
+    ],
+    [
+     {
+      "op": "==",
+      "field": "industry",
+      "value": "manufacturing"
+     },
+     {
+      "op": "==",
+      "field": "uses_power",
+      "value": false
+     },
+     {
+      "op": ">=",
+      "field": "workers",
+      "value": 40
+     }
+    ]
+   ],
+   "obligation": "Follow the factory provisions of the Code, including licensing.",
+   "reason_code": "missing_information",
+   "effective_date": null,
+   "secondary_only": true,
+   "company_factors": [
+    {
+     "field": "industry",
+     "label": "Industry",
+     "value": "Manufacturing"
+    },
+    {
+     "field": "uses_power",
+     "label": "Manufacturing uses power",
+     "value": "not provided"
+    },
+    {
+     "field": "workers",
+     "label": "Workers",
+     "value": "not provided"
+    }
+   ],
+   "instrument_status": "in_force",
+   "external_condition": null,
+   "interpretation_note": "State rules may add forms or details. Most private employers follow state rules, not the Central Rules."
+  },
+  {
+   "id": "R26",
+   "act": "Occupational Safety, Health and Working Conditions Code, 2020",
+   "rule": null,
+   "title": "Safety Committee",
+   "reason": "Sources disagree on the test and neither is clearly newer or stronger. The profile does not meet the test: workers cannot exceed the 150 employees.",
+   "status": "Conditional",
+   "missing": [],
+   "section": "22",
+   "category": "labour_law",
+   "conflict": {
+    "summary": "Sources disagree and the point is not settled. A person should check the official text.",
+    "resolved": false,
+    "alternatives": [
+     {
+      "url": "https://www.labour.gov.in/static/uploads/2026/02/83978455025732b99b0165def80ab171.pdf",
+      "quote": "Safety Committee: every establishment, no numeric threshold given",
+      "authority": "official",
+      "source_id": "labour-handbook",
+      "threshold": "Applies to every company",
+      "source_title": "Compliance Handbook for Employers Under the Four Labour Codes (Central)"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251122702801.pdf",
+     "quote": "Every factory employing 500 or more workers",
+     "title": "Occupational Safety, Health and Working Conditions Code: explainer",
+     "authority": "official",
+     "publisher": "Press Information Bureau",
+     "source_id": "pib-osh",
+     "retrieved_at": "2026-12-23"
+    }
+   ],
+   "threshold": "Industry Manufacturing, workers at least 500",
+   "conditions": [
+    [
+     {
+      "op": "==",
+      "field": "industry",
+      "value": "manufacturing"
+     },
+     {
+      "op": ">=",
+      "field": "workers",
+      "value": 500
+     }
+    ]
+   ],
+   "obligation": "Set up a Safety Committee with worker representatives.",
+   "reason_code": "conflicting_sources",
+   "effective_date": "2025-11-21",
+   "secondary_only": false,
+   "company_factors": [
+    {
+     "field": "industry",
+     "label": "Industry",
+     "value": "Manufacturing"
+    },
+    {
+     "field": "workers",
+     "label": "Workers",
+     "value": "not provided"
+    }
+   ],
+   "instrument_status": "in_force",
+   "external_condition": "Applies where the appropriate Government requires it.",
+   "interpretation_note": "State rules may add forms or details. Most private employers follow state rules, not the Central Rules."
+  },
+  {
+   "id": "R27",
+   "act": "Occupational Safety, Health and Working Conditions Code, 2020",
+   "rule": null,
+   "title": "Canteen",
+   "reason": "This cannot be settled without: workers.",
+   "status": "Conditional",
+   "missing": [
+    "workers"
+   ],
+   "section": "24",
+   "category": "labour_law",
+   "conflict": null,
+   "citations": [
+    {
+     "url": "https://www.labour.gov.in/static/uploads/2026/02/83978455025732b99b0165def80ab171.pdf",
+     "quote": "Canteen: 100 or more workers",
+     "title": "Compliance Handbook for Employers Under the Four Labour Codes (Central)",
+     "authority": "official",
+     "publisher": "Ministry of Labour & Employment",
+     "source_id": "labour-handbook",
+     "retrieved_at": "2026-12-23"
+    },
+    {
+     "url": "https://prsindia.org/files/bills_acts/bills_parliament/2020/Occupational%20Safety,%20Health%20And%20Working%20Conditions%20Code,%202020.pdf",
+     "quote": "facilities of canteen in an establishment for employees thereof, wherein one hundred or more workers",
+     "title": "The Occupational Safety, Health and Working Conditions Code, 2020",
+     "authority": "secondary",
+     "publisher": "PRS Legislative Research",
+     "source_id": "prs-osh",
+     "retrieved_at": "2026-12-23"
+    }
+   ],
+   "threshold": "Workers at least 100",
+   "conditions": [
+    [
+     {
+      "op": ">=",
+      "field": "workers",
+      "value": 100
+     }
+    ]
+   ],
+   "obligation": "Provide canteen facilities for employees.",
+   "reason_code": "missing_information",
+   "effective_date": null,
+   "secondary_only": false,
+   "company_factors": [
+    {
+     "field": "workers",
+     "label": "Workers",
+     "value": "not provided"
+    }
+   ],
+   "instrument_status": "in_force",
+   "external_condition": null,
+   "interpretation_note": "State rules may add forms or details. Most private employers follow state rules, not the Central Rules."
+  },
+  {
+   "id": "R28",
+   "act": "Foreign Exchange Management Act, 1999",
+   "rule": null,
+   "title": "Foreign Liabilities and Assets return",
+   "reason": "This cannot be settled without: foreign investment received or made overseas.",
+   "status": "Conditional",
+   "missing": [
+    "has_foreign_investment"
+   ],
+   "section": "FLA return",
+   "category": "foreign_exchange",
+   "conflict": null,
+   "citations": [
+    {
+     "url": "https://www.rbi.org.in/Scripts/FS_FAQs.aspx?Id=95",
+     "quote": "that have outstanding foreign direct investment (FDI) and/or overseas direct investment (ODI) must submit the FLA return",
+     "title": "Annual Return on Foreign Liabilities and Assets (FLA) under FEMA, 1999",
+     "authority": "official",
+     "publisher": "Reserve Bank of India",
+     "source_id": "rbi-fla",
+     "retrieved_at": "2026-12-23"
+    },
+    {
+     "url": "https://www.rbi.org.in/Scripts/FS_FAQs.aspx?Id=95",
+     "quote": "The due date is July 15 of the reporting year.",
+     "title": "Annual Return on Foreign Liabilities and Assets (FLA) under FEMA, 1999",
+     "authority": "official",
+     "publisher": "Reserve Bank of India",
+     "source_id": "rbi-fla",
+     "retrieved_at": "2026-12-23"
+    }
+   ],
+   "threshold": "Has foreign investment or investment abroad",
+   "conditions": [
+    [
+     {
+      "op": "==",
+      "field": "has_foreign_investment",
+      "value": true
+     }
+    ]
+   ],
+   "obligation": "File the FLA return with RBI by 15 July each year.",
+   "reason_code": "missing_information",
+   "effective_date": null,
+   "secondary_only": false,
+   "company_factors": [
+    {
+     "field": "has_foreign_investment",
+     "label": "Foreign investment received or made overseas",
+     "value": "not provided"
+    }
+   ],
+   "instrument_status": "in_force",
+   "external_condition": null,
+   "interpretation_note": null
+  },
+  {
+   "id": "R29",
+   "act": "Companies Act, 2013",
+   "rule": "Rule 2(1)(t)",
+   "title": "Small company status",
+   "reason": "The profile does not meet the test: it is a subsidiary.",
+   "status": "Not established",
+   "missing": [],
+   "section": "2(85)",
+   "category": "company_law",
+   "conflict": {
+    "summary": "1 other source gave different limits and may be out of date. The result uses “G.S.R. 880(E): Companies (Specification of definition details) Amendment Rules, 2025” because it is official.",
+    "resolved": true,
+    "alternatives": [
+     {
+      "url": "https://www.mondaq.com/india/securities/1826004/dematerialisation-of-private-company-shares-under-rule-9b-is-your-company-truly-compliant",
+      "quote": "not exceeding ₹4 crore",
+      "authority": "secondary",
+      "source_id": "mondaq-9b",
+      "threshold": "A private company or One Person Company, not a public company, not a subsidiary, not a holding company, paid-up capital up to Rs 4 crore, turnover up to Rs 40 crore",
+      "source_title": "Dematerialisation of private company shares under Rule 9B: is your company truly compliant"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "url": "https://egazette.gov.in/WriteReadData/2025/268124.pdf",
+     "quote": "paid-up capital may not exceed ten crore rupees, and turnover may not exceed one hundred crore rupees",
+     "title": "G.S.R. 880(E): Companies (Specification of definition details) Amendment Rules, 2025",
+     "authority": "official",
+     "publisher": "Gazette of India",
+     "source_id": "gazette-880e",
+     "retrieved_at": "2026-12-23"
+    },
+    {
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2204766&reg=3&lang=1",
+     "quote": "With effect from 1st December 2025, the thresholds for small company have been enhanced.",
+     "title": "MCA taking timely steps to ease compliance burden on corporates",
+     "authority": "official",
+     "publisher": "Press Information Bureau",
+     "source_id": "pib-smallco",
+     "retrieved_at": "2026-12-23"
+    },
+    {
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2204766&reg=3&lang=1",
+     "quote": "up to Rs. 10 crores",
+     "title": "MCA taking timely steps to ease compliance burden on corporates",
+     "authority": "official",
+     "publisher": "Press Information Bureau",
+     "source_id": "pib-smallco",
+     "retrieved_at": "2026-12-23"
+    },
+    {
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2204766&reg=3&lang=1",
+     "quote": "up to Rs. 100 crores",
+     "title": "MCA taking timely steps to ease compliance burden on corporates",
+     "authority": "official",
+     "publisher": "Press Information Bureau",
+     "source_id": "pib-smallco",
+     "retrieved_at": "2026-12-23"
+    },
+    {
+     "url": "https://www.jsalaw.com/wp-content/uploads/2026/01/JSA-Prism-Corporate-January-2026-Small-CompanyJan-2.pdf",
+     "quote": "Paid-up share capital does not exceed INR 10 crore and turnover does not exceed INR 100 crore",
+     "title": "JSA Prism, Corporate, January 2026: Small company",
+     "authority": "secondary",
+     "publisher": "JSA Advocates & Solicitors",
+     "source_id": "jsa-smallco",
+     "retrieved_at": "2026-12-23"
+    },
+    {
+     "url": "https://www.jsalaw.com/wp-content/uploads/2026/01/JSA-Prism-Corporate-January-2026-Small-CompanyJan-2.pdf",
+     "quote": "cannot be considered to be a small company",
+     "title": "JSA Prism, Corporate, January 2026: Small company",
+     "authority": "secondary",
+     "publisher": "JSA Advocates & Solicitors",
+     "source_id": "jsa-smallco",
+     "retrieved_at": "2026-12-23"
+    }
+   ],
+   "threshold": "A private company or One Person Company, not a public company, not a subsidiary, not a holding company, paid-up capital up to Rs 10 crore, turnover up to Rs 100 crore",
+   "conditions": [
+    [
+     {
+      "op": "in",
+      "field": "company_type",
+      "value": [
+       "private",
+       "opc"
+      ]
+     },
+     {
+      "op": "!=",
+      "field": "effective_type",
+      "value": "public"
+     },
+     {
+      "op": "==",
+      "field": "is_subsidiary",
+      "value": false
+     },
+     {
+      "op": "==",
+      "field": "is_holding",
+      "value": false
+     },
+     {
+      "op": "<=",
+      "field": "paid_up_capital_cr",
+      "value": 10
+     },
+     {
+      "op": "<=",
+      "field": "turnover_cr",
+      "value": 100
+     }
+    ]
+   ],
+   "obligation": "If the company is a small company it gets lighter compliance, such as an abridged annual return, two Board meetings a year and reduced penalties. A holding or subsidiary company cannot use this status.",
+   "reason_code": "test_not_met",
+   "effective_date": "2025-12-01",
+   "secondary_only": false,
+   "company_factors": [
+    {
+     "field": "company_type",
+     "label": "Company type",
+     "value": "Private"
+    },
+    {
+     "field": "effective_type",
+     "label": "Treated in law as",
+     "value": "not provided"
+    },
+    {
+     "field": "is_subsidiary",
+     "label": "Subsidiary company",
+     "value": "Yes"
+    },
+    {
+     "field": "is_holding",
+     "label": "Holding company",
+     "value": "not provided"
+    },
+    {
+     "field": "paid_up_capital_cr",
+     "label": "Paid-up capital",
+     "value": "Rs 5 crore"
+    },
+    {
+     "field": "turnover_cr",
+     "label": "Turnover",
+     "value": "Rs 25 crore"
+    }
+   ],
+   "instrument_status": "in_force",
+   "external_condition": null,
+   "interpretation_note": null
+  },
+  {
+   "id": "R30",
+   "act": "Companies Act, 2013",
+   "rule": "Rule 8A",
+   "title": "Whole-time company secretary (private company)",
+   "reason": "The profile does not meet the test: paid-up capital is Rs 5 crore.",
+   "status": "Not established",
+   "missing": [],
+   "section": "203",
+   "category": "company_law",
+   "conflict": {
+    "summary": "1 other source gave different limits and may be out of date. The result uses “Notification on appointment of whole-time company secretary and secretarial audit” because it states the later date.",
+    "resolved": true,
+    "alternatives": [
+     {
+      "url": "https://icsi.edu/media/portals/86/Geeta_Saar_65__Compliance_based_upon_pecuniary_limits.pdf",
+      "quote": "any other company with paid-up share capital of Rs. 5 crore or more",
+      "authority": "secondary",
+      "source_id": "icsi-2016",
+      "threshold": "A private company, paid-up capital at least Rs 5 crore",
+      "source_title": "Compliance based upon pecuniary limits (Geeta Saar 65)"
+     }
+    ]
+   },
+   "citations": [
+    {
+     "url": "https://www.azbpartners.com/bank/notification-on-appointment-of-whole-time-company-secretary-and-secretarial-audit/",
+     "quote": "has been increased from Rs 5 crore to Rs 10 crore.",
+     "title": "Notification on appointment of whole-time company secretary and secretarial audit",
+     "authority": "secondary",
+     "publisher": "AZB & Partners",
+     "source_id": "azb-8a",
+     "retrieved_at": "2026-12-23"
+    },
+    {
+     "url": "https://www.azbpartners.com/bank/notification-on-appointment-of-whole-time-company-secretary-and-secretarial-audit/",
+     "quote": "effective on and from April 1, 2020",
+     "title": "Notification on appointment of whole-time company secretary and secretarial audit",
+     "authority": "secondary",
+     "publisher": "AZB & Partners",
+     "source_id": "azb-8a",
+     "retrieved_at": "2026-12-23"
+    },
+    {
+     "url": "https://www.scconline.com/blog/post/2020/01/06/private-companies-with-paid-up-share-capital-of-rs-8-crores-or-more-to-mandatorily-have-a-whole-time-company-secretary",
+     "quote": "a paid-up share capital of ten crore rupees or more",
+     "title": "Private companies with paid-up share capital of Rs 10 crores or more to have a whole-time company secretary",
+     "authority": "secondary",
+     "publisher": "SCC Online",
+     "source_id": "scc-8a",
+     "retrieved_at": "2026-12-23"
+    }
+   ],
+   "threshold": "A private company, paid-up capital at least Rs 10 crore",
+   "conditions": [
+    [
+     {
+      "op": "==",
+      "field": "effective_type",
+      "value": "private"
+     },
+     {
+      "op": ">=",
+      "field": "paid_up_capital_cr",
+      "value": 10
+     }
+    ]
+   ],
+   "obligation": "Appoint a whole-time company secretary.",
+   "reason_code": "test_not_met",
+   "effective_date": "2020-04-01",
+   "secondary_only": true,
+   "company_factors": [
+    {
+     "field": "effective_type",
+     "label": "Treated in law as",
+     "value": "not provided"
+    },
+    {
+     "field": "paid_up_capital_cr",
+     "label": "Paid-up capital",
+     "value": "Rs 5 crore"
+    }
+   ],
+   "instrument_status": "in_force",
+   "external_condition": null,
+   "interpretation_note": null
+  },
+  {
+   "id": "R31",
+   "act": "Companies Act, 2013",
+   "rule": "Rule 3",
+   "title": "Woman director",
+   "reason": "The profile does not meet the test: it is an unlisted company, paid-up capital is Rs 5 crore, turnover is Rs 25 crore.",
+   "status": "Not established",
+   "missing": [],
+   "section": "149(1)",
+   "category": "company_law",
+   "conflict": null,
+   "citations": [
+    {
+     "url": "https://www.casemine.com/act/in/5f5f11a09fca195c05cce4e9",
+     "quote": "paid-up share capital of one hundred crore rupees or more",
+     "title": "Companies (Appointment and Qualification of Directors) Rules, 2014",
+     "authority": "secondary",
+     "publisher": "Casemine",
+     "source_id": "casemine-dir",
+     "retrieved_at": "2026-12-23"
+    },
+    {
+     "url": "https://www.casemine.com/act/in/5f5f11a09fca195c05cce4e9",
+     "quote": "turnover of three hundred crore rupees or more",
+     "title": "Companies (Appointment and Qualification of Directors) Rules, 2014",
+     "authority": "secondary",
+     "publisher": "Casemine",
+     "source_id": "casemine-dir",
+     "retrieved_at": "2026-12-23"
+    }
+   ],
+   "threshold": "A listed company; or a public company, paid-up capital at least Rs 100 crore; or a public company, turnover at least Rs 300 crore",
+   "conditions": [
+    [
+     {
+      "op": "==",
+      "field": "is_listed",
+      "value": true
+     }
+    ],
+    [
+     {
+      "op": "==",
+      "field": "effective_type",
+      "value": "public"
+     },
+     {
+      "op": ">=",
+      "field": "paid_up_capital_cr",
+      "value": 100
+     }
+    ],
+    [
+     {
+      "op": "==",
+      "field": "effective_type",
+      "value": "public"
+     },
+     {
+      "op": ">=",
+      "field": "turnover_cr",
+      "value": 300
+     }
+    ]
+   ],
+   "obligation": "Appoint at least one woman director.",
+   "reason_code": "test_not_met",
+   "effective_date": null,
+   "secondary_only": true,
+   "company_factors": [
+    {
+     "field": "is_listed",
+     "label": "Listed on a stock exchange",
+     "value": "No"
+    },
+    {
+     "field": "effective_type",
+     "label": "Treated in law as",
+     "value": "not provided"
+    },
+    {
+     "field": "paid_up_capital_cr",
+     "label": "Paid-up capital",
+     "value": "Rs 5 crore"
+    },
+    {
+     "field": "turnover_cr",
+     "label": "Turnover",
+     "value": "Rs 25 crore"
+    }
+   ],
+   "instrument_status": "in_force",
+   "external_condition": null,
+   "interpretation_note": null
+  },
+  {
+   "id": "R32",
+   "act": "Companies Act, 2013",
+   "rule": null,
+   "title": "Board meetings: lighter rule",
+   "reason": "The profile does not meet the test: company type is Private, it is not a small company.",
+   "status": "Not established",
+   "missing": [],
+   "section": "173(5)",
+   "category": "company_law",
+   "conflict": null,
+   "citations": [
+    {
+     "url": "https://ca2013.com/173-meetings-of-board/",
+     "quote": "at least one meeting of the Board of Directors has been conducted in each half of a calendar year",
+     "title": "Section 173: Meetings of Board",
+     "authority": "secondary",
+     "publisher": "ca2013.com",
+     "source_id": "ca2013-173",
+     "retrieved_at": "2026-12-23"
+    },
+    {
+     "url": "https://ca2013.com/173-meetings-of-board/",
+     "quote": "not less than ninety days.",
+     "title": "Section 173: Meetings of Board",
+     "authority": "secondary",
+     "publisher": "ca2013.com",
+     "source_id": "ca2013-173",
+     "retrieved_at": "2026-12-23"
+    }
+   ],
+   "threshold": "A One Person Company; or a small company",
+   "conditions": [
+    [
+     {
+      "op": "==",
+      "field": "company_type",
+      "value": "opc"
+     }
+    ],
+    [
+     {
+      "op": "==",
+      "field": "is_small_company",
+      "value": true
+     }
+    ]
+   ],
+   "obligation": "Hold at least one Board meeting in each half of the calendar year, at least 90 days apart.",
+   "reason_code": "test_not_met",
+   "effective_date": null,
+   "secondary_only": true,
+   "company_factors": [
+    {
+     "field": "company_type",
+     "label": "Company type",
+     "value": "Private"
+    },
+    {
+     "field": "is_small_company",
+     "label": "Small company status",
+     "value": "No"
+    }
+   ],
+   "instrument_status": "in_force",
+   "external_condition": null,
+   "interpretation_note": null
+  },
+  {
+   "id": "R33",
+   "act": "Companies Act, 2013",
+   "rule": "Rule 4",
+   "title": "Cost audit (non-regulated sectors)",
+   "reason": "The profile does not meet the test: turnover is Rs 25 crore.",
+   "status": "Not established",
+   "missing": [],
+   "section": "148",
+   "category": "company_law",
+   "conflict": null,
+   "citations": [
+    {
+     "url": "https://ca2013.com/rule-4-companies-cost-records-and-audit-rules-2014/",
+     "quote": "Every company specified in item (B) of rule 3 shall get its cost records audited in accordance with these rules",
+     "title": "Rule 4: Applicability for cost audit",
+     "authority": "secondary",
+     "publisher": "ca2013.com",
+     "source_id": "ca2013-148",
+     "retrieved_at": "2026-12-23"
+    },
+    {
+     "url": "https://ca2013.com/rule-4-companies-cost-records-and-audit-rules-2014/",
+     "quote": "rupees one hundred crore or more",
+     "title": "Rule 4: Applicability for cost audit",
+     "authority": "secondary",
+     "publisher": "ca2013.com",
+     "source_id": "ca2013-148",
+     "retrieved_at": "2026-12-23"
+    },
+    {
+     "url": "https://ca2013.com/rule-4-companies-cost-records-and-audit-rules-2014/",
+     "quote": "rupees thirty five crore or more",
+     "title": "Rule 4: Applicability for cost audit",
+     "authority": "secondary",
+     "publisher": "ca2013.com",
+     "source_id": "ca2013-148",
+     "retrieved_at": "2026-12-23"
+    }
+   ],
+   "threshold": "Turnover at least Rs 100 crore",
+   "conditions": [
+    [
+     {
+      "op": ">=",
+      "field": "turnover_cr",
+      "value": 100
+     }
+    ]
+   ],
+   "obligation": "Have cost records audited by a cost accountant.",
+   "reason_code": "test_not_met",
+   "effective_date": null,
+   "secondary_only": true,
+   "company_factors": [
+    {
+     "field": "turnover_cr",
+     "label": "Turnover",
+     "value": "Rs 25 crore"
+    }
+   ],
+   "instrument_status": "in_force",
+   "external_condition": "The product must be listed in item (B) of rule 3, and the turnover of the covered products must be Rs 35 crore or more.",
+   "interpretation_note": null
+  },
+  {
+   "id": "R34",
+   "act": "Industrial Relations Code, 2020",
+   "rule": null,
+   "title": "Standing orders",
+   "reason": "The profile does not meet the test: workers cannot exceed the 150 employees.",
+   "status": "Not established",
+   "missing": [],
+   "section": "28",
+   "category": "labour_law",
+   "conflict": null,
+   "citations": [
+    {
+     "url": "https://www.labour.gov.in/static/uploads/2026/02/83978455025732b99b0165def80ab171.pdf",
+     "quote": "Standing Orders: 300 or more workers",
+     "title": "Compliance Handbook for Employers Under the Four Labour Codes (Central)",
+     "authority": "official",
+     "publisher": "Ministry of Labour & Employment",
+     "source_id": "labour-handbook",
+     "retrieved_at": "2026-12-23"
+    },
+    {
+     "url": "https://prsindia.org/files/bills_acts/bills_parliament/2020/Industrial%20Relations%20Code,%202020.pdf",
+     "quote": "three hundred or more than three hundred workers",
+     "title": "The Industrial Relations Code, 2020",
+     "authority": "secondary",
+     "publisher": "PRS Legislative Research",
+     "source_id": "prs-ir",
+     "retrieved_at": "2026-12-23"
+    }
+   ],
+   "threshold": "Workers at least 300",
+   "conditions": [
+    [
+     {
+      "op": ">=",
+      "field": "workers",
+      "value": 300
+     }
+    ]
+   ],
+   "obligation": "Prepare and certify standing orders for workers.",
+   "reason_code": "test_not_met",
+   "effective_date": null,
+   "secondary_only": false,
+   "company_factors": [
+    {
+     "field": "workers",
+     "label": "Workers",
+     "value": "not provided"
+    }
+   ],
+   "instrument_status": "in_force",
+   "external_condition": null,
+   "interpretation_note": "State rules may add forms or details. Most private employers follow state rules, not the Central Rules."
+  },
+  {
+   "id": "R35",
+   "act": "Companies Act, 2013",
+   "rule": null,
+   "title": "Proposed: higher CSR profit trigger",
+   "reason": "This is a bill, not law in force.",
+   "status": "Not established",
+   "missing": [],
+   "section": "135",
+   "category": "company_law",
+   "conflict": null,
+   "citations": [
+    {
+     "url": "https://prsindia.org/billtrack/the-corporate-laws-amendment-bill-2026",
+     "quote": "The CSR net profit trigger in section 135 rises from Rs 5 crore to Rs 10 crore",
+     "title": "The Corporate Laws (Amendment) Bill, 2026",
+     "authority": "secondary",
+     "publisher": "PRS Legislative Research",
+     "source_id": "prs-bill2026",
+     "retrieved_at": "2026-12-23"
+    }
+   ],
+   "threshold": "Net profit at least Rs 10 crore",
+   "conditions": [
+    [
+     {
+      "op": ">=",
+      "field": "net_profit_cr",
+      "value": 10
+     }
+    ]
+   ],
+   "obligation": "Proposal only. The net profit trigger for CSR would rise from Rs 5 crore to Rs 10 crore.",
+   "reason_code": "not_in_force",
+   "effective_date": null,
+   "secondary_only": false,
+   "company_factors": [
+    {
+     "field": "net_profit_cr",
+     "label": "Net profit",
+     "value": "not provided"
+    }
+   ],
+   "instrument_status": "bill",
+   "external_condition": null,
+   "interpretation_note": null
+  },
+  {
+   "id": "R36",
+   "act": "Companies Act, 2013",
+   "rule": null,
+   "title": "Proposed: higher small company limits",
+   "reason": "This is a bill, not law in force.",
+   "status": "Not established",
+   "missing": [],
+   "section": "2(85)",
+   "category": "company_law",
+   "conflict": null,
+   "citations": [
+    {
+     "url": "https://prsindia.org/billtrack/the-corporate-laws-amendment-bill-2026",
+     "quote": "paid-up share capital from Rs 10 crore to Rs 20 crore, and for turnover from Rs 100 crore to Rs 200 crore",
+     "title": "The Corporate Laws (Amendment) Bill, 2026",
+     "authority": "secondary",
+     "publisher": "PRS Legislative Research",
+     "source_id": "prs-bill2026",
+     "retrieved_at": "2026-12-23"
+    }
+   ],
+   "threshold": "Paid-up capital up to Rs 20 crore, turnover up to Rs 200 crore",
+   "conditions": [
+    [
+     {
+      "op": "<=",
+      "field": "paid_up_capital_cr",
+      "value": 20
+     },
+     {
+      "op": "<=",
+      "field": "turnover_cr",
+      "value": 200
+     }
+    ]
+   ],
+   "obligation": "Proposal only. The small company limits could rise to paid-up capital of Rs 20 crore and turnover of Rs 200 crore.",
+   "reason_code": "not_in_force",
+   "effective_date": null,
+   "secondary_only": false,
+   "company_factors": [
+    {
+     "field": "paid_up_capital_cr",
+     "label": "Paid-up capital",
+     "value": "Rs 5 crore"
+    },
+    {
+     "field": "turnover_cr",
+     "label": "Turnover",
+     "value": "Rs 25 crore"
+    }
+   ],
+   "instrument_status": "bill",
+   "external_condition": null,
+   "interpretation_note": null
+  },
+  {
+   "id": "R37",
+   "act": "Companies Act, 2013",
+   "rule": "Draft CSR Second Amendment Rules, 2026",
+   "title": "Draft: CSR Rules and Schedule VII changes",
+   "reason": "The sources found do not give a test that can be checked against the profile.",
+   "status": "Not established",
+   "missing": [],
+   "section": "135",
+   "category": "company_law",
+   "conflict": null,
+   "citations": [
+    {
+     "url": "https://www.corplawupdates.in/updates/mca-csr-rules-draft-amendments-2026-schedule-vii",
+     "quote": "These are drafts only and take effect only on Gazette publication.",
+     "title": "MCA CSR Rules draft amendments 2026",
+     "authority": "secondary",
+     "publisher": "Corp Law Updates",
+     "source_id": "corplaw-csr",
+     "retrieved_at": "2026-12-23"
+    }
+   ],
+   "threshold": "Not stated in the sources found",
+   "conditions": [],
+   "obligation": "Draft only. MCA has consulted on new CSR Rules and a revised Schedule VII. The section 135 thresholds do not change.",
+   "reason_code": "no_test",
+   "effective_date": null,
+   "secondary_only": false,
+   "company_factors": [],
+   "instrument_status": "draft",
+   "external_condition": null,
+   "interpretation_note": null
+  }
+ ],
+ "sources": [
+  {
+   "id": "78e1ff77-24fd-48da-97d6-0b803044acd1",
+   "run_id": "e7d68182-bc05-465e-8dbc-29a7648f70e5",
+   "ref": "rbi-fla",
+   "url": "https://www.rbi.org.in/Scripts/FS_FAQs.aspx?Id=95",
+   "title": "Annual Return on Foreign Liabilities and Assets (FLA) under FEMA, 1999",
+   "publisher": "Reserve Bank of India",
+   "authority": "official",
+   "published_date": null,
+   "retrieved_at": "2026-12-23",
+   "recorded": true,
+   "cited": true
+  },
+  {
+   "id": "6669afd2-179c-4bb7-ab28-028dfeffd72b",
+   "run_id": "e7d68182-bc05-465e-8dbc-29a7648f70e5",
+   "ref": "itd-135",
+   "url": "https://www.incometaxindia.gov.in/w/section-135-80",
+   "title": "Companies Act, 2013: Section 135, Corporate Social Responsibility",
+   "publisher": "Income Tax Department, Government of India",
+   "authority": "official",
+   "published_date": null,
+   "retrieved_at": "2026-12-23",
+   "recorded": true,
+   "cited": true
+  },
+  {
+   "id": "bc06a1ce-7d9c-4150-9f02-2e9904df133d",
+   "run_id": "e7d68182-bc05-465e-8dbc-29a7648f70e5",
+   "ref": "labour-handbook",
+   "url": "https://www.labour.gov.in/static/uploads/2026/02/83978455025732b99b0165def80ab171.pdf",
+   "title": "Compliance Handbook for Employers Under the Four Labour Codes (Central)",
+   "publisher": "Ministry of Labour & Employment",
+   "authority": "official",
+   "published_date": "2026-02-01",
+   "retrieved_at": "2026-12-23",
+   "recorded": true,
+   "cited": true
+  },
+  {
+   "id": "227877d2-51d4-43a8-9382-a1078536f4d9",
+   "run_id": "e7d68182-bc05-465e-8dbc-29a7648f70e5",
+   "ref": "gazette-880e",
+   "url": "https://egazette.gov.in/WriteReadData/2025/268124.pdf",
+   "title": "G.S.R. 880(E): Companies (Specification of definition details) Amendment Rules, 2025",
+   "publisher": "Gazette of India",
+   "authority": "official",
+   "published_date": "2025-12-01",
+   "retrieved_at": "2026-12-23",
+   "recorded": true,
+   "cited": true
+  },
+  {
+   "id": "d6f4aaa4-1b0f-4dee-ba30-9cbbd40e4ca5",
+   "run_id": "e7d68182-bc05-465e-8dbc-29a7648f70e5",
+   "ref": "pib-smallco",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2204766&reg=3&lang=1",
+   "title": "MCA taking timely steps to ease compliance burden on corporates",
+   "publisher": "Press Information Bureau",
+   "authority": "official",
+   "published_date": null,
+   "retrieved_at": "2026-12-23",
+   "recorded": true,
+   "cited": true
+  },
+  {
+   "id": "c56d095b-1cf5-47a3-a3b5-c2a989a29e83",
+   "run_id": "e7d68182-bc05-465e-8dbc-29a7648f70e5",
+   "ref": "pib-osh",
+   "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251122702801.pdf",
+   "title": "Occupational Safety, Health and Working Conditions Code: explainer",
+   "publisher": "Press Information Bureau",
+   "authority": "official",
+   "published_date": "2025-11-22",
+   "retrieved_at": "2026-12-23",
+   "recorded": true,
+   "cited": true
+  },
+  {
+   "id": "bbb4e7cc-6166-4c3c-a46c-742f391494a9",
+   "run_id": "e7d68182-bc05-465e-8dbc-29a7648f70e5",
+   "ref": "ncte-posh",
+   "url": "https://ncte.gov.in/Website/PDF/A2013-14.pdf",
+   "title": "Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013",
+   "publisher": "National Council for Teacher Education (hosted copy of the Act)",
+   "authority": "official",
+   "published_date": null,
+   "retrieved_at": "2026-12-23",
+   "recorded": true,
+   "cited": true
+  },
+  {
+   "id": "6da071fa-42df-4ed7-970d-5e8308ca164a",
+   "run_id": "e7d68182-bc05-465e-8dbc-29a7648f70e5",
+   "ref": "caro-calc",
+   "url": "https://calcguru.in/?p=5884",
+   "title": "CARO 2020 applicability",
+   "publisher": "CalcGuru",
+   "authority": "secondary",
+   "published_date": null,
+   "retrieved_at": "2026-12-23",
+   "recorded": true,
+   "cited": true
+  },
+  {
+   "id": "a805eac1-a05b-434a-a6fb-e6650e76b7be",
+   "run_id": "e7d68182-bc05-465e-8dbc-29a7648f70e5",
+   "ref": "casemine-dir",
+   "url": "https://www.casemine.com/act/in/5f5f11a09fca195c05cce4e9",
+   "title": "Companies (Appointment and Qualification of Directors) Rules, 2014",
+   "publisher": "Casemine",
+   "authority": "secondary",
+   "published_date": null,
+   "retrieved_at": "2026-12-23",
+   "recorded": true,
+   "cited": true
+  },
+  {
+   "id": "b7a0db7b-8f71-4d53-a4ed-c860545b355a",
+   "run_id": "e7d68182-bc05-465e-8dbc-29a7648f70e5",
+   "ref": "scc-posh",
+   "url": "https://www.scconline.com/blog/post/2025/07/01/companies-to-report-data-on-sexual-harassment-complaints-mca-companies-accounts-second-amendment-rules/",
+   "title": "Companies to report data on sexual harassment complaints",
+   "publisher": "SCC Online",
+   "authority": "secondary",
+   "published_date": "2025-07-01",
+   "retrieved_at": "2026-12-23",
+   "recorded": true,
+   "cited": true
+  },
+  {
+   "id": "00aa69aa-6152-42ba-99c7-a8508b8e9074",
+   "run_id": "e7d68182-bc05-465e-8dbc-29a7648f70e5",
+   "ref": "icsi-2016",
+   "url": "https://icsi.edu/media/portals/86/Geeta_Saar_65__Compliance_based_upon_pecuniary_limits.pdf",
+   "title": "Compliance based upon pecuniary limits (Geeta Saar 65)",
+   "publisher": "Institute of Company Secretaries of India",
+   "authority": "secondary",
+   "published_date": "2016-09-30",
+   "retrieved_at": "2026-12-23",
+   "recorded": true,
+   "cited": true
+  },
+  {
+   "id": "c8576d48-146f-40ab-b73d-3787b12d010d",
+   "run_id": "e7d68182-bc05-465e-8dbc-29a7648f70e5",
+   "ref": "mondaq-9b",
+   "url": "https://www.mondaq.com/india/securities/1826004/dematerialisation-of-private-company-shares-under-rule-9b-is-your-company-truly-compliant",
+   "title": "Dematerialisation of private company shares under Rule 9B: is your company truly compliant",
+   "publisher": "Mondaq (law firm article)",
+   "authority": "secondary",
+   "published_date": null,
+   "retrieved_at": "2026-12-23",
+   "recorded": true,
+   "cited": true
+  },
+  {
+   "id": "ea067656-1eea-42cd-b4e7-cdf7c6efc38b",
+   "run_id": "e7d68182-bc05-465e-8dbc-29a7648f70e5",
+   "ref": "roedl-9b",
+   "url": "https://www.roedl.com/wp-content/uploads/2026/03/Roedl-India-Dematerialisation-Securities.pdf",
+   "title": "India: Dematerialisation of securities",
+   "publisher": "Roedl & Partner",
+   "authority": "secondary",
+   "published_date": "2026-03-01",
+   "retrieved_at": "2026-12-23",
+   "recorded": true,
+   "cited": true
+  },
+  {
+   "id": "7f7b2456-2b6c-4554-88e8-bd6a836d5918",
+   "run_id": "e7d68182-bc05-465e-8dbc-29a7648f70e5",
+   "ref": "jsa-smallco",
+   "url": "https://www.jsalaw.com/wp-content/uploads/2026/01/JSA-Prism-Corporate-January-2026-Small-CompanyJan-2.pdf",
+   "title": "JSA Prism, Corporate, January 2026: Small company",
+   "publisher": "JSA Advocates & Solicitors",
+   "authority": "secondary",
+   "published_date": "2026-01-02",
+   "retrieved_at": "2026-12-23",
+   "recorded": true,
+   "cited": true
+  },
+  {
+   "id": "c9c2e5af-6158-417a-8012-114177fea62b",
+   "run_id": "e7d68182-bc05-465e-8dbc-29a7648f70e5",
+   "ref": "jsa-posh",
+   "url": "https://www.jsalaw.com/wp-content/uploads/2025/06/JSA-Prism-June-2025-POSH-Compliance-.Final_.pdf",
+   "title": "JSA Prism, June 2025: POSH compliance",
+   "publisher": "JSA Advocates & Solicitors",
+   "authority": "secondary",
+   "published_date": "2025-06-30",
+   "retrieved_at": "2026-12-23",
+   "recorded": true,
+   "cited": true
+  },
+  {
+   "id": "5939d085-4b1c-4ca3-9dab-51b04b0219f5",
+   "run_id": "e7d68182-bc05-465e-8dbc-29a7648f70e5",
+   "ref": "corplaw-csr",
+   "url": "https://www.corplawupdates.in/updates/mca-csr-rules-draft-amendments-2026-schedule-vii",
+   "title": "MCA CSR Rules draft amendments 2026",
+   "publisher": "Corp Law Updates",
+   "authority": "secondary",
+   "published_date": "2026-11-19",
+   "retrieved_at": "2026-12-23",
+   "recorded": true,
+   "cited": true
+  },
+  {
+   "id": "758fa614-5a97-4796-812d-038a7745ba89",
+   "run_id": "e7d68182-bc05-465e-8dbc-29a7648f70e5",
+   "ref": "taxguru-msme",
+   "url": "https://taxguru.in/company-law/msme-form-1-due-31-october-2026-report-overdue-supplier-payments.html",
+   "title": "MSME Form 1 due 31 October 2026: report overdue supplier payments",
+   "publisher": "TaxGuru",
+   "authority": "secondary",
+   "published_date": "2026-10-01",
+   "retrieved_at": "2026-12-23",
+   "recorded": true,
+   "cited": true
+  },
+  {
+   "id": "66978f3f-2a63-4b6f-8e9d-c1e29f142603",
+   "run_id": "e7d68182-bc05-465e-8dbc-29a7648f70e5",
+   "ref": "azb-8a",
+   "url": "https://www.azbpartners.com/bank/notification-on-appointment-of-whole-time-company-secretary-and-secretarial-audit/",
+   "title": "Notification on appointment of whole-time company secretary and secretarial audit",
+   "publisher": "AZB & Partners",
+   "authority": "secondary",
+   "published_date": "2020-03-30",
+   "retrieved_at": "2026-12-23",
+   "recorded": true,
+   "cited": true
+  },
+  {
+   "id": "cb0c6f1a-4e1c-4cc9-b597-275bb3bc01a7",
+   "run_id": "e7d68182-bc05-465e-8dbc-29a7648f70e5",
+   "ref": "scc-8a",
+   "url": "https://www.scconline.com/blog/post/2020/01/06/private-companies-with-paid-up-share-capital-of-rs-8-crores-or-more-to-mandatorily-have-a-whole-time-company-secretary",
+   "title": "Private companies with paid-up share capital of Rs 10 crores or more to have a whole-time company secretary",
+   "publisher": "SCC Online",
+   "authority": "secondary",
+   "published_date": "2020-01-06",
+   "retrieved_at": "2026-12-23",
+   "recorded": true,
+   "cited": true
+  },
+  {
+   "id": "8e0a0b59-a0b4-4bfd-9b7d-9698ac654142",
+   "run_id": "e7d68182-bc05-465e-8dbc-29a7648f70e5",
+   "ref": "ca2013-148",
+   "url": "https://ca2013.com/rule-4-companies-cost-records-and-audit-rules-2014/",
+   "title": "Rule 4: Applicability for cost audit",
+   "publisher": "ca2013.com",
+   "authority": "secondary",
+   "published_date": "2026-08-25",
+   "retrieved_at": "2026-12-23",
+   "recorded": true,
+   "cited": true
+  },
+  {
+   "id": "6d117184-bca4-4ce4-922e-2611b82b664b",
+   "run_id": "e7d68182-bc05-465e-8dbc-29a7648f70e5",
+   "ref": "ca2013-177",
+   "url": "https://ca2013.com/rule-7-companies-meetings-of-board-and-its-powers-rules2014/",
+   "title": "Rule 7: Establishment of vigil mechanism",
+   "publisher": "ca2013.com",
+   "authority": "secondary",
+   "published_date": null,
+   "retrieved_at": "2026-12-23",
+   "recorded": true,
+   "cited": true
+  },
+  {
+   "id": "b937f476-ee64-430c-be98-5249c4016711",
+   "run_id": "e7d68182-bc05-465e-8dbc-29a7648f70e5",
+   "ref": "ca2013-135",
+   "url": "https://ca2013.com/135-corporate-social-responsibility/",
+   "title": "Section 135: Corporate Social Responsibility",
+   "publisher": "ca2013.com",
+   "authority": "secondary",
+   "published_date": null,
+   "retrieved_at": "2026-12-23",
+   "recorded": true,
+   "cited": true
+  },
+  {
+   "id": "5706861c-634c-4763-a11f-4be2603a28dc",
+   "run_id": "e7d68182-bc05-465e-8dbc-29a7648f70e5",
+   "ref": "ca2013-137",
+   "url": "https://ca2013.com/137-copy-of-financial-statement-to-be-filed-with-registrar/",
+   "title": "Section 137: Copy of financial statement to be filed with Registrar",
+   "publisher": "ca2013.com",
+   "authority": "secondary",
+   "published_date": null,
+   "retrieved_at": "2026-12-23",
+   "recorded": true,
+   "cited": true
+  },
+  {
+   "id": "ca2a0aa7-cbed-4098-8912-73c5eec5dbea",
+   "run_id": "e7d68182-bc05-465e-8dbc-29a7648f70e5",
+   "ref": "ca2013-138",
+   "url": "https://ca2013.com/138-internal-audit/",
+   "title": "Section 138: Internal audit",
+   "publisher": "ca2013.com",
+   "authority": "secondary",
+   "published_date": "2026-12-10",
+   "retrieved_at": "2026-12-23",
+   "recorded": true,
+   "cited": true
+  },
+  {
+   "id": "c87ecdf4-9c1c-4dfd-a124-1076950caa34",
+   "run_id": "e7d68182-bc05-465e-8dbc-29a7648f70e5",
+   "ref": "ca2013-139",
+   "url": "https://ca2013.com/appointment-of-auditors/",
+   "title": "Section 139: Appointment of auditors",
+   "publisher": "ca2013.com",
+   "authority": "secondary",
+   "published_date": null,
+   "retrieved_at": "2026-12-23",
+   "recorded": true,
+   "cited": true
+  },
+  {
+   "id": "dc964720-8a8d-4bc6-953e-a75a6bf5456f",
+   "run_id": "e7d68182-bc05-465e-8dbc-29a7648f70e5",
+   "ref": "ca2013-173",
+   "url": "https://ca2013.com/173-meetings-of-board/",
+   "title": "Section 173: Meetings of Board",
+   "publisher": "ca2013.com",
+   "authority": "secondary",
+   "published_date": null,
+   "retrieved_at": "2026-12-23",
+   "recorded": true,
+   "cited": true
+  },
+  {
+   "id": "43bd174e-f091-43c7-9737-98bc83e9f1af",
+   "run_id": "e7d68182-bc05-465e-8dbc-29a7648f70e5",
+   "ref": "ca2013-271",
+   "url": "https://ca2013.com/?p=5431",
+   "title": "Section 2(71): Public company",
+   "publisher": "ca2013.com",
+   "authority": "secondary",
+   "published_date": null,
+   "retrieved_at": "2026-12-23",
+   "recorded": true,
+   "cited": true
+  },
+  {
+   "id": "289634d1-3fe5-45f3-bee0-2ed312c70aa7",
+   "run_id": "e7d68182-bc05-465e-8dbc-29a7648f70e5",
+   "ref": "ca2013-204",
+   "url": "https://ca2013.com/204-secretarial-audit-for-bigger-companies",
+   "title": "Section 204: Secretarial audit for bigger companies",
+   "publisher": "ca2013.com",
+   "authority": "secondary",
+   "published_date": "2026-08-14",
+   "retrieved_at": "2026-12-23",
+   "recorded": true,
+   "cited": true
+  },
+  {
+   "id": "40f9d789-5e81-4abe-928b-c82effacbde7",
+   "run_id": "e7d68182-bc05-465e-8dbc-29a7648f70e5",
+   "ref": "ca2013-92",
+   "url": "https://ca2013.com/annual-return/",
+   "title": "Section 92: Annual return",
+   "publisher": "ca2013.com",
+   "authority": "secondary",
+   "published_date": null,
+   "retrieved_at": "2026-12-23",
+   "recorded": true,
+   "cited": true
+  },
+  {
+   "id": "bc5cd8bf-6ee2-490a-aba2-60ebefe8eb3e",
+   "run_id": "e7d68182-bc05-465e-8dbc-29a7648f70e5",
+   "ref": "ca2013-96",
+   "url": "https://ca2013.com/annual-general-meeting/",
+   "title": "Section 96: Annual general meeting",
+   "publisher": "ca2013.com",
+   "authority": "secondary",
+   "published_date": null,
+   "retrieved_at": "2026-12-23",
+   "recorded": true,
+   "cited": true
+  },
+  {
+   "id": "a2ceb768-b986-44d0-b261-3aed4ac95b96",
+   "run_id": "e7d68182-bc05-465e-8dbc-29a7648f70e5",
+   "ref": "prs-bill2026",
+   "url": "https://prsindia.org/billtrack/the-corporate-laws-amendment-bill-2026",
+   "title": "The Corporate Laws (Amendment) Bill, 2026",
+   "publisher": "PRS Legislative Research",
+   "authority": "secondary",
+   "published_date": "2026-03-23",
+   "retrieved_at": "2026-12-23",
+   "recorded": true,
+   "cited": true
+  },
+  {
+   "id": "187f194a-d2a1-42db-ba57-9eb0e1ce7e20",
+   "run_id": "e7d68182-bc05-465e-8dbc-29a7648f70e5",
+   "ref": "prs-ir",
+   "url": "https://prsindia.org/files/bills_acts/bills_parliament/2020/Industrial%20Relations%20Code,%202020.pdf",
+   "title": "The Industrial Relations Code, 2020",
+   "publisher": "PRS Legislative Research",
+   "authority": "secondary",
+   "published_date": null,
+   "retrieved_at": "2026-12-23",
+   "recorded": true,
+   "cited": true
+  },
+  {
+   "id": "3b3b17ce-142c-47bc-8a5e-8ca54cb32d7b",
+   "run_id": "e7d68182-bc05-465e-8dbc-29a7648f70e5",
+   "ref": "prs-osh",
+   "url": "https://prsindia.org/files/bills_acts/bills_parliament/2020/Occupational%20Safety,%20Health%20And%20Working%20Conditions%20Code,%202020.pdf",
+   "title": "The Occupational Safety, Health and Working Conditions Code, 2020",
+   "publisher": "PRS Legislative Research",
+   "authority": "secondary",
+   "published_date": null,
+   "retrieved_at": "2026-12-23",
+   "recorded": true,
+   "cited": true
+  },
+  {
+   "id": "ce4b2385-6c66-4fc1-9c69-4d2d06713b43",
+   "run_id": "e7d68182-bc05-465e-8dbc-29a7648f70e5",
+   "ref": "pib-ss",
+   "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251122702601.pdf",
+   "title": "Code on Social Security, 2020: explainer",
+   "publisher": "Press Information Bureau",
+   "authority": "official",
+   "published_date": "2025-11-22",
+   "retrieved_at": "2026-12-23",
+   "recorded": true,
+   "cited": false
+  },
+  {
+   "id": "73062cf6-f40a-4f4a-98a5-ce242994fb4d",
+   "run_id": "e7d68182-bc05-465e-8dbc-29a7648f70e5",
+   "ref": "itd-149",
+   "url": "https://www.incometaxindia.gov.in/w/section-149-79",
+   "title": "Companies Act, 2013: Section 149, Company to have Board of Directors",
+   "publisher": "Income Tax Department, Government of India",
+   "authority": "official",
+   "published_date": null,
+   "retrieved_at": "2026-12-23",
+   "recorded": true,
+   "cited": false
+  },
+  {
+   "id": "f60343f6-7b32-423b-8c44-00a473e0cd57",
+   "run_id": "e7d68182-bc05-465e-8dbc-29a7648f70e5",
+   "ref": "pib-codes",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2192463",
+   "title": "Government announces implementation of four Labour Codes",
+   "publisher": "Press Information Bureau",
+   "authority": "official",
+   "published_date": "2025-11-21",
+   "retrieved_at": "2026-12-23",
+   "recorded": true,
+   "cited": false
+  }
+ ]
+}

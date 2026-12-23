@@ -1,0 +1,147 @@
+{
+ "id": "bfdd63ad-dc25-4d6a-b3a3-11542d379e56",
+ "company_id": "7edc7c06-85a6-40ef-b1a2-86e41d5432c4",
+ "question": "What does section 999 of the Companies Act require for office drones?",
+ "profile_snapshot": {
+  "name": "Full Details Pvt Ltd",
+  "workers": 120,
+  "industry": "manufacturing",
+  "employees": 150,
+  "is_listed": false,
+  "is_holding": false,
+  "uses_power": true,
+  "deposits_cr": 0,
+  "turnover_cr": 25,
+  "company_type": "private",
+  "net_worth_cr": 12,
+  "borrowings_cr": 8,
+  "is_subsidiary": true,
+  "net_profit_cr": 1.5,
+  "parent_is_public": false,
+  "paid_up_capital_cr": 5,
+  "has_foreign_investment": false,
+  "has_msme_dues_over_45_days": false
+ },
+ "status": "completed",
+ "answer_status": "insufficient_evidence",
+ "mode": "demo",
+ "result": {
+  "mode": "demo",
+  "stats": {
+   "calls": 0,
+   "model": "offline-recorded",
+   "search": "recorded",
+   "cost_usd": null,
+   "proposed": 0,
+   "malformed": 0,
+   "latency_ms": 39,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "dropped_sentences": 0
+  },
+  "trace": [
+   {
+    "ms": 11,
+    "agent": "Query Understanding",
+    "summary": "Unrecognised topic. Planned 1 searches."
+   },
+   {
+    "ms": 3,
+    "agent": "Legal Research",
+    "summary": "Read 0 sources (0 official) and noted 0 possible requirements."
+   },
+   {
+    "ms": 1,
+    "agent": "Source Verification",
+    "summary": "0 passed the quote, section and threshold checks. 0 were rejected."
+   },
+   {
+    "ms": 21,
+    "agent": "Legal Research",
+    "summary": "Read 4 sources (2 official) and noted 0 possible requirements."
+   },
+   {
+    "ms": 1,
+    "agent": "Source Verification",
+    "summary": "0 passed the quote, section and threshold checks. 0 were rejected."
+   },
+   {
+    "ms": 0,
+    "agent": "Summary Generation",
+    "summary": "Wrote 1 summary lines."
+   }
+  ],
+  "run_id": "2ed6d51f-9bf9-4589-bc50-15bd2c87b82e",
+  "summary": [
+   {
+    "kind": "system",
+    "text": "There is not enough evidence to answer this. No source text was found that supports a reliable answer.",
+    "requirement_ids": []
+   }
+  ],
+  "question": "What does section 999 of the Companies Act require for office drones?",
+  "answered_on": "2026-12-23",
+  "assumptions": [],
+  "answer_status": "insufficient_evidence",
+  "rejected_claims": [],
+  "uncertainty_notes": [],
+  "missing_information": []
+ },
+ "error": null,
+ "created_at": "2026-12-23T06:18:43.571Z",
+ "requirements": [],
+ "sources": [
+  {
+   "id": "2090b159-6c39-4340-9de7-ba47e5893b8a",
+   "run_id": "bfdd63ad-dc25-4d6a-b3a3-11542d379e56",
+   "ref": "labour-handbook",
+   "url": "https://www.labour.gov.in/static/uploads/2026/02/83978455025732b99b0165def80ab171.pdf",
+   "title": "Compliance Handbook for Employers Under the Four Labour Codes (Central)",
+   "publisher": "Ministry of Labour & Employment",
+   "authority": "official",
+   "published_date": "2026-02-01",
+   "retrieved_at": "2026-12-23",
+   "recorded": true,
+   "cited": false
+  },
+  {
+   "id": "1838a5a3-91dc-4502-8840-3a58382d1363",
+   "run_id": "bfdd63ad-dc25-4d6a-b3a3-11542d379e56",
+   "ref": "pib-osh",
+   "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251122702801.pdf",
+   "title": "Occupational Safety, Health and Working Conditions Code: explainer",
+   "publisher": "Press Information Bureau",
+   "authority": "official",
+   "published_date": "2025-11-22",
+   "retrieved_at": "2026-12-23",
+   "recorded": true,
+   "cited": false
+  },
+  {
+   "id": "68ee1776-936b-4fa2-90a1-6692695cb0a9",
+   "run_id": "bfdd63ad-dc25-4d6a-b3a3-11542d379e56",
+   "ref": "jsa-smallco",
+   "url": "https://www.jsalaw.com/wp-content/uploads/2026/01/JSA-Prism-Corporate-January-2026-Small-CompanyJan-2.pdf",
+   "title": "JSA Prism, Corporate, January 2026: Small company",
+   "publisher": "JSA Advocates & Solicitors",
+   "authority": "secondary",
+   "published_date": "2026-01-02",
+   "retrieved_at": "2026-12-23",
+   "recorded": true,
+   "cited": false
+  },
+  {
+   "id": "6f742c04-f06e-484e-9dec-3d36c1de8a93",
+   "run_id": "bfdd63ad-dc25-4d6a-b3a3-11542d379e56",
+   "ref": "hrcalcy-rules",
+   "url": "https://www.hrcalcy.in/2026/10/labour-code-central-rules-2026.html",
+   "title": "Labour Code Central Rules 2026",
+   "publisher": "HR Calcy",
+   "authority": "secondary",
+   "published_date": "2026-10-01",
+   "retrieved_at": "2026-12-23",
+   "recorded": true,
+   "cited": false
+  }
+ ]
+}

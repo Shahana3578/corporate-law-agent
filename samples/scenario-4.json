@@ -1,0 +1,381 @@
+{
+ "id": "26bfcaa6-2e5d-4309-9784-7b064e997b24",
+ "company_id": "c606eedf-79fd-4c21-9043-682ff8aa7fd5",
+ "question": "Does CSR apply to us?",
+ "profile_snapshot": {
+  "name": "New Startup Pvt Ltd",
+  "workers": null,
+  "industry": null,
+  "employees": null,
+  "is_listed": null,
+  "is_holding": null,
+  "uses_power": null,
+  "deposits_cr": null,
+  "turnover_cr": null,
+  "company_type": "private",
+  "net_worth_cr": null,
+  "borrowings_cr": null,
+  "is_subsidiary": null,
+  "net_profit_cr": null,
+  "parent_is_public": null,
+  "paid_up_capital_cr": null,
+  "has_foreign_investment": null,
+  "has_msme_dues_over_45_days": null
+ },
+ "status": "completed",
+ "answer_status": "insufficient_information",
+ "mode": "demo",
+ "result": {
+  "mode": "demo",
+  "stats": {
+   "calls": 0,
+   "model": "offline-recorded",
+   "search": "recorded",
+   "cost_usd": null,
+   "proposed": 4,
+   "malformed": 0,
+   "latency_ms": 43,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "dropped_sentences": 0
+  },
+  "trace": [
+   {
+    "ms": 11,
+    "agent": "Query Understanding",
+    "summary": "Find which requirements apply. Planned 1 searches."
+   },
+   {
+    "ms": 28,
+    "agent": "Legal Research",
+    "summary": "Read 5 sources (2 official) and noted 4 possible requirements."
+   },
+   {
+    "ms": 1,
+    "agent": "Source Verification",
+    "summary": "4 passed the quote, section and threshold checks. 0 were rejected."
+   },
+   {
+    "ms": 1,
+    "agent": "Applicability Analysis",
+    "summary": "0 applicable, 1 conditional, 0 not established."
+   },
+   {
+    "ms": 0,
+    "agent": "Summary Generation",
+    "summary": "Wrote 2 summary lines."
+   }
+  ],
+  "run_id": "2bde97ea-3bf3-443c-8fab-7546f274f534",
+  "summary": [
+   {
+    "kind": "statutory",
+    "text": "Corporate Social Responsibility: conditional. This cannot be settled without: net worth, turnover, net profit.",
+    "requirement_ids": [
+     "R1"
+    ]
+   },
+   {
+    "kind": "statutory",
+    "text": "Watch these proposals, which are not law yet: Proposed: higher CSR profit trigger, Draft: CSR Rules and Schedule VII changes.",
+    "requirement_ids": [
+     "R2",
+     "R3"
+    ]
+   }
+  ],
+  "question": "Does CSR apply to us?",
+  "answered_on": "2026-12-23",
+  "assumptions": [
+   "Assumed not listed, because this is a private or one person company."
+  ],
+  "answer_status": "insufficient_information",
+  "rejected_claims": [],
+  "uncertainty_notes": [],
+  "missing_information": [
+   {
+    "field": "net_worth_cr",
+    "label": "Net worth",
+    "affects": [
+     "Corporate Social Responsibility"
+    ]
+   },
+   {
+    "field": "turnover_cr",
+    "label": "Turnover",
+    "affects": [
+     "Corporate Social Responsibility"
+    ]
+   },
+   {
+    "field": "net_profit_cr",
+    "label": "Net profit",
+    "affects": [
+     "Corporate Social Responsibility"
+    ]
+   }
+  ]
+ },
+ "error": null,
+ "created_at": "2026-12-23T06:18:43.508Z",
+ "requirements": [
+  {
+   "id": "R1",
+   "act": "Companies Act, 2013",
+   "rule": null,
+   "title": "Corporate Social Responsibility",
+   "reason": "This cannot be settled without: net worth, turnover, net profit.",
+   "status": "Conditional",
+   "missing": [
+    "net_worth_cr",
+    "turnover_cr",
+    "net_profit_cr"
+   ],
+   "section": "135",
+   "category": "company_law",
+   "conflict": null,
+   "citations": [
+    {
+     "url": "https://www.incometaxindia.gov.in/w/section-135-80",
+     "quote": "net worth of rupees five hundred crore or more",
+     "title": "Companies Act, 2013: Section 135, Corporate Social Responsibility",
+     "authority": "official",
+     "publisher": "Income Tax Department, Government of India",
+     "source_id": "itd-135",
+     "retrieved_at": "2026-12-23"
+    },
+    {
+     "url": "https://www.incometaxindia.gov.in/w/section-135-80",
+     "quote": "turnover of 1,000 crore rupees or more; net profit of 5 crore rupees or more",
+     "title": "Companies Act, 2013: Section 135, Corporate Social Responsibility",
+     "authority": "official",
+     "publisher": "Income Tax Department, Government of India",
+     "source_id": "itd-135",
+     "retrieved_at": "2026-12-23"
+    },
+    {
+     "url": "https://ca2013.com/135-corporate-social-responsibility/",
+     "quote": "Every company having net worth of rupees five hundred crore or more",
+     "title": "Section 135: Corporate Social Responsibility",
+     "authority": "secondary",
+     "publisher": "ca2013.com",
+     "source_id": "ca2013-135",
+     "retrieved_at": "2026-12-23"
+    },
+    {
+     "url": "https://ca2013.com/135-corporate-social-responsibility/",
+     "quote": "turnover of rupees one thousand crore or more, or a net profit of rupees five crore or more",
+     "title": "Section 135: Corporate Social Responsibility",
+     "authority": "secondary",
+     "publisher": "ca2013.com",
+     "source_id": "ca2013-135",
+     "retrieved_at": "2026-12-23"
+    },
+    {
+     "url": "https://ca2013.com/135-corporate-social-responsibility/",
+     "quote": "at least two per cent",
+     "title": "Section 135: Corporate Social Responsibility",
+     "authority": "secondary",
+     "publisher": "ca2013.com",
+     "source_id": "ca2013-135",
+     "retrieved_at": "2026-12-23"
+    }
+   ],
+   "threshold": "Net worth at least Rs 500 crore; or turnover at least Rs 1000 crore; or net profit at least Rs 5 crore",
+   "conditions": [
+    [
+     {
+      "op": ">=",
+      "field": "net_worth_cr",
+      "value": 500
+     }
+    ],
+    [
+     {
+      "op": ">=",
+      "field": "turnover_cr",
+      "value": 1000
+     }
+    ],
+    [
+     {
+      "op": ">=",
+      "field": "net_profit_cr",
+      "value": 5
+     }
+    ]
+   ],
+   "obligation": "Set up a CSR Committee of the Board and spend at least 2% of the average net profit of the last three financial years on CSR.",
+   "reason_code": "missing_information",
+   "effective_date": "2014-04-01",
+   "secondary_only": false,
+   "company_factors": [
+    {
+     "field": "net_worth_cr",
+     "label": "Net worth",
+     "value": "not provided"
+    },
+    {
+     "field": "turnover_cr",
+     "label": "Turnover",
+     "value": "not provided"
+    },
+    {
+     "field": "net_profit_cr",
+     "label": "Net profit",
+     "value": "not provided"
+    }
+   ],
+   "instrument_status": "in_force",
+   "external_condition": null,
+   "interpretation_note": null
+  },
+  {
+   "id": "R2",
+   "act": "Companies Act, 2013",
+   "rule": null,
+   "title": "Proposed: higher CSR profit trigger",
+   "reason": "This is a bill, not law in force.",
+   "status": "Not established",
+   "missing": [],
+   "section": "135",
+   "category": "company_law",
+   "conflict": null,
+   "citations": [
+    {
+     "url": "https://prsindia.org/billtrack/the-corporate-laws-amendment-bill-2026",
+     "quote": "The CSR net profit trigger in section 135 rises from Rs 5 crore to Rs 10 crore",
+     "title": "The Corporate Laws (Amendment) Bill, 2026",
+     "authority": "secondary",
+     "publisher": "PRS Legislative Research",
+     "source_id": "prs-bill2026",
+     "retrieved_at": "2026-12-23"
+    }
+   ],
+   "threshold": "Net profit at least Rs 10 crore",
+   "conditions": [
+    [
+     {
+      "op": ">=",
+      "field": "net_profit_cr",
+      "value": 10
+     }
+    ]
+   ],
+   "obligation": "Proposal only. The net profit trigger for CSR would rise from Rs 5 crore to Rs 10 crore.",
+   "reason_code": "not_in_force",
+   "effective_date": null,
+   "secondary_only": false,
+   "company_factors": [
+    {
+     "field": "net_profit_cr",
+     "label": "Net profit",
+     "value": "not provided"
+    }
+   ],
+   "instrument_status": "bill",
+   "external_condition": null,
+   "interpretation_note": null
+  },
+  {
+   "id": "R3",
+   "act": "Companies Act, 2013",
+   "rule": "Draft CSR Second Amendment Rules, 2026",
+   "title": "Draft: CSR Rules and Schedule VII changes",
+   "reason": "The sources found do not give a test that can be checked against the profile.",
+   "status": "Not established",
+   "missing": [],
+   "section": "135",
+   "category": "company_law",
+   "conflict": null,
+   "citations": [
+    {
+     "url": "https://www.corplawupdates.in/updates/mca-csr-rules-draft-amendments-2026-schedule-vii",
+     "quote": "These are drafts only and take effect only on Gazette publication.",
+     "title": "MCA CSR Rules draft amendments 2026",
+     "authority": "secondary",
+     "publisher": "Corp Law Updates",
+     "source_id": "corplaw-csr",
+     "retrieved_at": "2026-12-23"
+    }
+   ],
+   "threshold": "Not stated in the sources found",
+   "conditions": [],
+   "obligation": "Draft only. MCA has consulted on new CSR Rules and a revised Schedule VII. The section 135 thresholds do not change.",
+   "reason_code": "no_test",
+   "effective_date": null,
+   "secondary_only": false,
+   "company_factors": [],
+   "instrument_status": "draft",
+   "external_condition": null,
+   "interpretation_note": null
+  }
+ ],
+ "sources": [
+  {
+   "id": "15239263-a39d-4945-9844-4188d108a466",
+   "run_id": "26bfcaa6-2e5d-4309-9784-7b064e997b24",
+   "ref": "itd-135",
+   "url": "https://www.incometaxindia.gov.in/w/section-135-80",
+   "title": "Companies Act, 2013: Section 135, Corporate Social Responsibility",
+   "publisher": "Income Tax Department, Government of India",
+   "authority": "official",
+   "published_date": null,
+   "retrieved_at": "2026-12-23",
+   "recorded": true,
+   "cited": true
+  },
+  {
+   "id": "0ab3f48c-25f3-4d55-922f-4ddd541842a5",
+   "run_id": "26bfcaa6-2e5d-4309-9784-7b064e997b24",
+   "ref": "corplaw-csr",
+   "url": "https://www.corplawupdates.in/updates/mca-csr-rules-draft-amendments-2026-schedule-vii",
+   "title": "MCA CSR Rules draft amendments 2026",
+   "publisher": "Corp Law Updates",
+   "authority": "secondary",
+   "published_date": "2026-11-19",
+   "retrieved_at": "2026-12-23",
+   "recorded": true,
+   "cited": true
+  },
+  {
+   "id": "a1fb3bf0-a8cd-434f-bfd4-225912f7af48",
+   "run_id": "26bfcaa6-2e5d-4309-9784-7b064e997b24",
+   "ref": "ca2013-135",
+   "url": "https://ca2013.com/135-corporate-social-responsibility/",
+   "title": "Section 135: Corporate Social Responsibility",
+   "publisher": "ca2013.com",
+   "authority": "secondary",
+   "published_date": null,
+   "retrieved_at": "2026-12-23",
+   "recorded": true,
+   "cited": true
+  },
+  {
+   "id": "4a314a2d-e0cf-4051-95dd-b677bd1da3d4",
+   "run_id": "26bfcaa6-2e5d-4309-9784-7b064e997b24",
+   "ref": "prs-bill2026",
+   "url": "https://prsindia.org/billtrack/the-corporate-laws-amendment-bill-2026",
+   "title": "The Corporate Laws (Amendment) Bill, 2026",
+   "publisher": "PRS Legislative Research",
+   "authority": "secondary",
+   "published_date": "2026-03-23",
+   "retrieved_at": "2026-12-23",
+   "recorded": true,
+   "cited": true
+  },
+  {
+   "id": "4c921a5a-4da1-4ced-8220-4933a0db1866",
+   "run_id": "26bfcaa6-2e5d-4309-9784-7b064e997b24",
+   "ref": "pib-smallco",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2204766&reg=3&lang=1",
+   "title": "MCA taking timely steps to ease compliance burden on corporates",
+   "publisher": "Press Information Bureau",
+   "authority": "official",
+   "published_date": null,
+   "retrieved_at": "2026-12-23",
+   "recorded": true,
+   "cited": false
+  }
+ ]
+}

@@ -1,0 +1,338 @@
+{
+ "note": "Reader notes captured on 2026-12-23 through a web reading tool. They mix short quotations with paraphrase and are NOT the full official text. Used only in offline demo mode and tests.",
+ "sources": [
+  {
+   "id": "gazette-880e",
+   "url": "https://egazette.gov.in/WriteReadData/2025/268124.pdf",
+   "title": "G.S.R. 880(E): Companies (Specification of definition details) Amendment Rules, 2025",
+   "publisher": "Gazette of India",
+   "published_date": "2025-12-01",
+   "recorded_on": "2026-12-23",
+   "text": "G.S.R. 880(E), dated 1 December 2025. Companies (Specification of definition details) Amendment Rules, 2025. These rules \"shall come into force from the date of their publication in the Official Gazette.\" Rule 2 amends clause (t) of rule 2(1) of the Companies (Specification of definition details) Rules, 2014. For a small company, paid-up capital may not exceed ten crore rupees, and turnover may not exceed one hundred crore rupees. These limits apply for the purposes of clause (85) of section 2 of the Companies Act, 2013."
+  },
+  {
+   "id": "pib-smallco",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2204766&reg=3&lang=1",
+   "title": "MCA taking timely steps to ease compliance burden on corporates",
+   "publisher": "Press Information Bureau",
+   "published_date": null,
+   "recorded_on": "2026-12-23",
+   "text": "Ministry of Corporate Affairs. \"With effect from 1st December 2025, the thresholds for small company have been enhanced.\" For section 2(85) of the Companies Act, 2013, the paid-up capital limit rose from up to Rs. 4 crores to up to Rs. 10 crores, and the turnover limit rose from up to Rs. 40 crores to up to Rs. 100 crores."
+  },
+  {
+   "id": "jsa-smallco",
+   "url": "https://www.jsalaw.com/wp-content/uploads/2026/01/JSA-Prism-Corporate-January-2026-Small-CompanyJan-2.pdf",
+   "title": "JSA Prism, Corporate, January 2026: Small company",
+   "publisher": "JSA Advocates & Solicitors",
+   "published_date": "2026-01-02",
+   "recorded_on": "2026-12-23",
+   "text": "Small company under Section 2(85) of the Companies Act, 2013 read with Rule 2(1)(t). Paid-up share capital does not exceed INR 10 crore and turnover does not exceed INR 100 crore. The previous thresholds were INR 4 crore and INR 40 crore. The MCA revised the thresholds on December 1, 2025, through G.S.R. 880(E). A holding company, a subsidiary company, a Section 8 company, or a company governed by a special act \"cannot be considered to be a small company.\" These companies do not get the Rule 9B demat exemption. Rule 9B of the PAS Rules requires private companies other than small companies to issue securities in demat form and to facilitate demat of existing securities. Benefits of small company status include abridged annual returns and lower penalties under Section 446B."
+  },
+  {
+   "id": "mondaq-9b",
+   "url": "https://www.mondaq.com/india/securities/1826004/dematerialisation-of-private-company-shares-under-rule-9b-is-your-company-truly-compliant",
+   "title": "Dematerialisation of private company shares under Rule 9B: is your company truly compliant",
+   "publisher": "Mondaq (law firm article)",
+   "published_date": null,
+   "recorded_on": "2026-12-23",
+   "text": "Rule 9B applies to \"every private company that is not classified as a Small Company,\" based on audited financials for fiscal years ending on or after 31 March 2023. Under Section 2(85) of the Companies Act, 2013, a Small Company has paid-up share capital \"not exceeding ₹4 crore\" and turnover \"not exceeding ₹40 crore.\" Companies must obtain ISINs, facilitate dematerialisation and file PAS-6 every six months. Most eligible private companies had to comply by 30 June 2025. Rule 9B \"itself does not prescribe a separate penalty,\" so Section 450 applies."
+  },
+  {
+   "id": "roedl-9b",
+   "url": "https://www.roedl.com/wp-content/uploads/2026/03/Roedl-India-Dematerialisation-Securities.pdf",
+   "title": "India: Dematerialisation of securities",
+   "publisher": "Roedl & Partner",
+   "published_date": "2026-03-01",
+   "recorded_on": "2026-12-23",
+   "text": "Rule 9B of the Companies (Prospectus and Allotment of Securities) Rules, 2014, read with Section 29 of the Companies Act, 2013: \"every Private Company, other than a small company, issued securities only in dematerialised form.\" \"This due date was subsequently extended to 30th June 2025, vide a notification issued by the MCA on 12th February 2025.\" After the deadline there could be \"no issue / transfer / buyback / any other corporate action through physical share certificates.\""
+  },
+  {
+   "id": "itd-135",
+   "url": "https://www.incometaxindia.gov.in/w/section-135-80",
+   "title": "Companies Act, 2013: Section 135, Corporate Social Responsibility",
+   "publisher": "Income Tax Department, Government of India",
+   "published_date": null,
+   "recorded_on": "2026-12-23",
+   "text": "Section 135 (Corporate Social Responsibility), Chapter IX, Companies Act, 2013. A company must form a CSR Committee if it meets any one of three tests during the immediately preceding financial year: \"net worth of rupees five hundred crore or more\"; turnover of 1,000 crore rupees or more; net profit of 5 crore rupees or more."
+  },
+  {
+   "id": "ca2013-135",
+   "url": "https://ca2013.com/135-corporate-social-responsibility/",
+   "title": "Section 135: Corporate Social Responsibility",
+   "publisher": "ca2013.com",
+   "published_date": null,
+   "recorded_on": "2026-12-23",
+   "text": "Section 135 is effective from 01-04-2014. \"Every company having net worth of rupees five hundred crore or more\", or turnover of rupees one thousand crore or more, or a net profit of rupees five crore or more during the immediately preceding financial year must constitute a CSR Committee of the Board. The Board \"shall ensure that the company spends, in every financial year, at least two per cent\" of average net profits of the three preceding financial years. Under section 135(9), where the amount to be spent does not exceed fifty lakh rupees, the committee's functions \"shall be discharged by the Board of Directors.\" Sub-section (9) has effect from 22.01.2021."
+  },
+  {
+   "id": "prs-bill2026",
+   "url": "https://prsindia.org/billtrack/the-corporate-laws-amendment-bill-2026",
+   "title": "The Corporate Laws (Amendment) Bill, 2026",
+   "publisher": "PRS Legislative Research",
+   "published_date": "2026-03-23",
+   "recorded_on": "2026-12-23",
+   "text": "The Corporate Laws (Amendment) Bill, 2026 was introduced in Lok Sabha on March 23, 2026. The Bill raises the small company upper limits for paid-up share capital from Rs 10 crore to Rs 20 crore, and for turnover from Rs 100 crore to Rs 200 crore (section 2(85)). The CSR net profit trigger in section 135 rises from Rs 5 crore to Rs 10 crore, or another prescribed sum. The winter session 2026 alert lists the Bill for consideration and passing, with status: Joint Parliamentary Committee report presented on August 3, 2026."
+  },
+  {
+   "id": "corplaw-csr",
+   "url": "https://www.corplawupdates.in/updates/mca-csr-rules-draft-amendments-2026-schedule-vii",
+   "title": "MCA CSR Rules draft amendments 2026",
+   "publisher": "Corp Law Updates",
+   "published_date": "2026-11-19",
+   "recorded_on": "2026-12-23",
+   "text": "MCA Public Notice No. 05/05/2026-CSR-MCA dated 11 November 2026 proposes the draft Companies (Corporate Social Responsibility Policy) Second Amendment Rules, 2026 and a draft notification substituting Schedule VII. These are drafts only and take effect only on Gazette publication. The draft does not change the section 135 thresholds of net worth 500 crore, turnover 1,000 crore or net profit 5 crore. Comments were due by 11 December 2026. The Corporate Laws (Amendment) Bill, 2026 has not been enacted."
+  },
+  {
+   "id": "ca2013-138",
+   "url": "https://ca2013.com/138-internal-audit/",
+   "title": "Section 138: Internal audit",
+   "publisher": "ca2013.com",
+   "published_date": "2026-12-10",
+   "recorded_on": "2026-12-23",
+   "text": "Section 138 (Internal audit) with Rule 13 of the Companies (Accounts) Rules, 2014. Prescribed classes of companies \"shall be required to appoint an internal auditor.\" (a) Every listed company. (b) Unlisted public companies, where in the preceding financial year any one applies: paid-up share capital of ₹50 crore or more; turnover of ₹200 crore or more; outstanding bank or public financial institution loans or borrowings above ₹100 crore at any point; outstanding deposits of ₹25 crore or more at any point. (c) Private companies, where in the preceding financial year either applies: turnover of ₹200 crore or more; outstanding bank or public financial institution loans or borrowings above ₹100 crore at any point."
+  },
+  {
+   "id": "ca2013-204",
+   "url": "https://ca2013.com/204-secretarial-audit-for-bigger-companies",
+   "title": "Section 204: Secretarial audit for bigger companies",
+   "publisher": "ca2013.com",
+   "published_date": "2026-08-14",
+   "recorded_on": "2026-12-23",
+   "text": "Section 204(1): every listed company and other prescribed classes \"shall annex with its Board's report made in terms of sub-section (3) of section 134, a secretarial audit report\" given by a company secretary in practice. Rule 9(1) of the Companies (Appointment and Remuneration of Managerial Personnel) Rules, 2014: (a) \"every public company having a paid-up share capital of fifty crore rupees or more\"; (b) \"every public company having a turnover of two hundred fifty crore rupees or more.\"; (c) \"every company having outstanding loans or borrowings from banks or public financial institutions\" of one hundred crore rupees or more. The figures are measured on the last date of the latest audited financial statement. Rule 9 was amended with effect from 01.04.2020."
+  },
+  {
+   "id": "scc-8a",
+   "url": "https://www.scconline.com/blog/post/2020/01/06/private-companies-with-paid-up-share-capital-of-rs-8-crores-or-more-to-mandatorily-have-a-whole-time-company-secretary",
+   "title": "Private companies with paid-up share capital of Rs 10 crores or more to have a whole-time company secretary",
+   "publisher": "SCC Online",
+   "published_date": "2020-01-06",
+   "recorded_on": "2026-12-23",
+   "text": "Rule 8A, under Section 203 of the Companies Act, 2013, substituted by notification dated 03-01-2020: every private company with \"a paid-up share capital of ten crore rupees or more\" must have a whole-time company secretary."
+  },
+  {
+   "id": "azb-8a",
+   "url": "https://www.azbpartners.com/bank/notification-on-appointment-of-whole-time-company-secretary-and-secretarial-audit/",
+   "title": "Notification on appointment of whole-time company secretary and secretarial audit",
+   "publisher": "AZB & Partners",
+   "published_date": "2020-03-30",
+   "recorded_on": "2026-12-23",
+   "text": "Companies (Appointment and Remuneration of Managerial Personnel) Rules, 2014, Rule 8A, under Section 203 of the Companies Act, 2013. The paid-up share capital threshold for mandatory appointment of a whole-time company secretary by private companies \"has been increased from Rs 5 crore to Rs 10 crore.\" The amendments are \"effective on and from April 1, 2020\"."
+  },
+  {
+   "id": "icsi-2016",
+   "url": "https://icsi.edu/media/portals/86/Geeta_Saar_65__Compliance_based_upon_pecuniary_limits.pdf",
+   "title": "Compliance based upon pecuniary limits (Geeta Saar 65)",
+   "publisher": "Institute of Company Secretaries of India",
+   "published_date": "2016-09-30",
+   "recorded_on": "2026-12-23",
+   "text": "Content current to 30 September 2016. Company Secretary, Section 203 and Rule 8A: all listed companies, and any other company with paid-up share capital of Rs. 5 crore or more. Vigil mechanism, Section 177: listed companies, companies accepting public deposits, and companies with bank or public financial institution borrowings over Rs. 50 crore. Audit committee: public companies with paid-up capital of Rs. 10 crore or more, turnover of Rs. 100 crore or more, or loans, debentures and deposits over Rs. 50 crore."
+  },
+  {
+   "id": "casemine-dir",
+   "url": "https://www.casemine.com/act/in/5f5f11a09fca195c05cce4e9",
+   "title": "Companies (Appointment and Qualification of Directors) Rules, 2014",
+   "publisher": "Casemine",
+   "published_date": null,
+   "recorded_on": "2026-12-23",
+   "text": "Companies (Appointment and Qualification of Directors) Rules, 2014. Rule 3, under section 149(1), woman director: every listed company, and every other public company with \"paid-up share capital of one hundred crore rupees or more\" or a turnover of three hundred crore rupees or more. Rule 4, under section 149(4), independent directors: public companies must have at least two independent directors if they have \"paid-up share capital of ten crore rupees or more\", or \"turnover of one hundred crore rupees or more\", or outstanding loans, debentures and deposits \"exceeding fifty crore rupees\". Joint ventures, wholly owned subsidiaries and dormant companies are excluded."
+  },
+  {
+   "id": "itd-149",
+   "url": "https://www.incometaxindia.gov.in/w/section-149-79",
+   "title": "Companies Act, 2013: Section 149, Company to have Board of Directors",
+   "publisher": "Income Tax Department, Government of India",
+   "published_date": null,
+   "recorded_on": "2026-12-23",
+   "text": "Section 149, Chapter XI, Companies Act, 2013. Section 149(1): \"such class or classes of companies as may be prescribed, shall have at least one woman director.\" Section 149(4): \"every listed public company shall have at least one-third of the total number of directors as independent directors.\""
+  },
+  {
+   "id": "ca2013-139",
+   "url": "https://ca2013.com/appointment-of-auditors/",
+   "title": "Section 139: Appointment of auditors",
+   "publisher": "ca2013.com",
+   "published_date": null,
+   "recorded_on": "2026-12-23",
+   "text": "Section 139(1): every company must appoint an auditor at its first annual general meeting, who holds office until the sixth AGM. Section 139(2) auditor rotation: an individual may serve one term of five consecutive years and an audit firm two terms of five consecutive years. Rule 5 of the Companies (Audit and Auditors) Rules, 2014 applies rotation to unlisted public companies with paid-up share capital of ₹10 crore or more; private limited companies with paid-up share capital of ₹50 crore or more; and companies below those levels with public borrowings from financial institutions, banks or public deposits of ₹50 crore or more. One-person companies and small companies are excluded."
+  },
+  {
+   "id": "ca2013-173",
+   "url": "https://ca2013.com/173-meetings-of-board/",
+   "title": "Section 173: Meetings of Board",
+   "publisher": "ca2013.com",
+   "published_date": null,
+   "recorded_on": "2026-12-23",
+   "text": "Section 173(1): the Board must meet at least four times a year, and \"not more than one hundred and twenty days shall intervene between two consecutive meetings of the Board.\" Section 173(5): One Person Companies, small companies, dormant companies and start-up private companies are deemed compliant if \"at least one meeting of the Board of Directors has been conducted in each half of a calendar year\" and the gap between the two meetings is \"not less than ninety days.\""
+  },
+  {
+   "id": "ca2013-96",
+   "url": "https://ca2013.com/annual-general-meeting/",
+   "title": "Section 96: Annual general meeting",
+   "publisher": "ca2013.com",
+   "published_date": null,
+   "recorded_on": "2026-12-23",
+   "text": "Section 96(1): the duty to hold an annual general meeting applies to every company \"other than a One Person Company\". \"not more than fifteen months shall elapse between the date of one annual general meeting of a company and that of the next.\" The meeting must be held \"within a period of six months\" from the close of the financial year; the first AGM has a nine-month window."
+  },
+  {
+   "id": "ca2013-92",
+   "url": "https://ca2013.com/annual-return/",
+   "title": "Section 92: Annual return",
+   "publisher": "ca2013.com",
+   "published_date": null,
+   "recorded_on": "2026-12-23",
+   "text": "Section 92(4): every company must file \"a copy of the annual return, within sixty days from the date on which the annual general meeting is held.\" If no AGM is held, the period runs from the date the AGM should have been held."
+  },
+  {
+   "id": "ca2013-137",
+   "url": "https://ca2013.com/137-copy-of-financial-statement-to-be-filed-with-registrar/",
+   "title": "Section 137: Copy of financial statement to be filed with Registrar",
+   "publisher": "ca2013.com",
+   "published_date": null,
+   "recorded_on": "2026-12-23",
+   "text": "Section 137(1): the financial statements duly adopted at the annual general meeting must be filed with the Registrar \"within thirty days\" of the date of the annual general meeting. Rule 12(1) of the Companies (Accounts) Rules, 2014: \"Every company shall file the financial statement\" with the Registrar in the prescribed form."
+  },
+  {
+   "id": "ca2013-177",
+   "url": "https://ca2013.com/rule-7-companies-meetings-of-board-and-its-powers-rules2014/",
+   "title": "Rule 7: Establishment of vigil mechanism",
+   "publisher": "ca2013.com",
+   "published_date": null,
+   "recorded_on": "2026-12-23",
+   "text": "Rule 7(1) of the Companies (Meetings of Board and its Powers) Rules, 2014, under section 177(9). Every listed company must establish a vigil mechanism for directors and employees to report genuine concerns. So must \"the Companies which accept deposits from the public;\" and \"the Companies which have borrowed money from banks and public financial institutions in excess of fifty crore rupees.\""
+  },
+  {
+   "id": "ca2013-148",
+   "url": "https://ca2013.com/rule-4-companies-cost-records-and-audit-rules-2014/",
+   "title": "Rule 4: Applicability for cost audit",
+   "publisher": "ca2013.com",
+   "published_date": "2026-08-25",
+   "recorded_on": "2026-12-23",
+   "text": "Rule 4 of the Companies (Cost Records and Audit) Rules, 2014, under section 148. \"Every company specified in item (B) of rule 3 shall get its cost records audited in accordance with these rules\" if the overall annual turnover is \"rupees one hundred crore or more\" and \"the aggregate turnover of the individual product or products or service or services\" is \"rupees thirty five crore or more\". For item (A) regulated sectors the levels are \"rupees fifty crore or more\" and \"rupees twenty five crore or more.\""
+  },
+  {
+   "id": "ca2013-271",
+   "url": "https://ca2013.com/?p=5431",
+   "title": "Section 2(71): Public company",
+   "publisher": "ca2013.com",
+   "published_date": null,
+   "recorded_on": "2026-12-23",
+   "text": "Section 2(71), definition of public company. \"Provided that a company which is a subsidiary of a company, not being a private company, shall be deemed to be public\" company for the purposes of the Act, even where the subsidiary continues to be a private company in its articles."
+  },
+  {
+   "id": "caro-calc",
+   "url": "https://calcguru.in/?p=5884",
+   "title": "CARO 2020 applicability",
+   "publisher": "CalcGuru",
+   "published_date": null,
+   "recorded_on": "2026-12-23",
+   "text": "CARO 2020, issued under section 143(11) of the Companies Act, 2013, paragraph 1(2). Small companies are exempt: \"Paid-up capital up to Rs 10 crore and turnover up to Rs 100 crore (limits from 1 December 2025)\", and \"not a holding or subsidiary company.\" A private company is exempt only if it is not \"a holding or subsidiary of a public company\", has \"paid-up capital plus reserves and surplus not over Rs 1 crore at the balance sheet date,\" \"borrowings from banks and financial institutions not over Rs 1 crore at any time in the year,\" and \"total revenue not over Rs 10 crore.\" Failing any one test means CARO applies in full."
+  },
+  {
+   "id": "taxguru-msme",
+   "url": "https://taxguru.in/company-law/msme-form-1-due-31-october-2026-report-overdue-supplier-payments.html",
+   "title": "MSME Form 1 due 31 October 2026: report overdue supplier payments",
+   "publisher": "TaxGuru",
+   "published_date": "2026-10-01",
+   "recorded_on": "2026-12-23",
+   "text": "Form MSME-1 under section 405 of the Companies Act, 2013. Specified companies that have payments pending to a micro or small enterprise supplier for more than 45 days from acceptance or deemed acceptance must file a half-yearly return. The 15 July 2024 amendment (S.O. 2751(E)) added the 45-day filing trigger. The return for April to September 2026 is due on 31 October 2026."
+  },
+  {
+   "id": "pib-codes",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2192463",
+   "title": "Government announces implementation of four Labour Codes",
+   "publisher": "Press Information Bureau",
+   "published_date": "2025-11-21",
+   "recorded_on": "2026-12-23",
+   "text": "Ministry of Labour & Employment, posted 21 November 2025. The four Labour Codes (Code on Wages, 2019; Industrial Relations Code, 2020; Code on Social Security, 2020; Occupational Safety, Health and Working Conditions Code, 2020) \"are being made effective from 21st November 2025\". \"Mandatory safety committees in establishments with 500+ workers\" is listed among the further reforms."
+  },
+  {
+   "id": "pib-osh",
+   "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251122702801.pdf",
+   "title": "Occupational Safety, Health and Working Conditions Code: explainer",
+   "publisher": "Press Information Bureau",
+   "published_date": "2025-11-22",
+   "recorded_on": "2026-12-23",
+   "text": "Occupational Safety, Health and Working Conditions Code, 2020, effective from 21 November 2025. \"The threshold to obtain license for factory has been increased from 10 to 20 with power and 20 to 40 without power.\" \"Uniform threshold of 10 employees; one registration for an establishment has been envisaged in place of 6 registrations\" (section 3). Safety committee, section 22: \"Every factory employing 500 or more workers, employer employing 250 or more BOCW\". \"Threshold for applicability of the provisions relating to contract labour has been increased from 20 to 50 workers\". \"Every employee will be eligible for free annual health check-ups.\" \"Every employee will be given appointment letters in the prescribed format\" (section 6)."
+  },
+  {
+   "id": "labour-handbook",
+   "url": "https://www.labour.gov.in/static/uploads/2026/02/83978455025732b99b0165def80ab171.pdf",
+   "title": "Compliance Handbook for Employers Under the Four Labour Codes (Central)",
+   "publisher": "Ministry of Labour & Employment",
+   "published_date": "2026-02-01",
+   "recorded_on": "2026-12-23",
+   "text": "Compliance Handbook for Employers Under the Four Labour Codes (Central). Standing Orders: 300 or more workers (Industrial Relations Code, 2020, Sections 28-30). Works Committee: 100 or more workers, current or in the preceding 12 months (Industrial Relations Code, Section 3). Grievance Redressal Committee: 20 or more workers (Industrial Relations Code, Section 4). Safety Committee: every establishment, no numeric threshold given (OSH Code, Section 22). Canteen: 100 or more workers (OSH Code, Section 24). EPF: 20 or more employees (Code on Social Security, 2020, First Schedule, Chapter III, Section 15). ESI: 10 or more persons, any number for hazardous activities (Code on Social Security, First Schedule, Chapter IV). Gratuity: 10 or more employees in shops and establishments (Code on Social Security, First Schedule, Chapter V, Section 53)."
+  },
+  {
+   "id": "prs-ir",
+   "url": "https://prsindia.org/files/bills_acts/bills_parliament/2020/Industrial%20Relations%20Code,%202020.pdf",
+   "title": "The Industrial Relations Code, 2020",
+   "publisher": "PRS Legislative Research",
+   "published_date": null,
+   "recorded_on": "2026-12-23",
+   "text": "Industrial Relations Code, 2020. Section 3(1), Works Committee: \"one hundred or more workers are employed or have been employed on any day in the preceding twelve months.\" The appropriate Government may require the employer to constitute the committee by general or special order. Section 4(1): \"Every industrial establishment employing twenty or more workers shall have one or more Grievance Redressal Committees.\" Section 28(1), Standing Orders: Chapter IV applies where \"three hundred or more than three hundred workers\" are employed, or were employed on any day of the preceding twelve months."
+  },
+  {
+   "id": "prs-osh",
+   "url": "https://prsindia.org/files/bills_acts/bills_parliament/2020/Occupational%20Safety,%20Health%20And%20Working%20Conditions%20Code,%202020.pdf",
+   "title": "The Occupational Safety, Health and Working Conditions Code, 2020",
+   "publisher": "PRS Legislative Research",
+   "published_date": null,
+   "recorded_on": "2026-12-23",
+   "text": "Occupational Safety, Health and Working Conditions Code, 2020. Section 2(w), factory: premises \"whereon twenty or more workers are working\" with a manufacturing process carried on \"with the aid of power\", or \"forty or more workers\" without power. Section 3(1): the employer shall \"make an application electronically to the registering officer appointed by the appropriate Government\" within 60 days. Section 22(1): the appropriate Government may \"require any establishment or class of establishments to constitute in the prescribed manner a Safety Committee\". Section 22(2): safety officers are required in a factory with \"five hundred workers or more\", or a hazardous-process factory with \"two hundred fifty workers or more\". Section 24(1)(v): \"facilities of canteen in an establishment for employees thereof, wherein one hundred or more workers\" are ordinarily employed."
+  },
+  {
+   "id": "hrcalcy-rules",
+   "url": "https://www.hrcalcy.in/2026/10/labour-code-central-rules-2026.html",
+   "title": "Labour Code Central Rules 2026",
+   "publisher": "HR Calcy",
+   "published_date": "2026-10-01",
+   "recorded_on": "2026-12-23",
+   "text": "The four Labour Codes came into force on 21 November 2025. The final Central Rules under all four Codes were notified on 8 May 2026. The Central Rules apply only where the Central Government is the appropriate government, such as railways, mines, major ports and banks. Most other private employers follow their state's rules, so forms and some thresholds may differ by state. On 24 September 2026, 10 states had published rules."
+  },
+  {
+   "id": "pib-ss",
+   "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251122702601.pdf",
+   "title": "Code on Social Security, 2020: explainer",
+   "publisher": "Press Information Bureau",
+   "published_date": "2025-11-22",
+   "recorded_on": "2026-12-23",
+   "text": "Code on Social Security, 2020. EPF provisions (Chapter III) apply to \"all establishments that have 20 or more employees, regardless of the type of industry.\" Establishments with fewer than 10 employees can join ESIC voluntarily. For hazardous occupations the 10-worker minimum is removed. For Fixed Term Employees, the service required for gratuity (section 53) drops \"from five years to one year.\""
+  },
+  {
+   "id": "ncte-posh",
+   "url": "https://ncte.gov.in/Website/PDF/A2013-14.pdf",
+   "title": "Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013",
+   "publisher": "National Council for Teacher Education (hosted copy of the Act)",
+   "published_date": null,
+   "recorded_on": "2026-12-23",
+   "text": "Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013. Section 4(1): \"Every employer of a workplace shall, by an order in writing, constitute a Committee\" known as the Internal Complaints Committee. Section 6(1): the Local Committee receives complaints from establishments where the Internal Committee has not been constituted \"due to having less than ten workers.\" Section 21(1): the Committee shall \"in each calendar year prepare, in such form and at such time as may be prescribed, an annual report\"."
+  },
+  {
+   "id": "jsa-posh",
+   "url": "https://www.jsalaw.com/wp-content/uploads/2025/06/JSA-Prism-June-2025-POSH-Compliance-.Final_.pdf",
+   "title": "JSA Prism, June 2025: POSH compliance",
+   "publisher": "JSA Advocates & Solicitors",
+   "published_date": "2025-06-30",
+   "recorded_on": "2026-12-23",
+   "text": "Companies (Accounts) Second Amendment Rules, 2025, under section 134 of the Companies Act, 2013. In the Board's report companies \"are now additionally required to disclose the following\": the number of sexual harassment complaints received, the number disposed of, and the number pending for more than 90 days. \"These Amendment Rules will be effective from July 14, 2025.\""
+  },
+  {
+   "id": "scc-posh",
+   "url": "https://www.scconline.com/blog/post/2025/07/01/companies-to-report-data-on-sexual-harassment-complaints-mca-companies-accounts-second-amendment-rules/",
+   "title": "Companies to report data on sexual harassment complaints",
+   "publisher": "SCC Online",
+   "published_date": "2025-07-01",
+   "recorded_on": "2026-12-23",
+   "text": "MCA \"mandates all Companies to report data on sexual harassment complaints.\" Rule 8 of the Companies (Accounts) Rules, 2014, on matters in the Board's report under section 134 of the Companies Act, 2013, now includes sexual harassment complaint figures. Notified on 30-5-2025, in force from 14-7-2025."
+  },
+  {
+   "id": "rbi-fla",
+   "url": "https://www.rbi.org.in/Scripts/FS_FAQs.aspx?Id=95",
+   "title": "Annual Return on Foreign Liabilities and Assets (FLA) under FEMA, 1999",
+   "publisher": "Reserve Bank of India",
+   "published_date": null,
+   "recorded_on": "2026-12-23",
+   "text": "Foreign Liabilities and Assets (FLA) return under the Foreign Exchange Management Act, 1999. Indian-resident entities, including companies and LLPs, that have outstanding foreign direct investment (FDI) and/or overseas direct investment (ODI) must submit the FLA return. The due date is July 15 of the reporting year. An entity with only share application money and no outstanding FDI or ODI does not file."
+  }
+ ]
+}

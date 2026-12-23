@@ -1,0 +1,934 @@
+{
+ "note": "Draft answers prepared by an AI assistant from the sources in data/recorded_sources.json. They are NOT verified until a person fills in verified_by and verified_on after checking the official text.",
+ "queries": [
+  {
+   "id": "Q01",
+   "scenario": "Company-specific applicability",
+   "question": "Which corporate acts and compliance requirements apply to our company?",
+   "profile": {
+    "company_type": "private",
+    "industry": "manufacturing",
+    "turnover_cr": 25,
+    "paid_up_capital_cr": 5,
+    "employees": 150,
+    "is_subsidiary": true
+   },
+   "expected_answer_status": "answered",
+   "expected": [
+    {
+     "act": "Companies Act, 2013",
+     "section": "96",
+     "status": "Applicable",
+     "thresholds": [],
+     "effective_date": null,
+     "relevance_markers": [
+      "annual general meeting"
+     ]
+    },
+    {
+     "act": "Companies Act, 2013",
+     "section": "92",
+     "status": "Applicable",
+     "thresholds": [],
+     "effective_date": null,
+     "relevance_markers": [
+      "annual return",
+      "sixty"
+     ]
+    },
+    {
+     "act": "Companies Act, 2013",
+     "section": "173(1)",
+     "status": "Applicable",
+     "thresholds": [],
+     "effective_date": null,
+     "relevance_markers": [
+      "173",
+      "four times"
+     ]
+    },
+    {
+     "act": "Companies Act, 2013",
+     "section": "2(85)",
+     "status": "Not established",
+     "thresholds": [
+      10,
+      100
+     ],
+     "effective_date": "2025-12-01",
+     "relevance_markers": [
+      "small company",
+      "ten crore"
+     ]
+    },
+    {
+     "act": "Companies Act, 2013",
+     "section": "203",
+     "status": "Not established",
+     "thresholds": [
+      10
+     ],
+     "effective_date": "2020-04-01",
+     "relevance_markers": [
+      "203",
+      "8A"
+     ]
+    },
+    {
+     "act": "Code on Social Security, 2020",
+     "section": "15",
+     "status": "Applicable",
+     "thresholds": [
+      20
+     ],
+     "effective_date": null,
+     "relevance_markers": [
+      "EPF",
+      "20 or more"
+     ]
+    },
+    {
+     "act": "Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013",
+     "section": "4",
+     "status": "Applicable",
+     "thresholds": [
+      10
+     ],
+     "effective_date": null,
+     "relevance_markers": [
+      "Committee",
+      "ten workers"
+     ]
+    }
+   ],
+   "verified_by": null,
+   "verified_on": null
+  },
+  {
+   "id": "Q02",
+   "scenario": "Company-specific applicability",
+   "question": "What labour law requirements apply to our factory?",
+   "profile": {
+    "company_type": "private",
+    "industry": "manufacturing",
+    "turnover_cr": 25,
+    "paid_up_capital_cr": 5,
+    "employees": 150,
+    "is_subsidiary": true,
+    "net_worth_cr": 12,
+    "net_profit_cr": 1.5,
+    "borrowings_cr": 8,
+    "deposits_cr": 0,
+    "workers": 120,
+    "uses_power": true,
+    "is_holding": false,
+    "parent_is_public": false,
+    "has_foreign_investment": false,
+    "has_msme_dues_over_45_days": false,
+    "is_listed": false
+   },
+   "expected_answer_status": "answered",
+   "expected": [
+    {
+     "act": "Industrial Relations Code, 2020",
+     "section": "4",
+     "status": "Applicable",
+     "thresholds": [
+      20
+     ],
+     "effective_date": null,
+     "relevance_markers": [
+      "Grievance"
+     ]
+    },
+    {
+     "act": "Industrial Relations Code, 2020",
+     "section": "3",
+     "status": "Conditional",
+     "thresholds": [
+      100
+     ],
+     "effective_date": null,
+     "relevance_markers": [
+      "Works Committee"
+     ]
+    },
+    {
+     "act": "Industrial Relations Code, 2020",
+     "section": "28",
+     "status": "Not established",
+     "thresholds": [
+      300
+     ],
+     "effective_date": null,
+     "relevance_markers": [
+      "Standing Orders"
+     ]
+    },
+    {
+     "act": "Occupational Safety, Health and Working Conditions Code, 2020",
+     "section": "24",
+     "status": "Applicable",
+     "thresholds": [
+      100
+     ],
+     "effective_date": null,
+     "relevance_markers": [
+      "canteen"
+     ]
+    },
+    {
+     "act": "Occupational Safety, Health and Working Conditions Code, 2020",
+     "section": "2(w)",
+     "status": "Applicable",
+     "thresholds": [
+      20,
+      40
+     ],
+     "effective_date": null,
+     "relevance_markers": [
+      "factory",
+      "aid of power"
+     ]
+    }
+   ],
+   "verified_by": null,
+   "verified_on": null
+  },
+  {
+   "id": "Q03",
+   "scenario": "Company-specific applicability",
+   "question": "Can we use the small company benefits?",
+   "profile": {
+    "company_type": "private",
+    "industry": "manufacturing",
+    "turnover_cr": 25,
+    "paid_up_capital_cr": 5,
+    "employees": 150,
+    "is_subsidiary": true
+   },
+   "expected_answer_status": "answered",
+   "expected": [
+    {
+     "act": "Companies Act, 2013",
+     "section": "2(85)",
+     "status": "Not established",
+     "thresholds": [
+      10,
+      100
+     ],
+     "effective_date": "2025-12-01",
+     "relevance_markers": [
+      "small company",
+      "ten crore"
+     ]
+    }
+   ],
+   "verified_by": null,
+   "verified_on": null
+  },
+  {
+   "id": "Q04",
+   "scenario": "Company-specific applicability",
+   "question": "Do we have to dematerialise our shares?",
+   "profile": {
+    "company_type": "private",
+    "industry": "manufacturing",
+    "turnover_cr": 25,
+    "paid_up_capital_cr": 5,
+    "employees": 150,
+    "is_subsidiary": true,
+    "net_worth_cr": 12,
+    "net_profit_cr": 1.5,
+    "borrowings_cr": 8,
+    "deposits_cr": 0,
+    "workers": 120,
+    "uses_power": true,
+    "is_holding": false,
+    "parent_is_public": false,
+    "has_foreign_investment": false,
+    "has_msme_dues_over_45_days": false,
+    "is_listed": false
+   },
+   "expected_answer_status": "answered",
+   "expected": [
+    {
+     "act": "Companies Act, 2013",
+     "section": "29",
+     "status": "Applicable",
+     "thresholds": [],
+     "effective_date": "2025-06-30",
+     "relevance_markers": [
+      "9B"
+     ]
+    }
+   ],
+   "verified_by": null,
+   "verified_on": null
+  },
+  {
+   "id": "Q05",
+   "scenario": "Company-specific applicability",
+   "question": "How many board meetings must we hold each year?",
+   "profile": {
+    "company_type": "private",
+    "industry": "manufacturing",
+    "turnover_cr": 25,
+    "paid_up_capital_cr": 5,
+    "employees": 150,
+    "is_subsidiary": false,
+    "net_worth_cr": 12,
+    "net_profit_cr": 1.5,
+    "borrowings_cr": 8,
+    "deposits_cr": 0,
+    "workers": 120,
+    "uses_power": true,
+    "is_holding": false,
+    "parent_is_public": null,
+    "has_foreign_investment": false,
+    "has_msme_dues_over_45_days": false,
+    "is_listed": false
+   },
+   "expected_answer_status": "answered",
+   "expected": [
+    {
+     "act": "Companies Act, 2013",
+     "section": "173(5)",
+     "status": "Applicable",
+     "thresholds": [],
+     "effective_date": null,
+     "relevance_markers": [
+      "173"
+     ]
+    },
+    {
+     "act": "Companies Act, 2013",
+     "section": "173(1)",
+     "status": "Not established",
+     "thresholds": [],
+     "effective_date": null,
+     "relevance_markers": [
+      "173"
+     ]
+    }
+   ],
+   "verified_by": null,
+   "verified_on": null
+  },
+  {
+   "id": "Q06",
+   "scenario": "Threshold-based applicability",
+   "question": "Does CSR apply to us?",
+   "profile": {
+    "company_type": "private",
+    "industry": "manufacturing",
+    "turnover_cr": 25,
+    "paid_up_capital_cr": 5,
+    "employees": 150,
+    "is_subsidiary": true,
+    "net_worth_cr": 12,
+    "net_profit_cr": 1.5,
+    "borrowings_cr": 8,
+    "deposits_cr": 0,
+    "workers": 120,
+    "uses_power": true,
+    "is_holding": false,
+    "parent_is_public": false,
+    "has_foreign_investment": false,
+    "has_msme_dues_over_45_days": false,
+    "is_listed": false
+   },
+   "expected_answer_status": "answered",
+   "expected": [
+    {
+     "act": "Companies Act, 2013",
+     "section": "135",
+     "status": "Not established",
+     "thresholds": [
+      500,
+      1000,
+      5
+     ],
+     "effective_date": "2014-04-01",
+     "relevance_markers": [
+      "135",
+      "five hundred crore"
+     ]
+    }
+   ],
+   "verified_by": null,
+   "verified_on": null
+  },
+  {
+   "id": "Q07",
+   "scenario": "Threshold-based applicability",
+   "question": "Does CSR apply to us, and do we need internal audit?",
+   "profile": {
+    "company_type": "public",
+    "is_listed": false,
+    "industry": "manufacturing",
+    "turnover_cr": 1200,
+    "paid_up_capital_cr": 60,
+    "net_worth_cr": 600,
+    "net_profit_cr": 45,
+    "borrowings_cr": 150,
+    "deposits_cr": 0,
+    "employees": 900,
+    "workers": 700,
+    "uses_power": true,
+    "is_subsidiary": false,
+    "is_holding": false
+   },
+   "expected_answer_status": "answered",
+   "expected": [
+    {
+     "act": "Companies Act, 2013",
+     "section": "135",
+     "status": "Applicable",
+     "thresholds": [
+      500,
+      1000,
+      5
+     ],
+     "effective_date": "2014-04-01",
+     "relevance_markers": [
+      "135",
+      "five hundred crore"
+     ]
+    },
+    {
+     "act": "Companies Act, 2013",
+     "section": "138",
+     "status": "Applicable",
+     "thresholds": [
+      200,
+      100,
+      50,
+      25
+     ],
+     "effective_date": null,
+     "relevance_markers": [
+      "138",
+      "internal auditor"
+     ]
+    }
+   ],
+   "verified_by": null,
+   "verified_on": null
+  },
+  {
+   "id": "Q08",
+   "scenario": "Threshold-based applicability",
+   "question": "Do we need a secretarial audit?",
+   "profile": {
+    "company_type": "public",
+    "is_listed": false,
+    "industry": "manufacturing",
+    "turnover_cr": 1200,
+    "paid_up_capital_cr": 60,
+    "net_worth_cr": 600,
+    "net_profit_cr": 45,
+    "borrowings_cr": 150,
+    "deposits_cr": 0,
+    "employees": 900,
+    "workers": 700,
+    "uses_power": true,
+    "is_subsidiary": false,
+    "is_holding": false
+   },
+   "expected_answer_status": "answered",
+   "expected": [
+    {
+     "act": "Companies Act, 2013",
+     "section": "204",
+     "status": "Applicable",
+     "thresholds": [
+      50,
+      250,
+      100
+     ],
+     "effective_date": "2020-04-01",
+     "relevance_markers": [
+      "204",
+      "secretarial"
+     ]
+    }
+   ],
+   "verified_by": null,
+   "verified_on": null
+  },
+  {
+   "id": "Q09",
+   "scenario": "Threshold-based applicability",
+   "question": "Do we need independent directors and a woman director?",
+   "profile": {
+    "company_type": "public",
+    "is_listed": false,
+    "industry": "manufacturing",
+    "turnover_cr": 1200,
+    "paid_up_capital_cr": 60,
+    "net_worth_cr": 600,
+    "net_profit_cr": 45,
+    "borrowings_cr": 150,
+    "deposits_cr": 0,
+    "employees": 900,
+    "workers": 700,
+    "uses_power": true,
+    "is_subsidiary": false,
+    "is_holding": false
+   },
+   "expected_answer_status": "answered",
+   "expected": [
+    {
+     "act": "Companies Act, 2013",
+     "section": "149(4)",
+     "status": "Conditional",
+     "thresholds": [
+      10,
+      100,
+      50
+     ],
+     "effective_date": null,
+     "relevance_markers": [
+      "149(4)"
+     ]
+    },
+    {
+     "act": "Companies Act, 2013",
+     "section": "149(1)",
+     "status": "Applicable",
+     "thresholds": [
+      100,
+      300
+     ],
+     "effective_date": null,
+     "relevance_markers": [
+      "149(1)"
+     ]
+    }
+   ],
+   "verified_by": null,
+   "verified_on": null
+  },
+  {
+   "id": "Q10",
+   "scenario": "Threshold-based applicability",
+   "question": "Do we need internal audit?",
+   "profile": {
+    "company_type": "private",
+    "industry": "manufacturing",
+    "turnover_cr": 25,
+    "paid_up_capital_cr": 5,
+    "employees": 150,
+    "is_subsidiary": true,
+    "net_worth_cr": 12,
+    "net_profit_cr": 1.5,
+    "borrowings_cr": 8,
+    "deposits_cr": 0,
+    "workers": 120,
+    "uses_power": true,
+    "is_holding": false,
+    "parent_is_public": false,
+    "has_foreign_investment": false,
+    "has_msme_dues_over_45_days": false,
+    "is_listed": false
+   },
+   "expected_answer_status": "answered",
+   "expected": [
+    {
+     "act": "Companies Act, 2013",
+     "section": "138",
+     "status": "Not established",
+     "thresholds": [
+      200,
+      100,
+      50,
+      25
+     ],
+     "effective_date": null,
+     "relevance_markers": [
+      "138",
+      "internal auditor"
+     ]
+    }
+   ],
+   "verified_by": null,
+   "verified_on": null
+  },
+  {
+   "id": "Q11",
+   "scenario": "Threshold-based applicability",
+   "question": "Must we prepare standing orders?",
+   "profile": {
+    "company_type": "private",
+    "industry": "manufacturing",
+    "turnover_cr": 25,
+    "paid_up_capital_cr": 5,
+    "employees": 420,
+    "is_subsidiary": true,
+    "net_worth_cr": 12,
+    "net_profit_cr": 1.5,
+    "borrowings_cr": 8,
+    "deposits_cr": 0,
+    "workers": 300,
+    "uses_power": true,
+    "is_holding": false,
+    "parent_is_public": false,
+    "has_foreign_investment": false,
+    "has_msme_dues_over_45_days": false,
+    "is_listed": false
+   },
+   "expected_answer_status": "answered",
+   "expected": [
+    {
+     "act": "Industrial Relations Code, 2020",
+     "section": "28",
+     "status": "Applicable",
+     "thresholds": [
+      300
+     ],
+     "effective_date": null,
+     "relevance_markers": [
+      "Standing Orders"
+     ]
+    }
+   ],
+   "verified_by": null,
+   "verified_on": null
+  },
+  {
+   "id": "Q12",
+   "scenario": "Recent amendments",
+   "question": "What is the current small company limit after the latest amendment?",
+   "profile": {
+    "company_type": "private",
+    "industry": "manufacturing",
+    "turnover_cr": 25,
+    "paid_up_capital_cr": 5,
+    "employees": 150,
+    "is_subsidiary": false,
+    "net_worth_cr": 12,
+    "net_profit_cr": 1.5,
+    "borrowings_cr": 8,
+    "deposits_cr": 0,
+    "workers": 120,
+    "uses_power": true,
+    "is_holding": false,
+    "parent_is_public": null,
+    "has_foreign_investment": false,
+    "has_msme_dues_over_45_days": false,
+    "is_listed": false
+   },
+   "expected_answer_status": "answered",
+   "expected": [
+    {
+     "act": "Companies Act, 2013",
+     "section": "2(85)",
+     "status": "Applicable",
+     "thresholds": [
+      10,
+      100
+     ],
+     "effective_date": "2025-12-01",
+     "relevance_markers": [
+      "small company",
+      "ten crore"
+     ]
+    }
+   ],
+   "verified_by": null,
+   "verified_on": null
+  },
+  {
+   "id": "Q13",
+   "scenario": "Recent amendments",
+   "question": "Has the CSR profit threshold been changed to Rs 10 crore?",
+   "profile": {
+    "company_type": "private",
+    "industry": "manufacturing",
+    "turnover_cr": 25,
+    "paid_up_capital_cr": 5,
+    "employees": 150,
+    "is_subsidiary": true,
+    "net_worth_cr": 12,
+    "net_profit_cr": 7,
+    "borrowings_cr": 8,
+    "deposits_cr": 0,
+    "workers": 120,
+    "uses_power": true,
+    "is_holding": false,
+    "parent_is_public": false,
+    "has_foreign_investment": false,
+    "has_msme_dues_over_45_days": false,
+    "is_listed": false
+   },
+   "expected_answer_status": "answered",
+   "expected": [
+    {
+     "act": "Companies Act, 2013",
+     "section": "135",
+     "status": "Applicable",
+     "thresholds": [
+      500,
+      1000,
+      5
+     ],
+     "effective_date": "2014-04-01",
+     "relevance_markers": [
+      "135",
+      "five hundred crore"
+     ]
+    }
+   ],
+   "verified_by": null,
+   "verified_on": null
+  },
+  {
+   "id": "Q14",
+   "scenario": "Recent amendments",
+   "question": "What must our Board's report now say about sexual harassment complaints?",
+   "profile": {
+    "company_type": "private",
+    "industry": "manufacturing",
+    "turnover_cr": 25,
+    "paid_up_capital_cr": 5,
+    "employees": 150,
+    "is_subsidiary": true,
+    "net_worth_cr": 12,
+    "net_profit_cr": 1.5,
+    "borrowings_cr": 8,
+    "deposits_cr": 0,
+    "workers": 120,
+    "uses_power": true,
+    "is_holding": false,
+    "parent_is_public": false,
+    "has_foreign_investment": false,
+    "has_msme_dues_over_45_days": false,
+    "is_listed": false
+   },
+   "expected_answer_status": "answered",
+   "expected": [
+    {
+     "act": "Companies Act, 2013",
+     "section": "134",
+     "status": "Applicable",
+     "thresholds": [],
+     "effective_date": "2025-07-14",
+     "relevance_markers": [
+      "Board",
+      "sexual harassment"
+     ]
+    },
+    {
+     "act": "Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013",
+     "section": "4",
+     "status": "Applicable",
+     "thresholds": [
+      10
+     ],
+     "effective_date": null,
+     "relevance_markers": [
+      "Committee",
+      "ten workers"
+     ]
+    }
+   ],
+   "verified_by": null,
+   "verified_on": null
+  },
+  {
+   "id": "Q15",
+   "scenario": "Insufficient information",
+   "question": "Does CSR apply to us?",
+   "profile": {
+    "company_type": "private",
+    "turnover_cr": 40
+   },
+   "expected_answer_status": "insufficient_information",
+   "expected": [
+    {
+     "act": "Companies Act, 2013",
+     "section": "135",
+     "status": "Conditional",
+     "thresholds": [
+      500,
+      1000,
+      5
+     ],
+     "effective_date": "2014-04-01",
+     "relevance_markers": [
+      "135",
+      "five hundred crore"
+     ]
+    }
+   ],
+   "verified_by": null,
+   "verified_on": null
+  },
+  {
+   "id": "Q16",
+   "scenario": "Insufficient information",
+   "question": "Do we need a secretarial audit?",
+   "profile": {},
+   "expected_answer_status": "insufficient_information",
+   "expected": [
+    {
+     "act": "Companies Act, 2013",
+     "section": "204",
+     "status": "Conditional",
+     "thresholds": [
+      50,
+      250,
+      100
+     ],
+     "effective_date": "2020-04-01",
+     "relevance_markers": [
+      "204",
+      "secretarial"
+     ]
+    }
+   ],
+   "verified_by": null,
+   "verified_on": null
+  },
+  {
+   "id": "Q17",
+   "scenario": "Unsupported legal question",
+   "question": "What does section 999 of the Companies Act require for office drones?",
+   "profile": {
+    "company_type": "private",
+    "industry": "manufacturing",
+    "turnover_cr": 25,
+    "paid_up_capital_cr": 5,
+    "employees": 150,
+    "is_subsidiary": true,
+    "net_worth_cr": 12,
+    "net_profit_cr": 1.5,
+    "borrowings_cr": 8,
+    "deposits_cr": 0,
+    "workers": 120,
+    "uses_power": true,
+    "is_holding": false,
+    "parent_is_public": false,
+    "has_foreign_investment": false,
+    "has_msme_dues_over_45_days": false,
+    "is_listed": false
+   },
+   "expected_answer_status": "insufficient_evidence",
+   "expected": [],
+   "verified_by": null,
+   "verified_on": null
+  },
+  {
+   "id": "Q18",
+   "scenario": "Unsupported legal question",
+   "question": "Which income tax deductions can we claim this year?",
+   "profile": {
+    "company_type": "private",
+    "industry": "manufacturing",
+    "turnover_cr": 25,
+    "paid_up_capital_cr": 5,
+    "employees": 150,
+    "is_subsidiary": true,
+    "net_worth_cr": 12,
+    "net_profit_cr": 1.5,
+    "borrowings_cr": 8,
+    "deposits_cr": 0,
+    "workers": 120,
+    "uses_power": true,
+    "is_holding": false,
+    "parent_is_public": false,
+    "has_foreign_investment": false,
+    "has_msme_dues_over_45_days": false,
+    "is_listed": false
+   },
+   "expected_answer_status": "out_of_scope",
+   "expected": [],
+   "verified_by": null,
+   "verified_on": null
+  },
+  {
+   "id": "Q19",
+   "scenario": "Conflicting sources",
+   "question": "Do we need a whole-time company secretary?",
+   "profile": {
+    "company_type": "private",
+    "industry": "manufacturing",
+    "turnover_cr": 25,
+    "paid_up_capital_cr": 7,
+    "employees": 150,
+    "is_subsidiary": true,
+    "net_worth_cr": 12,
+    "net_profit_cr": 1.5,
+    "borrowings_cr": 8,
+    "deposits_cr": 0,
+    "workers": 120,
+    "uses_power": true,
+    "is_holding": false,
+    "parent_is_public": false,
+    "has_foreign_investment": false,
+    "has_msme_dues_over_45_days": false,
+    "is_listed": false
+   },
+   "expected_answer_status": "answered",
+   "expected": [
+    {
+     "act": "Companies Act, 2013",
+     "section": "203",
+     "status": "Not established",
+     "thresholds": [
+      10
+     ],
+     "effective_date": "2020-04-01",
+     "relevance_markers": [
+      "203",
+      "8A"
+     ]
+    }
+   ],
+   "verified_by": null,
+   "verified_on": null
+  },
+  {
+   "id": "Q20",
+   "scenario": "Conflicting sources",
+   "question": "Do we need a safety committee in our factory?",
+   "profile": {
+    "company_type": "private",
+    "industry": "manufacturing",
+    "turnover_cr": 25,
+    "paid_up_capital_cr": 5,
+    "employees": 150,
+    "is_subsidiary": true,
+    "net_worth_cr": 12,
+    "net_profit_cr": 1.5,
+    "borrowings_cr": 8,
+    "deposits_cr": 0,
+    "workers": 120,
+    "uses_power": true,
+    "is_holding": false,
+    "parent_is_public": false,
+    "has_foreign_investment": false,
+    "has_msme_dues_over_45_days": false,
+    "is_listed": false
+   },
+   "expected_answer_status": "answered",
+   "expected": [
+    {
+     "act": "Occupational Safety, Health and Working Conditions Code, 2020",
+     "section": "22",
+     "status": "Conditional",
+     "thresholds": [
+      500
+     ],
+     "effective_date": "2025-11-21",
+     "relevance_markers": [
+      "Safety Committee"
+     ]
+    }
+   ],
+   "verified_by": null,
+   "verified_on": null
+  }
+ ]
+}

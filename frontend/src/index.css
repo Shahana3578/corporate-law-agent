@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+  --color-ink: #14231f;
+  --color-muted: #55645f;
+  --color-line: #d9e0dc;
+  --color-page: #f3f6f4;
+  --color-brand: #173f3a;
+  --color-brand-soft: #e2ece8;
+}
+
+body { @apply bg-page text-ink antialiased; }
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible, summary:focus-visible {
+  outline: 2px solid var(--color-brand); outline-offset: 2px;
+}
+
+@layer components {
+  .panel { @apply rounded-lg border border-line bg-white; }
+  .btn { @apply inline-flex items-center justify-center rounded-md bg-brand px-4 py-2 text-sm font-semibold text-white hover:bg-[#0f2d29] disabled:cursor-not-allowed disabled:opacity-50; }
+  .btn-quiet { @apply inline-flex items-center justify-center rounded-md border border-line bg-white px-3 py-2 text-sm font-medium text-ink hover:bg-page disabled:opacity-50; }
+  .field { @apply mt-1 w-full rounded-md border border-[#b9c5bf] bg-white px-3 py-2 text-sm text-ink; }
+  .link { @apply font-medium text-[#0d5c52] underline underline-offset-2 hover:text-ink; }
+}

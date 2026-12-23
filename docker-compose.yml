@@ -1,0 +1,51 @@
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: corplaw
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-corplaw}
+      POSTGRES_DB: corplaw
+    volumes:
+      - db-data:/var/lib/postgresql/data
+      - ./db/init.sql:/docker-entrypoint-initdb.d/init.sql:ro
+    healthcheck:
+      # Over TCP, because the first-start setup server only listens on a socket.
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "corplaw"]
+      interval: 3s
+      retries: 30
+
+  agent:
+    build: ./agent-service
+    environment:
+      LLM_PROVIDER: ${LLM_PROVIDER:-}
+      SEARCH_PROVIDER: ${SEARCH_PROVIDER:-}
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      TAVILY_API_KEY: ${TAVILY_API_KEY:-}
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      SERPAPI_API_KEY: ${SERPAPI_API_KEY:-}
+      LLM_MODEL: ${LLM_MODEL:-}
+      LLM_PRICE_IN_PER_M: ${LLM_PRICE_IN_PER_M:-}
+      LLM_PRICE_OUT_PER_M: ${LLM_PRICE_OUT_PER_M:-}
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request as u; u.urlopen('http://127.0.0.1:8000/health')"]
+      interval: 5s
+      retries: 20
+
+  backend:
+    build: ./backend
+    environment:
+      DATABASE_URL: postgres://corplaw:${POSTGRES_PASSWORD:-corplaw}@db:5432/corplaw
+      AGENT_URL: http://agent:8000
+    depends_on:
+      db: { condition: service_healthy }
+      agent: { condition: service_healthy }
+
+  frontend:
+    build: ./frontend
+    ports:
+      - "127.0.0.1:8080:80"
+    depends_on:
+      - backend
+
+volumes:
+  db-data:
